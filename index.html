@@ -172,9 +172,13 @@
   .dBadge.ok{background:#2f5030; color:#d9f0c6}
   .dBadge.wait{background:#4a3a22; color:#f2d79c}
   .dGrid{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px}
+  .dGrid.four{grid-template-columns:repeat(4,1fr); gap:6px}
   .dCell{background:#1d150e; border:1px solid #ffffff14; border-radius:12px; padding:11px 12px}
+  .dGrid.four .dCell{padding:9px 8px; text-align:center}
   .dCell .k{font-size:17px; font-weight:750; color:#a3907a}
+  .dGrid.four .dCell .k{font-size:15.5px}
   .dCell .v{font-size:23px; font-weight:800; color:#ffe6c4; font-variant-numeric:tabular-nums; line-height:1.22}
+  .dGrid.four .dCell .v{font-size:21px}
   .dPhrase{font-size:26px; font-weight:800; color:#ffe6c4; line-height:1.3; word-break:break-word}
   .dBar{height:12px; border-radius:999px; background:#1d150e; overflow:hidden; margin:9px 0 2px}
   .dBar i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,#c9a24a,#8fae7a)}
@@ -233,6 +237,9 @@
     .dCell{padding:8px 10px}
     .dCell .k{font-size:14.5px}
     .dCell .v{font-size:19px}
+    .dGrid.four .dCell{padding:6px 6px}
+    .dGrid.four .dCell .k{font-size:13px}
+    .dGrid.four .dCell .v{font-size:17px}
     .dPhrase{font-size:21px}
     .dPrompt{font-size:16.5px; padding:10px 12px}
     .dLink{min-height:46px; margin-top:9px; font-size:17.5px}
@@ -3263,7 +3270,7 @@ function initDetailModal(api, taskApi) {
     const k = LIVE.kb;
     sec('지식베이스 누적');
     big('총 ' + k.total + '건');
-    const g = mk('div', 'dGrid');
+    const g = mk('div', 'dGrid four');
     const cells = [['FCBGA', k.fcbga], ['TGV', k.tgv], ['RDL', k.rdl], ['공통기술', k.common]];
     for (const c of cells) {
       const cell = mk('div', 'dCell');
