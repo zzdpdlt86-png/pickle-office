@@ -35,7 +35,7 @@
         "No.32 Orchem TGV 약품·스퍼터리스",
         "No.31 JES 2026 W-3 레벨러"
       ],
-      "note": "원문까지 확인한 자료만 등재했고, 근거유형(문헌근거·실험사실·가설·업계동향)을 구분해 두었습니다. 시트는 FCBGA → TGV → RDL → 공통기술 순으로 정렬되어 있어요.",
+      "note": "원문까지 확인한 자료만 등재했어요. 근거유형(문헌근거·실험사실·가설·업계동향)을 구분했고, FCBGA → TGV → RDL → 공통기술 순으로 정렬되어 있습니다.",
       "link": {
         "label": "📊 구글 시트 열기",
         "url": "https://docs.google.com/spreadsheets/d/1C03mD1_bYQngiMy--Ln40faAaQacoJjv-3ZzxGovU14/edit"
