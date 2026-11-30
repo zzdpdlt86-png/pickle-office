@@ -88,6 +88,61 @@
   .chip:active{transform:scale(.96)}
   .chip.sel{background:var(--gold); color:#3a2510; border-color:#c99450}
   .chip .dot{width:6px; height:6px; border-radius:50%; background:#8fae7a; box-shadow:0 0 0 1.5px #00000022 inset}
+  /* 업무 지시: 상태 바 버튼 + 모달 */
+  .taskBtn{
+    flex:0 0 auto; display:inline-flex; align-items:center; gap:3px; height:22px; padding:0 8px;
+    border-radius:8px; background:var(--sky); color:#0f2c3a; font-size:9.5px; font-weight:800; letter-spacing:-.02em;
+    white-space:nowrap; box-shadow:0 1px 0 #4b8dae, inset 0 1px 0 #ffffff55;
+  }
+  .taskBtn:active{transform:translateY(1px) scale(.98)}
+  #taskModal{position:fixed; inset:0; z-index:20; display:none}
+  #taskModal.show{display:block}
+  .modalBack{position:absolute; inset:0; background:#0d0906aa}
+  .sheet{
+    position:absolute; left:0; right:0; bottom:0; max-height:88%; overflow:auto;
+    background:linear-gradient(#2f2217,#241a12); border-top-left-radius:18px; border-top-right-radius:18px;
+    padding:12px 14px calc(14px + env(safe-area-inset-bottom)); box-shadow:0 -10px 30px #00000066;
+    animation:sheetIn .18s ease both;
+  }
+  @keyframes sheetIn{from{transform:translateY(14px); opacity:.4} to{transform:none; opacity:1}}
+  .sheetHead{display:flex; align-items:center; gap:8px; margin-bottom:6px}
+  .sheetTitle{font-size:13.5px; font-weight:800; color:#ffe6c4}
+  .sheetX{margin-left:auto; width:30px; height:30px; border-radius:9px; background:#4a3626; color:#ffe6c4; font-size:17px; font-weight:800; line-height:1}
+  .sheetX:active{transform:scale(.95)}
+  .lab{font-size:10.5px; font-weight:800; color:#c8a87f; margin:9px 0 5px; letter-spacing:-.01em}
+  .whoList{display:flex; flex-wrap:wrap; gap:5px}
+  .who{
+    display:inline-flex; align-items:center; gap:4px; height:28px; padding:0 9px; border-radius:999px;
+    background:#38291d; color:#e8d2b3; font-size:10.5px; font-weight:750; border:1px solid #00000033;
+  }
+  .who .r{opacity:.7; font-weight:700}
+  .who.sel{background:var(--sky); color:#0f2c3a; border-color:#4b8dae}
+  .who.sel .r{opacity:.85}
+  .who:active{transform:scale(.97)}
+  #taskText{
+    width:100%; min-height:70px; resize:vertical; border-radius:10px; border:1px solid #00000055;
+    background:#1d150e; color:#ffe9c9; padding:9px 10px; font:inherit; font-size:12px; line-height:1.45;
+  }
+  #taskText::placeholder{color:#8a7a66}
+  #taskText:focus{outline:2px solid #7fc8e899; border-color:#7fc8e8}
+  .prev{
+    margin-top:7px; padding:7px 9px; border-radius:9px; background:#1d150e; color:#b29a7d;
+    font-size:10.5px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+    -webkit-user-select:all; user-select:all;
+  }
+  .copyBtn{
+    width:100%; margin-top:10px; height:40px; border-radius:11px; background:var(--gold); color:#3a2510;
+    font-size:12.5px; font-weight:800; box-shadow:0 2px 0 #a97a3a, inset 0 1px 0 #ffffff66;
+  }
+  .copyBtn:active{transform:translateY(1px) scale(.99)}
+  .tip{margin:8px 0 0; font-size:9.5px; line-height:1.4; color:#9a8f80; font-weight:650; text-align:center}
+  #toast{
+    position:fixed; left:50%; bottom:calc(86px + env(safe-area-inset-bottom)); transform:translate(-50%,10px);
+    z-index:30; max-width:88%; padding:10px 14px; border-radius:12px; background:#2b2118f5; color:#ffe9c9;
+    font-size:11.5px; font-weight:800; text-align:center; line-height:1.35; box-shadow:0 8px 22px #00000066;
+    opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease;
+  }
+  #toast.show{opacity:1; transform:translate(-50%,0)}
   @media (orientation:landscape) and (max-height:540px){
     header{padding:calc(3px + env(safe-area-inset-top)) 8px 3px; gap:5px}
     .brand{font-size:11.5px}
@@ -107,13 +162,13 @@
     .pill{padding:0 8px; font-size:10.5px; gap:3px; min-height:32px}
     .pill .ic{font-size:12px}
     header{gap:5px; padding-left:8px; padding-right:8px}
+    .status .sub{display:none}
   }
   @media (max-width:374px){
     .brand .tx{display:none}
     .pill{padding:0 7px; font-size:10px}
     .status .sub{display:none}
-  }
-</style>
+  }</style>
 </head>
 <body>
 <div id="app">
@@ -134,12 +189,30 @@
   <footer id="panel">
     <div class="status">
       <span class="ico" id="stIco">🏢</span>
-      <span class="txt" id="stTxt">자유 업무 · 6명 근무 중</span>
+      <span class="txt" id="stTxt">자유 업무 · 7명 근무 중</span>
       <span class="sub" id="stSub">피클 회의실</span>
+      <button id="btnTask" class="taskBtn" type="button" aria-haspopup="dialog">📩 업무 지시</button>
       <span class="sync" id="sync" title="status.json 동기화 상태"><i></i><span id="syncTxt">불러오는 중</span></span>
     </div>
     <div class="chips" id="chips"></div>
   </footer>
+  <div id="taskModal" aria-hidden="true">
+    <div class="modalBack" id="taskBack"></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="taskTitle">
+      <div class="sheetHead">
+        <span class="sheetTitle" id="taskTitle">📩 업무 지시</span>
+        <button id="taskClose" class="sheetX" type="button" aria-label="닫기">×</button>
+      </div>
+      <div class="lab">담당자</div>
+      <div class="whoList" id="whoList"></div>
+      <div class="lab">지시 내용</div>
+      <textarea id="taskText" rows="3" placeholder="예: 12월 오사카 3박 4일 일정 짜줘"></textarea>
+      <div class="prev" id="taskPrev">[🐧 해외여행] 지시 내용을 적어 주세요</div>
+      <button id="taskCopy" class="copyBtn" type="button">📋 지시문 복사</button>
+      <p class="tip">복사한 지시문을 피클 앱 대화창에 붙여넣으면 담당 친구가 처리해요.</p>
+    </div>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
 </div>
 <script>
 (() => {
@@ -187,15 +260,16 @@ function shade(c, t) { return t >= 0 ? mix(c, '#ffffff', t) : mix(c, '#000000', 
    1. 캐릭터 · 대사
    ============================================================ */
 const SPECIES = {
-  tiger:    { name: '호랑이', role: '총괄 비서',      emoji: '🐯', tag: 'ㅎ',  fur: '#f7a94e', fur2: '#ffe4bb', dark: '#6b4322', accent: '#7fc8e8', accent2: '#0f3a4c' },
-  owl:      { name: '부엉이', role: 'R&D 연구원',     emoji: '🦉', tag: '28', fur: '#b08a6a', fur2: '#f7e8d1', dark: '#5b4632', accent: '#8fb08a', accent2: '#2f4a35' },
-  fox:      { name: '여우',   role: '커리어 코치',    emoji: '🦊', tag: 'CV', fur: '#e97a4c', fur2: '#ffe9d8', dark: '#6d3720', accent: '#2f7f8f', accent2: '#123844' },
-  cat:      { name: '고양이', role: '점술가',        emoji: '🐱', tag: '運', fur: '#b9b0cc', fur2: '#f1ebf9', dark: '#4d4661', accent: '#c99ae0', accent2: '#3d2a4d' },
-  dog:      { name: '강아지', role: '영어 코치',      emoji: '🐶', tag: 'A',  fur: '#e0b273', fur2: '#fff0d2', dark: '#6b4a26', accent: '#e0574f', accent2: '#4d1c18' },
-  squirrel: { name: '다람쥐', role: 'AI 팁 큐레이터', emoji: '🐿️', tag: 'AI', fur: '#c98b5e', fur2: '#f8e1c9', dark: '#57381d', accent: '#7fae6a', accent2: '#2c4423' },
+  tiger:    { name: '호랑이', role: '총괄 비서',      emoji: '🐯', tag: 'ㅎ',  brief: '총괄', fur: '#f7a94e', fur2: '#ffe4bb', dark: '#6b4322', accent: '#7fc8e8', accent2: '#0f3a4c' },
+  owl:      { name: '부엉이', role: 'R&D 연구원',     emoji: '🦉', tag: '28', brief: 'R&D 지식베이스', fur: '#b08a6a', fur2: '#f7e8d1', dark: '#5b4632', accent: '#8fb08a', accent2: '#2f4a35' },
+  fox:      { name: '여우',   role: '커리어 코치',    emoji: '🦊', tag: 'CV', brief: '채용 동향', fur: '#e97a4c', fur2: '#ffe9d8', dark: '#6d3720', accent: '#2f7f8f', accent2: '#123844' },
+  cat:      { name: '고양이', role: '점술가',        emoji: '🐱', tag: '運', brief: '운세', fur: '#b9b0cc', fur2: '#f1ebf9', dark: '#4d4661', accent: '#c99ae0', accent2: '#3d2a4d' },
+  dog:      { name: '강아지', role: '영어 코치',      emoji: '🐶', tag: 'A',  brief: '영어', fur: '#e0b273', fur2: '#fff0d2', dark: '#6b4a26', accent: '#e0574f', accent2: '#4d1c18' },
+  squirrel: { name: '다람쥐', role: 'AI 팁 큐레이터', emoji: '🐿️', tag: 'AI', brief: 'AI 팁', fur: '#c98b5e', fur2: '#f8e1c9', dark: '#57381d', accent: '#7fae6a', accent2: '#2c4423' },
+  penguin:  { name: '펭귄',   role: '해외여행 계획',  emoji: '🐧', tag: '✈️', brief: '해외여행', fur: '#31406e', fur2: '#eaf5fd', dark: '#1c2647', accent: '#8ed4ef', accent2: '#0f3a4c' },
 };
 
-const CAST = ['tiger', 'owl', 'fox', 'cat', 'dog', 'squirrel'];
+const CAST = ['tiger', 'owl', 'fox', 'cat', 'dog', 'squirrel', 'penguin'];
 
 /* ============================================================
    1-b. 실시간 상태 (status.json)
@@ -224,6 +298,7 @@ const LIVE = {
     cat: '오늘 무신일 흐름 체크 완료!',
     dog: "I'll get back to you soon.",
     squirrel: '내일부터 3분 실전 AI 팁!',
+    penguin: '해외여행 갈 때 언제든 불러주세요!',
   },
   onFirst: null,
 };
@@ -379,6 +454,11 @@ const LINES = {
       '챗GPT·제미나이 교차 검증이 핵심이에요.',
       '시트 자동 정렬 팁 저장해 뒀어요.',
     ],
+    penguin: [
+      '여행 일정은 제가 한 장으로 정리해 둘게요.',
+      '항공권·숙소·동선까지 한 번에 챙겨 드릴게요!',
+      '여권 만료일 체크도 잊지 마세요 ✈️',
+    ],
   },
   work: {
     tiger: ['형섭님, 오늘 할 일 정리해 뒀어요!', '조용히 일할게요, 필요하면 부르세요 ㅎ', '레주메 초안, 언제든 시작할 수 있어요.', '매번 허락 받기 모드로 지킬게요 ㅎ'],
@@ -387,6 +467,7 @@ const LINES = {
     cat: ['오늘의 운세 보는 중~', '금전운은 조금 천천히예요.', '차 한 잔 드릴까요?', '좋은 기운이 들어오고 있어요.'],
     dog: ['영어 한 문장 외우는 중!', "Let's go over it one more time!", 'Good morning, 형섭님!', '발음 연습 세 번만 더!'],
     squirrel: ['이번 주 AI 트렌드 정리 중!', '프롬프트는 짧고 구체적으로!', '새 자동화 아이디어 찾는 중이에요.', '이 팁은 내일 아침에 쓸 수 있어요.'],
+    penguin: ['해외여행 갈 때 언제든 불러주세요!', '항공권·숙소·동선까지 한 번에 챙겨 드릴게요!', '여권 만료일 체크도 잊지 마세요 ✈️', '다음 연휴에 어디 가고 싶으세요?'],
   },
   tea: {
     tiger: ['잠깐 쉬어 가요~ ㅎ', '커피는 제가 타 올게요!'],
@@ -395,6 +476,7 @@ const LINES = {
     cat: ['따뜻한 차 한 잔 하세요 🍵', '오늘의 간식 운세: 대길!'],
     dog: ['Coffee break! ☕', 'This is delicious!'],
     squirrel: ['간식 먹으면서 팁 하나 더!', '다람쥐는 저장이 취미예요.'],
+    penguin: ['여행지 카페 리스트 정리해 둘게요 ☕', '이 자리 좋네요, 다음 여행 계획 짜기 딱이에요!'],
   },
   tap: {
     tiger: ['네, 형섭님! 뭐 도와드릴까요?', 'ㅎ 여기 있어요!', '회의 소집해 볼까요?'],
@@ -403,6 +485,7 @@ const LINES = {
     cat: ['음... 좋은 기운이 보여요.', '손금 한번 볼까요?', '오늘은 무리하지 마세요~'],
     dog: ['Woof! 같이 공부해요!', "Let's practice!", '한 문장만 따라 해 봐요!'],
     squirrel: ['꿀팁 하나 드릴까요?', '이번 주 AI 소식 들려드릴게요.', '자동화로 시간 아껴요!'],
+    penguin: ['어디로 떠나고 싶으세요? 일정 짜 드릴게요!', '항공권 언제 끊으면 좋을지 봐 드릴까요?', '여권 유효기간 6개월 규칙, 알고 계세요?'],
   },
 };
 
@@ -479,38 +562,68 @@ function createApp(opts) {
       L.coffee = { x: 762, y: wallY + Math.round(72 * U), w: 204, h: 132 };
       const ly = Math.round(H - 232 * U);
       L.lounge = { cx: 500, cy: ly, rx: 300, ry: Math.round(76 * U) };
-      L.teaSpots = [
-        { x: 690, y: L.coffee.y + L.coffee.h + 86 }, { x: 858, y: L.coffee.y + L.coffee.h + 44 },
-        { x: 962, y: L.coffee.y + L.coffee.h + 124 },
-        { x: L.lounge.cx - 100, y: L.lounge.cy - 8 }, { x: L.lounge.cx + 104, y: L.lounge.cy + 8 },
-        { x: L.lounge.cx + 4, y: L.lounge.cy + 54 },
+      const cb = L.coffee.y + L.coffee.h;
+      // 커피 코너 앞자리: 2줄 × 2칸. 테이블을 피해 줄마다 열 위치를 밀어 낸다.
+      const tb = L.table;
+      const rrX = tb.rx + 56, rrY = tb.ry + 50;
+      const minXAt = (y) => {
+        const k = 1 - Math.pow((y - tb.cy) / rrY, 2);
+        return k <= 0 ? 0 : tb.cx + rrX * Math.sqrt(k) + 8;
+      };
+      const yBot = Math.min(tb.cy + tb.ry + 96, H - 70);
+      const y1 = cb + 40;
+      const y2 = Math.min(cb + 262, Math.max(cb + 214, yBot));
+      const colAt = (y) => {
+        const c1 = Math.max(799, Math.round(minXAt(y)));
+        const c2 = Math.min(W - 66, Math.max(933, c1 + 100));
+        return [c1, c2];
+      };
+      const a1 = colAt(y1), a2 = colAt(y2);
+      const loungeSpots = [
+        { x: L.lounge.cx - 215, y: L.lounge.cy - 6 }, { x: L.lounge.cx - 100, y: L.lounge.cy - 8 },
+        { x: L.lounge.cx + 4, y: L.lounge.cy + 54 }, { x: L.lounge.cx + 104, y: L.lounge.cy + 8 },
+        { x: L.lounge.cx + 215, y: L.lounge.cy + 2 }, { x: L.lounge.cx - 310, y: L.lounge.cy + 30 },
       ];
+      if (a1[1] - a1[0] >= 92 && y2 - y1 >= 205) {
+        // 2줄 2칸이 다 들어가는 화면
+        L.teaSpots = [
+          { x: a1[0], y: Math.round(y1) }, { x: a1[1], y: Math.round(y1) },
+          { x: a2[0], y: Math.round(y2) }, { x: a2[1], y: Math.round(y2) },
+          { x: L.lounge.cx - 100, y: L.lounge.cy - 8 }, { x: L.lounge.cx + 104, y: L.lounge.cy + 8 },
+          { x: L.lounge.cx + 4, y: L.lounge.cy + 54 },
+        ];
+      } else {
+        // 세로가 짧아 커피 앞에 한 자리만: 나머지는 라운지에 넓게
+        L.teaSpots = [{ x: a1[1], y: Math.round(y1) }].concat(loungeSpots.slice(0, 6));
+      }
     } else {
       L.lounge = null;
       L.coffee = { x: 800, y: wallY + Math.round(8 * U), w: 176, h: Math.round(L.CH * 0.72) };
+      // 커피 코너 앞쪽 + 테이블 바로 앞쪽에 7자리를 서로 떨어뜨려 둔다
       L.teaSpots = [
-        { x: 782, y: Math.round(wallY + L.floor * 0.50) }, { x: 866, y: Math.round(wallY + L.floor * 0.44) },
-        { x: 948, y: Math.round(wallY + L.floor * 0.52) }, { x: 800, y: Math.round(wallY + L.floor * 0.74) },
-        { x: 884, y: Math.round(wallY + L.floor * 0.80) }, { x: 954, y: Math.round(wallY + L.floor * 0.72) },
+        { x: L.coffee.x + L.coffee.w * 0.25, y: L.coffee.y + L.coffee.h + 34 },
+        { x: L.coffee.x + L.coffee.w * 0.78, y: L.coffee.y + L.coffee.h + 48 },
+        { x: L.coffee.x + L.coffee.w * 0.18, y: L.coffee.y + L.coffee.h + 108 },
+        { x: L.coffee.x + L.coffee.w * 0.76, y: L.coffee.y + L.coffee.h + 122 },
+        { x: 700, y: Math.round(wallY + L.floor * 0.85) },
+        { x: 620, y: Math.round(wallY + L.floor * 0.88) },
+        { x: 496, y: Math.round(wallY + L.floor * 0.89) },
       ];
     }
-    // 테이블과 겹치는 티타임 자리는 테이블 바깥으로 밀어냄
-    L.teaSpots = L.teaSpots.map((p) => {
-      const t2 = L.table;
-      const dx = (p.x - t2.cx) / (t2.rx + 46), dy = (p.y - t2.cy) / (t2.ry + 46);
-      const d = Math.hypot(dx, dy);
-      let x = p.x, y = p.y;
-      if (d < 1 && d > 0.001) { x = t2.cx + (p.x - t2.cx) / d * 1.08; y = t2.cy + (p.y - t2.cy) / d * 1.08; }
-      return { x: Math.round(cl(x, 60, W - 60)), y: Math.round(cl(y, wallY + 90, H - 34)) };
-    });
+    // 화면 밖으로 나가지 않게만 보정(자리는 이미 테이블을 피해 골라 둠)
+    L.teaSpots = L.teaSpots.map((p) => ({
+      x: Math.round(cl(p.x, 62, W - 62)),
+      y: Math.round(cl(p.y, wallY + 86, H - 40)),
+    }));
 
-    // 회의실 테이블 의자
+    // 회의실 테이블 의자 (7마리 전원이 겹치지 않게 앉도록 7석)
     const t = L.table;
     L.chairs = [
       { x: Math.round(t.cx - t.rx * 0.62), y: Math.round(t.cy - t.ry * 0.52), view: 'front', side: 'far' },
       { x: Math.round(t.cx), y: Math.round(t.cy - t.ry * 0.66), view: 'front', side: 'far' },
       { x: Math.round(t.cx + t.rx * 0.62), y: Math.round(t.cy - t.ry * 0.52), view: 'front', side: 'far' },
       { x: Math.round(t.cx - t.rx - 34 * U), y: Math.round(t.cy + t.ry * 0.30), view: 'front', side: 'left' },
+      { x: Math.round(t.cx + t.rx + 34 * U), y: Math.round(t.cy + t.ry * 0.30), view: 'front', side: 'right' },
       { x: Math.round(t.cx - t.rx * 0.42), y: Math.round(t.cy + t.ry * 1.05 + 46 * U), view: 'front', turn: 0.55, side: 'near' },
       { x: Math.round(t.cx + t.rx * 0.42), y: Math.round(t.cy + t.ry * 1.05 + 46 * U), view: 'front', turn: -0.55, side: 'near' },
     ];
@@ -559,16 +672,24 @@ function createApp(opts) {
       L.workSpots.push({ x: 342, y: Math.round(wallY + L.floor * 0.52), view: 'front', kind: 'stand' });
       L.workSpots.push({ x: 862, y: Math.round(wallY + L.floor * 0.68), view: 'front', kind: 'stand' });
     }
-    // 좌석이 6개보다 적으면(세로 화면에서 책상줄이 하나만 들어가는 경우) 캐릭터가 겹치므로 추가
-    if (L.workSpots.length < 6) {
-      const last = L.desks[L.desks.length - 1];
-      const sy = Math.round(last ? last.y + last.h + 82 * U : L.wallY + L.floor * 0.58);
-      const extra = [
-        { x: 226, y: sy, turn: 0.45 }, { x: 774, y: sy, turn: -0.45 },
-        { x: 420, y: sy + 46 * U, turn: -0.3 }, { x: 596, y: sy + 46 * U, turn: 0.3 },
-      ];
+    // 좌석이 7개보다 적으면(작은 화면에서 책상줄이 하나만 들어가는 경우) 캐릭터가 겹치므로 추가
+    if (L.workSpots.length < CAST.length) {
+      const dBottom = L.desks.reduce((m, d) => Math.max(m, d.y + d.h), L.wallY);
+      const extra = portrait
+        ? [
+          { x: L.lounge.cx - 205, y: Math.max(dBottom + 64, L.lounge.cy - 34), turn: 0.4 },
+          { x: L.lounge.cx + 205, y: Math.max(dBottom + 64, L.lounge.cy - 34), turn: -0.4 },
+          { x: L.lounge.cx - 105, y: Math.max(dBottom + 54, L.lounge.cy - 124), turn: 0.25 },
+          { x: L.lounge.cx + 105, y: Math.max(dBottom + 54, L.lounge.cy - 124), turn: -0.25 },
+        ]
+        : [
+          { x: 440, y: cl(wallY + L.floor * 0.87, wallY + 60, L.H - 30), turn: 0.3 },
+          { x: 600, y: cl(wallY + L.floor * 0.90, wallY + 60, L.H - 30), turn: -0.1 },
+          { x: 754, y: cl(wallY + L.floor * 0.86, wallY + 60, L.H - 30), turn: -0.3 },
+          { x: 150, y: cl(wallY + L.floor * 0.74, wallY + 60, L.H - 30), turn: 0.5 },
+        ];
       for (const e of extra) {
-        if (L.workSpots.length >= 6) break;
+        if (L.workSpots.length >= CAST.length) break;
         L.workSpots.push({ x: Math.round(e.x), y: Math.round(e.y), view: 'front', turn: e.turn, kind: 'stand' });
       }
     }
@@ -775,7 +896,7 @@ function createApp(opts) {
     app.mode = m;
     app.chars.forEach((c) => { c.stretch = 0; c.lookBack = 0; });
     if (m === 'work') {
-      const order = ['owl', 'fox', 'cat', 'dog', 'squirrel', 'tiger'];
+      const order = ['owl', 'fox', 'cat', 'dog', 'squirrel', 'penguin', 'tiger'];
       order.forEach((id, i) => {
         const ch = byId(app.chars, id);
         const spot = L.workSpots[i % L.workSpots.length];
@@ -783,6 +904,8 @@ function createApp(opts) {
           ch.homeSpot = spot;
           // 일어나서 돌아다니는 시점을 서로 어긋나게 → 화면 열자마자 여러 마리가 움직임
           ch.roamT = rnd(2, 4.4) + i * 0.9;
+          // 여행 담당 펭귄은 라운지·창가 쪽에서 자주 어슬렁거린다
+          if (id === 'penguin') ch.roamT = rnd(1.6, 3.2);
           goSit(ch, spot, spot.kind === 'table' ? 'table' : spot.kind === 'stand' ? 'study' : 'desk');
         }
       });
@@ -940,7 +1063,7 @@ function createApp(opts) {
       app.meetingT -= dt;
       if (app.meetingT <= 0) {
         app.meetingT = 5.2;
-        const order = ['tiger', 'owl', 'fox', 'squirrel', 'cat', 'dog'];
+        const order = ['tiger', 'owl', 'penguin', 'fox', 'squirrel', 'cat', 'dog'];
         const id = order[app.meetingIdx % order.length];
         app.meetingIdx++;
         const ch = byId(app.chars, id);
@@ -981,7 +1104,12 @@ function createApp(opts) {
       { x: L.table.cx, y: L.table.cy + L.table.ry + 120 * L.U },
       { x: L.chairs[3].x - 20, y: L.chairs[3].y + 30 },
     ];
-    const s = pick(spots);
+    const s = pick((() => {
+      // 이미 서 있는 친구와 같은 자리에 가서 겹치지 않도록
+      const others = app.chars.filter((c) => c !== t);
+      const free = spots.filter((p) => others.every((o) => Math.hypot((o.x || 0) - p.x, (o.y || 0) - p.y) > 110 * L.U));
+      return free.length ? free : spots;
+    })());
     goTo(t, s.x, s.y, () => {
       t.state = 'idle'; t.pose = 'stand'; t.view = 'front';
       t.status = '잠깐 쉬는 중';
@@ -1013,6 +1141,12 @@ function createApp(opts) {
   function startStroll(ch) {
     let spots = roamSpots();
     if (!spots.length) return;
+    const L = app.L;
+    // 여행 담당 펭귄은 라운지·커피 코너 쪽 휴게 공간을 좋아한다
+    if (ch.id === 'penguin') {
+      const rest = spots.filter((s) => (L.lounge && Math.hypot(s.x - L.lounge.cx, s.y - L.lounge.cy) < 280) || Math.hypot(s.x - L.coffee.x, s.y - L.coffee.y) < 320);
+      if (rest.length) spots = rest;
+    }
     // 이미 서 있는 친구와 겹치지 않는 자리를 우선
     const others = app.chars.filter((c) => c !== ch);
     const free = spots.filter((s) => others.every((o) => Math.hypot((o.x || 0) - s.x, (o.y || 0) - s.y) > 96));
@@ -1736,17 +1870,27 @@ function createApp(opts) {
     // 다리
     if (!seated) {
       const swing = walking ? Math.sin(phase) * 6 * u : 0;
-      g.fillStyle = sp.dark;
-      rr(g, x - 14 * u + swing * 0.5, yy - 26 * u, 11 * u, 25 * u, 5 * u); g.fill();
-      rr(g, x + 3 * u - swing * 0.5, yy - 26 * u, 11 * u, 25 * u, 5 * u); g.fill();
-      g.fillStyle = shade(sp.fur, -0.35);
-      ell(g, x - 8.5 * u + swing * 0.5, yy - 2 * u, 8 * u, 4 * u); g.fill();
-      ell(g, x + 8.5 * u - swing * 0.5, yy - 2 * u, 8 * u, 4 * u); g.fill();
+      if (ch.id === 'penguin') {
+        // 펭귄: 짧은 다리 + 주황 물갈퀴 발
+        g.fillStyle = '#e2913c';
+        rr(g, x - 11 * u + swing * 0.4, yy - 15 * u, 8 * u, 14 * u, 4 * u); g.fill();
+        rr(g, x + 3 * u - swing * 0.4, yy - 15 * u, 8 * u, 14 * u, 4 * u); g.fill();
+        g.fillStyle = '#f2a24a';
+        ell(g, x - 7 * u + swing * 0.5, yy - 2.5 * u, 11 * u, 5 * u); g.fill();
+        ell(g, x + 7 * u - swing * 0.5, yy - 2.5 * u, 11 * u, 5 * u); g.fill();
+      } else {
+        g.fillStyle = sp.dark;
+        rr(g, x - 14 * u + swing * 0.5, yy - 26 * u, 11 * u, 25 * u, 5 * u); g.fill();
+        rr(g, x + 3 * u - swing * 0.5, yy - 26 * u, 11 * u, 25 * u, 5 * u); g.fill();
+        g.fillStyle = shade(sp.fur, -0.35);
+        ell(g, x - 8.5 * u + swing * 0.5, yy - 2 * u, 8 * u, 4 * u); g.fill();
+        ell(g, x + 8.5 * u - swing * 0.5, yy - 2 * u, 8 * u, 4 * u); g.fill();
+      }
     }
 
     // 좌석 자세에서는 발끝만 살짝
     if (seated) {
-      g.fillStyle = shade(sp.dark, 0.15);
+      g.fillStyle = ch.id === 'penguin' ? '#f2a24a' : shade(sp.dark, 0.15);
       ell(g, x - 10 * u, yy - 1 * u, 7 * u, 4 * u); g.fill();
       ell(g, x + 10 * u, yy - 1 * u, 7 * u, 4 * u); g.fill();
     }
@@ -1754,9 +1898,14 @@ function createApp(opts) {
     // 몸통
     const bodyCY = yy - (seated ? 34 * u : 58 * u);
     const bodyRY = (seated ? 32 : 38) * u;
-    const bodyRX = 29 * u;
+    const bodyRX = (ch.id === 'penguin' ? 27 : 29) * u;
     ell(g, x, bodyCY, bodyRX, bodyRY); fill(g, sp.fur);
-    ell(g, x, bodyCY + 5 * u, bodyRX * 0.66, bodyRY * 0.66); fill(g, sp.fur2);
+    if (ch.id === 'penguin') {
+      // 하늘빛 배
+      ell(g, x, bodyCY + 4 * u, bodyRX * 0.76, bodyRY * 0.80); fill(g, sp.fur2);
+    } else {
+      ell(g, x, bodyCY + 5 * u, bodyRX * 0.66, bodyRY * 0.66); fill(g, sp.fur2);
+    }
 
     // 호랑이 줄무늬
     if (ch.id === 'tiger') {
@@ -1779,7 +1928,16 @@ function createApp(opts) {
     for (const s of [-1, 1]) {
       if (wave && s === 1) continue;
       g.fillStyle = shade(sp.fur, -0.06);
-      ell(g, x + s * (bodyRX - 1 * u), armY + (walking ? Math.sin(phase + (s > 0 ? 0 : Math.PI)) * 2 * u : 0), 7 * u, 13 * u); g.fill();
+      if (ch.id === 'penguin') {
+        // 펭귄 날개(오리발처럼 밖으로 살짝 벌어짐)
+        g.save();
+        g.translate(x + s * (bodyRX + 1 * u), armY + (walking ? Math.sin(phase + (s > 0 ? 0 : Math.PI)) * 2 * u : 0));
+        g.rotate(s * 0.22);
+        ell(g, 0, 4 * u, 6.4 * u, 15 * u); g.fill();
+        g.restore();
+      } else {
+        ell(g, x + s * (bodyRX - 1 * u), armY + (walking ? Math.sin(phase + (s > 0 ? 0 : Math.PI)) * 2 * u : 0), 7 * u, 13 * u); g.fill();
+      }
     }
     if (wave) {
       g.save(); g.translate(x + bodyRX * 0.95, armY - 6 * u); g.rotate(-0.9);
@@ -1891,6 +2049,28 @@ function createApp(opts) {
       }
       g.fillStyle = '#e9b44c';
       g.beginPath(); g.moveTo(x - 5 * u, hy + 8 * u); g.lineTo(x + 5 * u, hy + 8 * u); g.lineTo(x, hy + 17 * u); g.closePath(); g.fill();
+    } else if (ch.id === 'penguin') {
+      // 흰 얼굴 패치
+      ell(g, x, hy + 5 * u, 26 * u, 24 * u); fill(g, sp.fur2);
+      const pEyeDX = 12 * u;
+      if (blink) {
+        g.strokeStyle = '#2b2118'; g.lineWidth = 2.6 * u; g.lineCap = 'round';
+        g.beginPath(); g.moveTo(x - pEyeDX - 4 * u, eyeY); g.lineTo(x - pEyeDX + 4 * u, eyeY); g.stroke();
+        g.beginPath(); g.moveTo(x + pEyeDX - 4 * u, eyeY); g.lineTo(x + pEyeDX + 4 * u, eyeY); g.stroke();
+      } else {
+        circ(g, x - pEyeDX, eyeY, 4.6 * u); fill(g, '#2b2118');
+        circ(g, x + pEyeDX, eyeY, 4.6 * u); fill(g, '#2b2118');
+        circ(g, x - pEyeDX + 1.4 * u, eyeY - 1.6 * u, 1.5 * u); fill(g, '#fff');
+        circ(g, x + pEyeDX + 1.4 * u, eyeY - 1.6 * u, 1.5 * u); fill(g, '#fff');
+      }
+      // 볼
+      ell(g, x - 19 * u, hy + 14 * u, 5.5 * u, 4 * u); fillA(g, '#ef9a9a', 0.4);
+      ell(g, x + 19 * u, hy + 14 * u, 5.5 * u, 4 * u); fillA(g, '#ef9a9a', 0.4);
+      // 주획 부리
+      g.fillStyle = '#f2a24a';
+      g.beginPath(); g.moveTo(x - 7.5 * u, hy + 9 * u); g.lineTo(x + 7.5 * u, hy + 9 * u); g.lineTo(x, hy + 20 * u); g.closePath(); g.fill();
+      g.fillStyle = 'rgba(190,110,40,0.45)';
+      g.beginPath(); g.moveTo(x - 7.5 * u, hy + 9 * u); g.lineTo(x + 7.5 * u, hy + 9 * u); g.lineTo(x, hy + 13 * u); g.closePath(); g.fill();
     } else {
       // 눈
       const eyeDX = 12 * u;
@@ -1985,6 +2165,14 @@ function createApp(opts) {
     } else if (ch.id === 'owl') {
       g.fillStyle = sp.fur;
       g.beginPath(); g.moveTo(x - 12 * u, yy - 22 * u); g.lineTo(x + 12 * u, yy - 22 * u); g.lineTo(x, yy - 4 * u); g.closePath(); g.fill();
+    } else if (ch.id === 'penguin') {
+      // 뒤로 삐죽 나온 꼬리
+      g.fillStyle = shade(sp.fur, -0.12);
+      g.beginPath();
+      g.moveTo(x + 17 * u, yy - 32 * u);
+      g.lineTo(x + 34 * u, yy - 26 * u + wag * 8);
+      g.lineTo(x + 18 * u, yy - 16 * u);
+      g.closePath(); g.fill();
     }
   }
 
@@ -2035,6 +2223,23 @@ function createApp(opts) {
       g.fillStyle = '#7a4f2c'; rr(g, -8 * u, -8 * u, 16 * u, 6 * u, 3 * u); g.fill();
       g.fillStyle = '#5f7f5c'; g.fillRect(-1 * u, -12 * u, 2 * u, 5 * u);
       g.restore();
+    } else if (ch.id === 'penguin') {
+      // 여행 목도리
+      g.save();
+      g.translate(x, hy + 28 * u);
+      g.fillStyle = sp.accent;
+      rr(g, -21 * u, 0, 42 * u, 11 * u, 5 * u); g.fill();
+      g.fillStyle = 'rgba(255,255,255,0.55)';
+      rr(g, -14 * u, 2 * u, 6 * u, 7 * u, 2 * u); g.fill();
+      rr(g, 5 * u, 2 * u, 6 * u, 7 * u, 2 * u); g.fill();
+      // 늘어뜨린 목도리 끝
+      g.fillStyle = shade(sp.accent, -0.14);
+      rr(g, -11 * u, 6 * u, 12 * u, 17 * u, 4 * u); g.fill();
+      g.restore();
+      // ✈ 배지
+      circ(g, x + 17 * u, bodyCY + 11 * u, 11 * u); fill(g, '#ffffff');
+      g.strokeStyle = sp.accent; g.lineWidth = 2 * u; circ(g, x + 17 * u, bodyCY + 11 * u, 11 * u); g.stroke();
+      txt(g, '✈', x + 17 * u, bodyCY + 12 * u, 12 * u, sp.accent2, 'center', 800);
     }
   }
 
@@ -2428,7 +2633,7 @@ function createApp(opts) {
         el.stTxt.textContent = '회의 중 · ' + (speaker ? speaker.sp.emoji + ' ' + speaker.sp.name + ' 발언' : '소집 중');
         el.stSub.textContent = kbBitsShort();
       } else if (app.mode === 'tea') {
-        el.stTxt.textContent = '티타임 · 6명 수다 중';
+        el.stTxt.textContent = '티타임 · ' + app.chars.length + '명 수다 중';
         el.stSub.textContent = '커피 & 간식';
       } else {
         el.stTxt.textContent = '자유 업무 · 루틴 ' + routineDone() + '건 완료';
@@ -2482,6 +2687,168 @@ function createApp(opts) {
 }
 
 /* ============================================================
+   3-b. 📩 업무 지시 모달
+   캐릭터에게 일을 맡기는 지시문을 만들어 클립보드로 복사한다.
+   [🐧 해외여행] <내용> 형식 → 피클 앱 대화창에 붙여넣어 쓴다.
+   ============================================================ */
+function initTaskModal(api) {
+  const app = api.app;
+  const modal = document.getElementById('taskModal');
+  const list = document.getElementById('whoList');
+  const textEl = document.getElementById('taskText');
+  const prev = document.getElementById('taskPrev');
+  const copyBtn = document.getElementById('taskCopy');
+  const closeBtn = document.getElementById('taskClose');
+  const back = document.getElementById('taskBack');
+  const openBtn = document.getElementById('btnTask');
+  const toastEl = document.getElementById('toast');
+  if (!modal || !list || !textEl || !prev || !copyBtn || !openBtn) return;
+
+  let who = null;
+  const chips = {};
+
+  function tagOf(ch) { return '[' + ch.sp.emoji + ' ' + (ch.sp.brief || ch.sp.role) + ']'; }
+  function lineOf(ch, text) { return tagOf(ch) + ' ' + text; }
+
+  function buildWho() {
+    list.innerHTML = '';
+    for (const ch of app.chars) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'who';
+      b.setAttribute('data-id', ch.id);
+      const ic = document.createElement('span');
+      ic.textContent = ch.sp.emoji;
+      const nm = document.createElement('span');
+      nm.textContent = ch.sp.name;
+      const rl = document.createElement('span');
+      rl.className = 'r';
+      rl.textContent = '(' + (ch.sp.brief || ch.sp.role) + ')';
+      b.appendChild(ic); b.appendChild(nm); b.appendChild(rl);
+      b.addEventListener('click', () => pick(ch));
+      list.appendChild(b);
+      chips[ch.id] = b;
+    }
+  }
+
+  function pick(ch) {
+    if (!ch) return;
+    who = ch;
+    for (const id in chips) chips[id].classList.toggle('sel', id === ch.id);
+    app.selected = ch;
+    try { if (api.updateUI) api.updateUI(true); } catch (e) { reportError('task-ui', e); }
+    syncPrev();
+  }
+
+  function syncPrev() {
+    const t = textEl.value.trim();
+    prev.textContent = lineOf(who || app.chars[0], t || '지시 내용을 적어 주세요');
+  }
+
+  let toastT = 0;
+  function toast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastT);
+    toastT = setTimeout(() => toastEl.classList.remove('show'), 2800);
+  }
+
+  function open() {
+    pick(app.selected || app.chars[0]);
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden', 'false');
+    syncPrev();
+    setTimeout(() => { try { textEl.focus(); } catch (e) { /* ignore */ } }, 120);
+  }
+
+  function close() {
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden', 'true');
+    try { textEl.blur(); } catch (e) { /* ignore */ }
+  }
+
+  /* 구형 브라우저용 복사기 (execCommand) */
+  function legacyCopy(s) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = s;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { ta.setSelectionRange(0, s.length); } catch (e) { /* ignore */ }
+      const ok = typeof document.execCommand === 'function' ? document.execCommand('copy') : false;
+      document.body.removeChild(ta);
+      return !!ok;
+    } catch (e) { return false; }
+  }
+
+  function copyText(s) {
+    return new Promise((resolve, reject) => {
+      let settled = false;
+      const done = (ok) => { if (settled) return; settled = true; if (ok) resolve(); else reject(new Error('copy-failed')); };
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(s).then(() => done(true), () => done(legacyCopy(s)));
+          // 아주 오래된 웹뷰에서 약속이 오지 않는 경우를 대비한 안전망
+          setTimeout(() => { if (!settled) done(legacyCopy(s)); }, 900);
+          return;
+        }
+      } catch (e) { /* fall through */ }
+      done(legacyCopy(s));
+    });
+  }
+
+  function doCopy() {
+    const ch = who || app.chars[0];
+    const t = textEl.value.trim();
+    if (!t) {
+      toast('지시 내용을 먼저 적어 주세요');
+      try { textEl.focus(); } catch (e) { /* ignore */ }
+      return;
+    }
+    const s = lineOf(ch, t);
+    copyText(s).then(() => {
+      toast('복사됐어요! 피클 앱에 붙여넣기 하세요');
+      try {
+        ch.lookBack = 2.8;
+        api.say(ch, '네, 바로 확인해 볼게요!', 3.8);
+        api.burst(ch.x, ch.y - app.L.CH * 0.9, 'heart');
+        if (api.updateUI) api.updateUI(true);
+      } catch (e) { reportError('task-say', e); }
+      close();
+    }).catch(() => {
+      // 자동 복사가 막힌 환경: 문장을 그대로 보여 주고 길게 눌러 복사하게 한다
+      prev.textContent = s;
+      toast('자동 복사가 안 돼요. 아래 문장을 길게 눌러 복사해 주세요');
+      try {
+        const r = document.createRange();
+        r.selectNodeContents(prev);
+        const sel = window.getSelection();
+        sel.removeAllRanges(); sel.addRange(r);
+      } catch (e) { /* ignore */ }
+    });
+  }
+
+  buildWho();
+  pick(app.selected || app.chars[0]);
+  openBtn.addEventListener('click', open);
+  copyBtn.addEventListener('click', doCopy);
+  if (closeBtn) closeBtn.addEventListener('click', close);
+  if (back) back.addEventListener('click', close);
+  textEl.addEventListener('input', syncPrev);
+  textEl.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); doCopy(); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('show')) close();
+  });
+}
+
+/* ============================================================
    4. 브라우저 부팅
    ============================================================ */
 function boot() {
@@ -2504,6 +2871,7 @@ function boot() {
   const api = createApp({ canvas: canvas, ctx: ctx, width: m0.w, height: m0.h, dpr: Math.min(2.5, window.devicePixelRatio || 1) });
   const app = api.app;
   try { api.buildUI(); } catch (e) { reportError('ui', e); }
+  try { initTaskModal(api); } catch (e) { reportError('task-ui', e); }
   try { api.resize(m0.w, m0.h); } catch (e) { reportError('resize', e); }
   try { api.updateUI(true); } catch (e) { reportError('ui', e); }
 
