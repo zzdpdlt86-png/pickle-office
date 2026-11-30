@@ -31,26 +31,26 @@
     background:linear-gradient(var(--bar1),var(--bar2));
     border-bottom:1px solid #00000055; z-index:3;
   }
-  .brand{display:flex; align-items:center; gap:5px; font-weight:800; font-size:13px; white-space:nowrap; letter-spacing:-.02em}
-  .brand .ti{font-size:16px; line-height:1}
-  #clock{font-size:10.5px; font-weight:700; color:#d9b98d; font-variant-numeric:tabular-nums}
+  .brand{display:flex; align-items:center; gap:5px; font-weight:800; font-size:14px; white-space:nowrap; letter-spacing:-.02em}
+  .brand .ti{font-size:19px; line-height:1}
+  #clock{font-size:12px; font-weight:700; color:#d9b98d; font-variant-numeric:tabular-nums}
   .tools{display:flex; gap:4px; margin-left:auto}
   button{font:inherit; border:0; cursor:pointer; touch-action:manipulation; color:inherit; background:none}
   .pill{
-    display:inline-flex; align-items:center; gap:4px; min-height:34px; padding:0 9px; border-radius:11px;
-    background:#4a3626; color:#ffe6c4; font-size:11px; font-weight:800; letter-spacing:-.02em; white-space:nowrap;
+    display:inline-flex; align-items:center; gap:5px; min-height:38px; padding:0 10px; border-radius:12px;
+    background:#4a3626; color:#ffe6c4; font-size:12.5px; font-weight:800; letter-spacing:-.03em; white-space:nowrap;
     box-shadow:0 2px 0 #00000055, inset 0 1px 0 #ffffff14; transition:transform .07s ease, background .15s ease;
   }
   .pill:active{transform:translateY(1px) scale(.97)}
-  .pill .ic{font-size:13px; line-height:1}
+  .pill .ic{font-size:15px; line-height:1}
   .pill.on{background:var(--gold); color:#3a2510; box-shadow:0 2px 0 #a97a3a, inset 0 1px 0 #ffffff66}
   .pill.primary{background:var(--sky); color:#0f2c3a; box-shadow:0 2px 0 #4b8dae, inset 0 1px 0 #ffffff66}
   #stage{position:relative; flex:1 1 auto; min-height:0; overflow:hidden; background:#c58b57}
   #cv{display:block; width:100%; height:100%; touch-action:manipulation}
   #hint{
     position:absolute; left:50%; bottom:12px; transform:translateX(-50%);
-    max-width:90%; padding:8px 12px; border-radius:12px; background:#2b2118e8; color:#ffe9c9;
-    font-size:11px; font-weight:650; text-align:center; line-height:1.35;
+    max-width:90%; padding:9px 13px; border-radius:12px; background:#2b2118e8; color:#ffe9c9;
+    font-size:12.5px; font-weight:650; text-align:center; line-height:1.4;
     transition:opacity .6s ease; pointer-events:none; z-index:2;
     box-shadow:0 6px 18px #00000055;
   }
@@ -58,7 +58,7 @@
   #diag{
     position:absolute; left:8px; right:8px; top:8px; z-index:5;
     display:none; padding:6px 9px; border-radius:10px;
-    background:#3a1f16ee; color:#ffd9c2; font-size:10px; font-weight:700; line-height:1.35;
+    background:#3a1f16ee; color:#ffd9c2; font-size:11.5px; font-weight:700; line-height:1.35;
     box-shadow:0 6px 18px #00000055; white-space:pre-wrap; word-break:break-word;
     pointer-events:none;
   }
@@ -69,29 +69,30 @@
     background:linear-gradient(#241a12,#19110b);
     border-top:1px solid #00000055;
   }
-  .status{display:flex; align-items:center; gap:6px; font-size:11.5px; min-height:18px}
-  .status .ico{font-size:14px; line-height:1}
-  .status .txt{font-weight:800; color:#ffe3b8; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-  .status .sub{color:#a98f70; font-weight:700; font-size:10.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-left:auto; padding-left:6px}
-  .status .sync{flex:0 0 auto; display:inline-flex; align-items:center; gap:4px; font-size:9.5px; font-weight:750; color:#b6a58c; font-variant-numeric:tabular-nums}
-  .status .sync i{width:5px; height:5px; border-radius:50%; background:#8fae7a; box-shadow:0 0 0 1.5px #00000033 inset}
+  .status{display:flex; align-items:center; gap:7px; font-size:13.5px; min-height:22px}
+  .status .ico{font-size:17px; line-height:1}
+  .status .txt{flex:1 1 auto; min-width:0; font-weight:800; color:#ffe3b8; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .status .sub{color:#a98f70; font-weight:700; font-size:12.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-left:auto; padding-left:6px}
+  .status .act{flex:0 0 auto; display:flex; align-items:center; gap:8px}
+  .status .sync{flex:0 0 auto; display:inline-flex; align-items:center; gap:5px; font-size:12.5px; font-weight:750; color:#b6a58c; font-variant-numeric:tabular-nums}
+  .status .sync i{width:6px; height:6px; border-radius:50%; background:#8fae7a; box-shadow:0 0 0 1.5px #00000033 inset}
   .status .sync.bad{color:#c99a7a}
   .status .sync.bad i{background:#c0554d}
   .status .sync.wait i{background:#c9a24a}
-  .chips{display:flex; gap:5px; overflow-x:auto; padding:6px 0 1px; scrollbar-width:none}
+  .chips{display:flex; gap:6px; overflow-x:auto; padding:8px 0 2px; scrollbar-width:none}
   .chips::-webkit-scrollbar{display:none}
   .chip{
-    flex:0 0 auto; display:inline-flex; align-items:center; gap:4px; height:27px; padding:0 9px;
-    border-radius:999px; background:#38291d; color:#e8d2b3; font-size:10.5px; font-weight:750;
+    flex:0 0 auto; display:inline-flex; align-items:center; gap:5px; height:34px; padding:0 12px;
+    border-radius:999px; background:#38291d; color:#e8d2b3; font-size:13.5px; font-weight:750;
     border:1px solid #00000033; transition:transform .08s ease, background .15s ease;
   }
   .chip:active{transform:scale(.96)}
   .chip.sel{background:var(--gold); color:#3a2510; border-color:#c99450}
-  .chip .dot{width:6px; height:6px; border-radius:50%; background:#8fae7a; box-shadow:0 0 0 1.5px #00000022 inset}
+  .chip .dot{width:7px; height:7px; border-radius:50%; background:#8fae7a; box-shadow:0 0 0 1.5px #00000022 inset}
   /* 업무 지시: 상태 바 버튼 + 모달 */
   .taskBtn{
-    flex:0 0 auto; display:inline-flex; align-items:center; gap:3px; height:22px; padding:0 8px;
-    border-radius:8px; background:var(--sky); color:#0f2c3a; font-size:9.5px; font-weight:800; letter-spacing:-.02em;
+    flex:0 0 auto; display:inline-flex; align-items:center; gap:4px; height:32px; padding:0 12px;
+    border-radius:10px; background:var(--sky); color:#0f2c3a; font-size:13px; font-weight:800; letter-spacing:-.03em;
     white-space:nowrap; box-shadow:0 1px 0 #4b8dae, inset 0 1px 0 #ffffff55;
   }
   .taskBtn:active{transform:translateY(1px) scale(.98)}
@@ -101,72 +102,94 @@
   .sheet{
     position:absolute; left:0; right:0; bottom:0; max-height:88%; overflow:auto;
     background:linear-gradient(#2f2217,#241a12); border-top-left-radius:18px; border-top-right-radius:18px;
-    padding:12px 14px calc(14px + env(safe-area-inset-bottom)); box-shadow:0 -10px 30px #00000066;
+    padding:14px 16px calc(16px + env(safe-area-inset-bottom)); box-shadow:0 -10px 30px #00000066;
     animation:sheetIn .18s ease both;
   }
   @keyframes sheetIn{from{transform:translateY(14px); opacity:.4} to{transform:none; opacity:1}}
   .sheetHead{display:flex; align-items:center; gap:8px; margin-bottom:6px}
-  .sheetTitle{font-size:13.5px; font-weight:800; color:#ffe6c4}
-  .sheetX{margin-left:auto; width:30px; height:30px; border-radius:9px; background:#4a3626; color:#ffe6c4; font-size:17px; font-weight:800; line-height:1}
+  .sheetTitle{font-size:16.5px; font-weight:800; color:#ffe6c4}
+  .sheetX{margin-left:auto; width:40px; height:40px; border-radius:11px; background:#4a3626; color:#ffe6c4; font-size:20px; font-weight:800; line-height:1}
   .sheetX:active{transform:scale(.95)}
-  .lab{font-size:10.5px; font-weight:800; color:#c8a87f; margin:9px 0 5px; letter-spacing:-.01em}
+  .lab{font-size:13.5px; font-weight:800; color:#c8a87f; margin:12px 0 7px; letter-spacing:-.01em}
   .whoList{display:flex; flex-wrap:wrap; gap:5px}
   .who{
-    display:inline-flex; align-items:center; gap:4px; height:28px; padding:0 9px; border-radius:999px;
-    background:#38291d; color:#e8d2b3; font-size:10.5px; font-weight:750; border:1px solid #00000033;
+    display:inline-flex; align-items:center; gap:5px; height:36px; padding:0 12px; border-radius:999px;
+    background:#38291d; color:#e8d2b3; font-size:14px; font-weight:750; border:1px solid #00000033;
   }
-  .who .r{opacity:.7; font-weight:700}
+  .who .r{opacity:.7; font-weight:700; font-size:.84em}
   .who.sel{background:var(--sky); color:#0f2c3a; border-color:#4b8dae}
   .who.sel .r{opacity:.85}
   .who:active{transform:scale(.97)}
   #taskText{
-    width:100%; min-height:70px; resize:vertical; border-radius:10px; border:1px solid #00000055;
-    background:#1d150e; color:#ffe9c9; padding:9px 10px; font:inherit; font-size:12px; line-height:1.45;
+    width:100%; min-height:96px; resize:vertical; border-radius:12px; border:1px solid #00000055;
+    background:#1d150e; color:#ffe9c9; padding:11px 12px; font:inherit; font-size:16px; line-height:1.5;
   }
   #taskText::placeholder{color:#8a7a66}
   #taskText:focus{outline:2px solid #7fc8e899; border-color:#7fc8e8}
   .prev{
-    margin-top:7px; padding:7px 9px; border-radius:9px; background:#1d150e; color:#b29a7d;
-    font-size:10.5px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+    margin-top:9px; padding:9px 11px; border-radius:10px; background:#1d150e; color:#b29a7d;
+    font-size:14px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
     -webkit-user-select:all; user-select:all;
   }
   .copyBtn{
-    width:100%; margin-top:10px; height:40px; border-radius:11px; background:var(--gold); color:#3a2510;
-    font-size:12.5px; font-weight:800; box-shadow:0 2px 0 #a97a3a, inset 0 1px 0 #ffffff66;
+    width:100%; margin-top:12px; height:50px; border-radius:13px; background:var(--gold); color:#3a2510;
+    font-size:16px; font-weight:800; box-shadow:0 2px 0 #a97a3a, inset 0 1px 0 #ffffff66;
   }
   .copyBtn:active{transform:translateY(1px) scale(.99)}
-  .tip{margin:8px 0 0; font-size:9.5px; line-height:1.4; color:#9a8f80; font-weight:650; text-align:center}
+  .tip{margin:10px 0 0; font-size:12px; line-height:1.45; color:#9a8f80; font-weight:650; text-align:center}
   #toast{
     position:fixed; left:50%; bottom:calc(86px + env(safe-area-inset-bottom)); transform:translate(-50%,10px);
     z-index:30; max-width:88%; padding:10px 14px; border-radius:12px; background:#2b2118f5; color:#ffe9c9;
-    font-size:11.5px; font-weight:800; text-align:center; line-height:1.35; box-shadow:0 8px 22px #00000066;
+    font-size:13.5px; font-weight:800; text-align:center; line-height:1.4; box-shadow:0 8px 22px #00000066;
     opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease;
   }
   #toast.show{opacity:1; transform:translate(-50%,0)}
   @media (orientation:landscape) and (max-height:540px){
     header{padding:calc(3px + env(safe-area-inset-top)) 8px 3px; gap:5px}
-    .brand{font-size:11.5px}
-    .brand .ti{font-size:14px}
-    .pill{min-height:29px; padding:0 8px; font-size:10px; border-radius:9px}
-    .pill .ic{font-size:12px}
-    footer{padding:4px 8px calc(4px + env(safe-area-inset-bottom))}
-    .status{font-size:10.5px; min-height:15px}
-    .chips{padding-top:3px}
-    .chip{height:23px; font-size:9.5px; padding:0 8px}
-    #hint{font-size:10px; bottom:7px; padding:6px 10px}
+    .brand{font-size:13px}
+    .brand .ti{font-size:16px}
+    .pill{min-height:34px; padding:0 9px; font-size:12px; border-radius:10px}
+    .pill .ic{font-size:14px}
+    footer{padding:5px 8px calc(5px + env(safe-area-inset-bottom))}
+    .status{font-size:12.5px; min-height:18px}
+    .chips{padding-top:4px}
+    .chip{height:30px; font-size:12.5px; padding:0 10px}
+    .taskBtn{height:28px; font-size:12px; padding:0 9px}
+    #hint{font-size:11.5px; bottom:7px; padding:7px 11px}
+    /* 가로 모달: 스크롤 없이 한 화면에 들어오게 */
+    .sheet{max-height:94%; padding-top:10px; padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+    .sheetTitle{font-size:15px}
+    .sheetX{width:32px; height:32px; font-size:17px}
+    .lab{margin:7px 0 4px; font-size:12.5px}
+    .who{height:29px; font-size:13px; padding:0 10px}
+    #taskText{min-height:50px; font-size:15px; padding:8px 10px}
+    .prev{margin-top:6px; padding:7px 9px; font-size:13px}
+    .copyBtn{height:40px; margin-top:6px; font-size:15px}
+    .tip{margin-top:6px; font-size:11px}
+  }
+  @media (max-width:560px){
+    #clock{display:none}
+  }
+  @media (max-width:500px){
+    .brand .tx{display:none}
   }
   @media (max-width:430px){
-    #clock{display:none}
-    .brand{font-size:12px; gap:4px}
-    .brand .ti{font-size:15px}
-    .pill{padding:0 8px; font-size:10.5px; gap:3px; min-height:32px}
-    .pill .ic{font-size:12px}
+    .brand{font-size:13.5px; gap:4px}
+    .brand .tx{display:none}
+    .brand .ti{font-size:18px}
+    .pill{padding:0 9px; font-size:12.5px; gap:4px; min-height:38px}
+    .pill .ic{font-size:14px}
     header{gap:5px; padding-left:8px; padding-right:8px}
     .status .sub{display:none}
+    /* 좁은 화면: 상태 문구는 한 줄 전체, 업무 지시 버튼과 동기화는 아랫줄 */
+    .status{flex-wrap:wrap; row-gap:7px}
+    .status .act{flex:1 1 100%; margin-left:0; justify-content:space-between}
+    /* 하단바가 두 줄이 되었으니 토스트도 그 위로 */
+    #toast{bottom:calc(132px + env(safe-area-inset-bottom))}
   }
   @media (max-width:374px){
     .brand .tx{display:none}
-    .pill{padding:0 7px; font-size:10px}
+    .pill{padding:0 8px; font-size:11.5px; letter-spacing:-.04em}
     .status .sub{display:none}
   }</style>
 </head>
@@ -191,8 +214,10 @@
       <span class="ico" id="stIco">🏢</span>
       <span class="txt" id="stTxt">자유 업무 · 7명 근무 중</span>
       <span class="sub" id="stSub">피클 회의실</span>
+      <span class="act">
       <button id="btnTask" class="taskBtn" type="button" aria-haspopup="dialog">📩 업무 지시</button>
       <span class="sync" id="sync" title="status.json 동기화 상태"><i></i><span id="syncTxt">불러오는 중</span></span>
+      </span>
     </div>
     <div class="chips" id="chips"></div>
   </footer>
@@ -1366,7 +1391,7 @@ function createApp(opts) {
     rr(g, b.x, b.y, b.w, b.h, 6 * U); g.fill();
     // 상단 제목
     const s = b.w / 384;
-    txt(g, 'PICKLE LAB · 주간 안건', b.x + b.w * 0.5, b.y + b.h * 0.14, 17 * U * s, '#7a6a55', 'center', 800);
+    txt(g, 'PICKLE LAB · 주간 안건', b.x + b.w * 0.5, b.y + b.h * 0.14, 20 * U * s, '#7a6a55', 'center', 800);
     const chips = [['FCBGA', '#e07a5f'], ['TGV', '#4f9bb5'], ['RDL', '#8fb08a'], ['AI', '#b48bd0']];
     let cx = b.x + b.w * 0.12;
     const cy = b.y + b.h * 0.34;
@@ -1377,7 +1402,7 @@ function createApp(opts) {
       g.globalAlpha = 1;
       g.strokeStyle = col; g.lineWidth = 2 * U * s;
       rr(g, cx, cy - chh / 2, cw, chh, 8 * U * s); g.stroke();
-      txt(g, label, cx + cw / 2, cy + 1, 12.5 * U * s, shade(col, -0.28), 'center', 800);
+      txt(g, label, cx + cw / 2, cy + 1, 14.5 * U * s, shade(col, -0.28), 'center', 800);
       cx += cw + 8 * U * s;
     }
     // 도표
@@ -1390,7 +1415,7 @@ function createApp(opts) {
       rr(g, bx, by - bh / 2, bw, bh, 7 * U * s); g.fill();
       g.strokeStyle = '#c7bda8'; g.lineWidth = 1.6 * U * s;
       rr(g, bx, by - bh / 2, bw, bh, 7 * U * s); g.stroke();
-      txt(g, boxes[i], bx + bw / 2, by + 1, 11 * U * s, '#6b5c47', 'center', 700);
+      txt(g, boxes[i], bx + bw / 2, by + 1, 13 * U * s, '#6b5c47', 'center', 700);
       if (i < 2) {
         g.strokeStyle = '#a89a80'; g.lineWidth = 1.8 * U * s;
         g.beginPath();
@@ -1408,13 +1433,13 @@ function createApp(opts) {
       g.save(); g.translate(nx, ny); g.rotate((i - 1) * 0.05);
       g.fillStyle = col; rr(g, -nw / 2, -nh / 2, nw, nh, 3 * U * s); g.fill();
       g.fillStyle = 'rgba(0,0,0,0.06)'; g.fillRect(-nw / 2, -nh / 2, nw, 4 * U * s);
-      txt(g, label, 0, 2, 10 * U * s, '#6b5c47', 'center', 700);
+      txt(g, label, 0, 2, 11.5 * U * s, '#6b5c47', 'center', 700);
       g.restore();
     });
     // 지식베이스 카운터 (status.json 값)
     if (b.w > 330) {
-      txt(g, kbLine(), b.x + b.w * 0.10, b.y + b.h * 0.855, 10.5 * U * s, '#9a8b74', 'start', 700);
-      txt(g, kbBits(), b.x + b.w * 0.10, b.y + b.h * 0.945, 8.6 * U * s, '#b3a48b', 'start', 700);
+      txt(g, kbLine(), b.x + b.w * 0.10, b.y + b.h * 0.855, 12 * U * s, '#9a8b74', 'start', 700);
+      txt(g, kbBits(), b.x + b.w * 0.10, b.y + b.h * 0.945, 9.8 * U * s, '#b3a48b', 'start', 700);
     }
     // 마커 트레이
     g.fillStyle = '#b6c0c4';
@@ -2244,14 +2269,16 @@ function createApp(opts) {
   }
 
   /* ---------- 말풍선 ---------- */
-  function drawBubbleFor(g, ch) {
+  function drawBubbleFor(g, ch, placed) {
     const b = ch.bubble;
     if (!b) return;
     const L = app.L, U = L.U;
-    const size = (L.W / app.cssW) * 10.4; // ≈10.4 css px
+    // 글자 크기는 화면 폭과 상관없이 CSS 픽셀 기준으로 잡는다(모바일에서 확대)
+    const wp = W / Math.max(200, app.cssW); // CSS px → 월드 단위
+    const size = wp * (app.cssW >= 430 ? 13.2 : 13.6); // ≈13.2~13.6 css px (기존 10.4의 약 1.3배)
     const f = '700 ' + size + 'px system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
     g.font = f;
-    const maxW = (L.W / app.cssW) * 148;
+    const maxW = wp * 178;
     const words = b.text.split(' ');
     const lines = [];
     let cur = '';
@@ -2261,37 +2288,64 @@ function createApp(opts) {
       else cur = test;
     }
     if (cur) lines.push(cur);
-    const lh = size * 1.34;
+    const lh = size * 1.32;
     let tw = 0;
     for (const ln of lines) tw = Math.max(tw, g.measureText(ln).width);
-    const padX = size * 0.72, padY = size * 0.56;
+    const padX = size * 0.80, padY = size * 0.60;
     const bw = Math.min(maxW + padX * 2, tw + padX * 2);
     const bh = lines.length * lh + padY * 2;
+    // 화면 가장자리에서 잘리지 않도록 여백을 두고 가둔다
+    const edge = wp * 8;
     const headTop = (ch._top || ch.y - L.CH) - 8 * U;
-    let bx = cl(ch.x - bw / 2, 12, L.W - 12 - bw);
-    let by = headTop - bh - 10 * U;
-    if (by < 8) by = ch.y + 12 * U;
+    let bx = cl(ch.x - bw / 2, edge, Math.max(edge, L.W - edge - bw));
+    if (bw > L.W - edge * 2) bx = edge;
+    let by = headTop - bh - size * 0.85;
+    let tailUp = false;
+    if (by < edge) {
+      // 머리 위 공간이 없으면 캐릭터 아래쪽에 그린다
+      by = cl(ch.y + 10 * U, edge, Math.max(edge, L.H - bh - edge));
+      tailUp = by >= headTop;
+    }
+    by = cl(by, edge, Math.max(edge, L.H - bh - edge));
+    // 앞서 그린 말풍선과 겹치면 위(공간이 없으면 아래)로 비켜 그린다
+    if (placed) {
+      for (let k = 0; k < 4; k++) {
+        let hit = null;
+        for (const r of placed) {
+          if (bx < r.x + r.w && r.x < bx + bw && by < r.y + r.h && r.y < by + bh) { hit = r; break; }
+        }
+        if (!hit) break;
+        const up = hit.y - bh - size * 0.45;
+        const down = hit.y + hit.h + size * 0.45;
+        if (up >= edge) by = up;
+        else if (down + bh <= L.H - edge) by = down;
+        else break;
+      }
+      tailUp = by > headTop;
+    }
     const app_t = b.t;
     const alpha = Math.min(1, app_t * 6) * (b.dur - app_t < 0.35 ? Math.max(0, (b.dur - app_t) / 0.35) : 1);
     g.globalAlpha = alpha;
+    const R = Math.max(9 * U, size * 0.62); // 모서리 둥글기
+    const hw = size * 0.66, th = size * 0.90; // 꼬리 반폭 · 높이
     // 그림자
     g.fillStyle = 'rgba(40,24,10,0.18)';
-    rr(g, bx + 2, by + 4, bw, bh, 12 * U); g.fill();
+    rr(g, bx + 3, by + 5, bw, bh, R); g.fill();
+    // 꼬리 (몸통 뒤에 먼저 그려 테두리가 겹치지 않게)
+    const tx = cl(ch.x, bx + R + hw, bx + bw - R - hw);
+    g.fillStyle = '#fffdf6'; g.strokeStyle = '#4a3423'; g.lineWidth = 2.4 * U;
+    if (tailUp) {
+      g.beginPath(); g.moveTo(tx - hw, by + 2); g.lineTo(tx, by - th); g.lineTo(tx + hw, by + 2); g.closePath(); g.fill();
+      g.beginPath(); g.moveTo(tx - hw, by + 1); g.lineTo(tx, by - th); g.lineTo(tx + hw, by + 1); g.stroke();
+    } else {
+      g.beginPath(); g.moveTo(tx - hw, by + bh - 2); g.lineTo(tx, by + bh + th); g.lineTo(tx + hw, by + bh - 2); g.closePath(); g.fill();
+      g.beginPath(); g.moveTo(tx - hw, by + bh); g.lineTo(tx, by + bh + th); g.lineTo(tx + hw, by + bh); g.stroke();
+    }
+    // 몸통
     g.fillStyle = '#fffdf6';
-    rr(g, bx, by, bw, bh, 12 * U); g.fill();
+    rr(g, bx, by, bw, bh, R); g.fill();
     g.strokeStyle = '#4a3423'; g.lineWidth = 2.4 * U;
-    rr(g, bx, by, bw, bh, 12 * U); g.stroke();
-    // 꼬리
-    const tx = cl(ch.x, bx + 16 * U, bx + bw - 16 * U);
-    g.beginPath();
-    g.moveTo(tx - 8 * U, by + bh - 1);
-    g.lineTo(tx + 8 * U, by + bh - 1);
-    g.lineTo(tx, by + bh + 11 * U);
-    g.closePath();
-    g.fillStyle = '#fffdf6'; g.fill();
-    g.strokeStyle = '#4a3423'; g.lineWidth = 2.4 * U;
-    g.beginPath(); g.moveTo(tx - 8 * U, by + bh); g.lineTo(tx, by + bh + 11 * U); g.lineTo(tx + 8 * U, by + bh); g.stroke();
-    g.fillStyle = '#fffdf6'; g.fillRect(tx - 7 * U, by + bh - 3 * U, 14 * U, 4 * U);
+    rr(g, bx, by, bw, bh, R); g.stroke();
     // 텍스트
     g.textAlign = 'center'; g.textBaseline = 'middle';
     lines.forEach((ln, i) => {
@@ -2299,6 +2353,7 @@ function createApp(opts) {
       g.fillText(ln, bx + bw / 2, by + padY + lh * (i + 0.5));
     });
     g.globalAlpha = 1;
+    if (placed) placed.push({ x: bx, y: by, w: bw, h: bh });
   }
 
   /* ---------- 동적 레이어 ---------- */
@@ -2319,7 +2374,7 @@ function createApp(opts) {
     const bx = b.x + b.w - bw - 10, by = b.y + 8;
     g.fillStyle = '#fffdf6'; rr(g, bx, by, bw, bh, 4); g.fill();
     g.fillStyle = badge[1]; rr(g, bx + 4, by + 4, bw - 8, bh - 8, 3); g.fill();
-    g.font = '800 ' + (11 * (b.w / 384)) + 'px system-ui,sans-serif';
+    g.font = '800 ' + (12.5 * (b.w / 384)) + 'px system-ui,sans-serif';
     g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
     g.fillText(badge[0], bx + bw / 2, by + bh / 2 + 0.5);
 
@@ -2370,7 +2425,8 @@ function createApp(opts) {
 
     // 말풍선
     const bubbles = app.chars.filter((c) => c.bubble).sort((a, b2) => a.y - b2.y);
-    for (const c of bubbles) { try { drawBubbleFor(g, c); } catch (e) { reportError('bubble', e); } }
+    const placed = [];
+    for (const c of bubbles) { try { drawBubbleFor(g, c, placed); } catch (e) { reportError('bubble', e); } }
   }
 
   /* ---------- 프레임 ---------- */
