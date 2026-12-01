@@ -3300,6 +3300,8 @@ function initDetailModal(api, taskApi) {
     if (exKo) para(exKo, 'dMuted');
     const tip = pickStr(d.tip, d.note);
     if (tip) { sec('어감 포인트'); para(tip); }
+    const lk = d.link && typeof d.link === 'object' ? d.link : {};
+    link(pickStr(lk.label) || '📚 누적 영어 문장 보기', pickStr(lk.url) || './english.html');
     copyBtn('📋 오늘의 문장 복사', phrase);
   }
 
