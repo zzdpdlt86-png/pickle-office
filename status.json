@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 08:05 KST",
+  "updated_at": "2026-12-01 09:06 KST",
   "kb": {
     "total": 32,
     "fcbga": 12,
@@ -22,7 +22,7 @@
     {
       "name": "초급 영어",
       "at": "09:01",
-      "state": "대기"
+      "state": "완료"
     },
     {
       "name": "AI 활용 팁",
@@ -40,7 +40,7 @@
     "owl": "지식베이스 32건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "12월 첫날! 벌리기보다 한 가지를 깔끔히 마무리하기 좋은 날이에요.",
-    "dog": "I'll get back to you soon.",
+    "dog": "Could you say that again?",
     "squirrel": "오후 1시에 3분 실전 AI 팁!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!"
   },
@@ -62,12 +62,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-11-30",
-      "phrase": "I'll get back to you soon.",
-      "meaning": "확인하고 곧 다시 연락드릴게요. (바로 말씀드릴게요.)",
-      "example": "A: Can you check the data by today?\nB: Let me look into it. I'll get back to you soon.",
-      "exampleKo": "A: 오늘까지 데이터 확인 가능할까요?\nB: 살펴보고 곧 다시 말씀드릴게요.",
-      "tip": "\"아일 겟 백 투 유 순\" · 당장 답하기 애매한 질문을 받았을 때 시간을 벌면서 정중하게 마무리하는 표현이에요. get back to ~는 '~에게 다시 답하다'라는 뜻으로 회사에서도 일상에서도 자주 씁니다."
+      "asOf": "2026-12-01 09:06",
+      "phrase": "Could you say that again?",
+      "meaning": "다시 한 번 말씀해 주시겠어요? (1/2 신규)",
+      "example": "A: The gate changed to B12.\nB: Sorry, could you say that again?",
+      "exampleKo": "A: 탑승구가 B12로 바뀌었어요.\nB: 죄송한데 다시 한 번 말씀해 주시겠어요?",
+      "tip": "\"쿠쥬 세이 댓 어겐?\" · 상대방 말을 놓쳤을 때 \"What?\"보다 훨씬 정중하고 자연스럽게 다시 묻는 만능 표현이에요. 해외여행이나 회의에서도 바로 써먹기 좋습니다."
     },
     "squirrel": {
       "asOf": "2026-11-30",
