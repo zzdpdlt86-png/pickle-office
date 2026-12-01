@@ -67,7 +67,11 @@
       "meaning": "얼마나 걸리나요? (2/2 복습)",
       "example": "A: Let's order some food here.\nB: Sounds good. How long does it take to arrive?",
       "exampleKo": "A: 여기서 음식 좀 시키자.\nB: 좋아. 도착하는 데 얼마나 걸려?",
-      "tip": "오후 1시 문장 복습! 뒤에 'to + 동사'를 붙이면 '~하는 데 얼마나 걸리나요?'로 바로 확장할 수 있어요."
+      "tip": "오후 1시 문장 복습! 뒤에 'to + 동사'를 붙이면 '~하는 데 얼마나 걸리나요?'로 바로 확장할 수 있어요.",
+      "link": {
+        "label": "📚 누적 영어 문장 보기",
+        "url": "./english.html"
+      }
     },
     "squirrel": {
       "asOf": "2026-12-01",
