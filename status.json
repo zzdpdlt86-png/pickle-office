@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 13:05 KST",
+  "updated_at": "2026-12-01 15:05 KST",
   "kb": {
     "total": 32,
     "fcbga": 12,
@@ -40,7 +40,7 @@
     "owl": "지식베이스 32건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "12월 첫날! 벌리기보다 한 가지를 깔끔히 마무리하기 좋은 날이에요.",
-    "dog": "How long does it take?",
+    "dog": "How long does it take? (복습)",
     "squirrel": "AI 뻥 걸러내는 3단 역검증 프롬프트!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!"
   },
@@ -62,12 +62,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-01 13:05",
+      "asOf": "2026-12-01 15:05",
       "phrase": "How long does it take?",
-      "meaning": "얼마나 걸리나요? (1/2 신규)",
-      "example": "A: Let's take the shuttle bus to the resort.\nB: Good idea! How long does it take?",
-      "exampleKo": "A: 리조트까지 셔틀버스 타고 가자.\nB: 좋아! 얼마나 걸려?",
-      "tip": "하우 롱 더짓 테이크처럼 does it을 자연스럽게 이어 읽으면 부드러워요. 이동·대기·작업 시간을 물을 때 어디서나 쓰기 좋습니다."
+      "meaning": "얼마나 걸리나요? (2/2 복습)",
+      "example": "A: Let's order some food here.\nB: Sounds good. How long does it take to arrive?",
+      "exampleKo": "A: 여기서 음식 좀 시키자.\nB: 좋아. 도착하는 데 얼마나 걸려?",
+      "tip": "오후 1시 문장 복습! 뒤에 'to + 동사'를 붙이면 '~하는 데 얼마나 걸리나요?'로 바로 확장할 수 있어요."
     },
     "squirrel": {
       "asOf": "2026-12-01",
