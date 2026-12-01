@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 19:05 KST",
+  "updated_at": "2026-12-01 21:05 KST",
   "kb": {
     "total": 32,
     "fcbga": 12,
@@ -40,7 +40,7 @@
     "owl": "지식베이스 32건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "12월 첫날! 벌리기보다 한 가지를 깔끔히 마무리하기 좋은 날이에요.",
-    "dog": "Do you take credit cards? (복습)",
+    "dog": "Can I have the bill, please?",
     "squirrel": "AI 뻥 걸러내는 3단 역검증 프롬프트!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "사진만 주시면 카드뉴스 뚝딱 만들어 드려요!"
@@ -63,12 +63,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-01 19:05",
-      "phrase": "Do you take credit cards?",
-      "meaning": "신용카드 되나요? (2/2 복습)",
-      "example": "A: Excuse me, do you take credit cards?\nB: Sorry, cash only for orders under ten dollars.",
-      "exampleKo": "A: 실례지만, 신용카드 되나요?\nB: 죄송하지만 10달러 미만은 현금만 됩니다.",
-      "tip": "오후 5시 문장 복습! 현금만 되는지 확인할 때는 Cash only, or do you take cards?처럼 줄여서도 자주 써요.",
+      "asOf": "2026-12-01 21:05",
+      "phrase": "Can I have the bill, please?",
+      "meaning": "계산서 좀 주시겠어요? (1/2 신규)",
+      "example": "A: Excuse me, can I have the bill, please?\nB: Sure, I'll bring it right over.",
+      "exampleKo": "A: 저기요, 계산서 좀 주시겠어요?\nB: 네, 바로 가져다드릴게요.",
+      "tip": "식당에서 계산할 때 가장 자연스러운 표현이에요. bill 대신 check를 써서 Can I have the check, please?라고 해도 똑같이 통합니다.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
