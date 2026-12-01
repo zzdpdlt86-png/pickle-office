@@ -305,7 +305,7 @@
   <footer id="panel">
     <div class="status">
       <span class="ico" id="stIco">🏢</span>
-      <span class="txt" id="stTxt">자유 업무 · 7명 근무 중</span>
+      <span class="txt" id="stTxt">자유 업무 · 8명 근무 중</span>
       <span class="sub" id="stSub">피클 회의실</span>
       <span class="act">
       <button id="btnTask" class="taskBtn" type="button" aria-haspopup="dialog">📩 업무 지시</button>
@@ -398,9 +398,10 @@ const SPECIES = {
   dog:      { name: '강아지', role: '영어 코치',      emoji: '🐶', tag: 'A',  brief: '영어', fur: '#e0b273', fur2: '#fff0d2', dark: '#6b4a26', accent: '#e0574f', accent2: '#4d1c18' },
   squirrel: { name: '다람쥐', role: 'AI 팁 큐레이터', emoji: '🐿️', tag: 'AI', brief: 'AI 팁', fur: '#c98b5e', fur2: '#f8e1c9', dark: '#57381d', accent: '#7fae6a', accent2: '#2c4423' },
   penguin:  { name: '펭귄',   role: '해외여행 계획',  emoji: '🐧', tag: '✈️', brief: '해외여행', fur: '#31406e', fur2: '#eaf5fd', dark: '#1c2647', accent: '#8ed4ef', accent2: '#0f3a4c' },
+  rabbit:   { name: '토끼',   role: 'SNS·콘텐츠 크리에이터', emoji: '🐰', tag: '📷', brief: 'SNS·콘텐츠', fur: '#f3e6da', fur2: '#fffaf3', dark: '#a2866f', accent: '#e88fa8', accent2: '#7a2f45' },
 };
 
-const CAST = ['tiger', 'owl', 'fox', 'cat', 'dog', 'squirrel', 'penguin'];
+const CAST = ['tiger', 'owl', 'fox', 'cat', 'dog', 'squirrel', 'penguin', 'rabbit'];
 
 /* ============================================================
    1-b. 실시간 상태 (status.json)
@@ -430,6 +431,7 @@ const LIVE = {
     dog: "I'll get back to you soon.",
     squirrel: '내일부터 3분 실전 AI 팁!',
     penguin: '해외여행 갈 때 언제든 불러주세요!',
+    rabbit: '사진만 주시면 카드뉴스 뚝딱 만들어 드려요!',
   },
   details: {},
   onFirst: null,
@@ -639,6 +641,11 @@ const LINES = {
       '항공권·숙소·동선까지 한 번에 챙겨 드릴게요!',
       '여권 만료일 체크도 잊지 마세요 ✈️',
     ],
+    rabbit: [
+      '사진만 주시면 카드뉴스 뚝딱 만들어 드려요!',
+      '인스타는 4:5 비율이 제일 잘 보여요.',
+      '오늘 소재는 주말 맛집 사진으로 가 볼까요?',
+    ],
   },
   work: {
     tiger: ['형섭님, 오늘 할 일 정리해 뒀어요!', '조용히 일할게요, 필요하면 부르세요 ㅎ', '레주메 초안, 언제든 시작할 수 있어요.', '매번 허락 받기 모드로 지킬게요 ㅎ'],
@@ -648,6 +655,7 @@ const LINES = {
     dog: ['영어 한 문장 외우는 중!', "Let's go over it one more time!", 'Good morning, 형섭님!', '발음 연습 세 번만 더!'],
     squirrel: ['이번 주 AI 트렌드 정리 중!', '프롬프트는 짧고 구체적으로!', '새 자동화 아이디어 찾는 중이에요.', '이 팁은 내일 아침에 쓸 수 있어요.'],
     penguin: ['해외여행 갈 때 언제든 불러주세요!', '항공권·숙소·동선까지 한 번에 챙겨 드릴게요!', '여권 만료일 체크도 잊지 마세요 ✈️', '다음 연휴에 어디 가고 싶으세요?'],
+    rabbit: ['사진만 주시면 카드뉴스 뚝딱 만들어 드려요!', '카드뉴스 시안 다듬는 중이에요.', '릴스 30초 대본 쓰는 중!', '사진 구도 한 번만 봐 드릴까요?'],
   },
   tea: {
     tiger: ['잠깐 쉬어 가요~ ㅎ', '커피는 제가 타 올게요!'],
@@ -657,6 +665,7 @@ const LINES = {
     dog: ['Coffee break! ☕', 'This is delicious!'],
     squirrel: ['간식 먹으면서 팁 하나 더!', '다람쥐는 저장이 취미예요.'],
     penguin: ['여행지 카페 리스트 정리해 둘게요 ☕', '이 자리 좋네요, 다음 여행 계획 짜기 딱이에요!'],
+    rabbit: ['이 카페 사진, 카드뉴스로 쓰면 좋겠어요 📷', '콘텐츠 소재는 늘 주변에 있네요!'],
   },
   tap: {
     tiger: ['네, 형섭님! 뭐 도와드릴까요?', 'ㅎ 여기 있어요!', '회의 소집해 볼까요?'],
@@ -666,6 +675,7 @@ const LINES = {
     dog: ['Woof! 같이 공부해요!', "Let's practice!", '한 문장만 따라 해 봐요!'],
     squirrel: ['꿀팁 하나 드릴까요?', '이번 주 AI 소식 들려드릴게요.', '자동화로 시간 아껴요!'],
     penguin: ['어디로 떠나고 싶으세요? 일정 짜 드릴게요!', '항공권 언제 끊으면 좋을지 봐 드릴까요?', '여권 유효기간 6개월 규칙, 알고 계세요?'],
+    rabbit: ['카드뉴스 만들어 드릴까요? 사진 주세요!', '인스타 본문·해시태그 뽑아 드려요.', '숏폼 대본 필요하세요?'],
   },
 };
 
@@ -763,23 +773,25 @@ function createApp(opts) {
         { x: L.lounge.cx - 215, y: L.lounge.cy - 6 }, { x: L.lounge.cx - 100, y: L.lounge.cy - 8 },
         { x: L.lounge.cx + 4, y: L.lounge.cy + 54 }, { x: L.lounge.cx + 104, y: L.lounge.cy + 8 },
         { x: L.lounge.cx + 215, y: L.lounge.cy + 2 }, { x: L.lounge.cx - 310, y: L.lounge.cy + 30 },
+        { x: L.lounge.cx + 310, y: L.lounge.cy + 34 },
       ];
       if (a1[1] - a1[0] >= 92 && y2 - y1 >= 205) {
         // 2줄 2칸이 다 들어가는 화면
         L.teaSpots = [
           { x: a1[0], y: Math.round(y1) }, { x: a1[1], y: Math.round(y1) },
           { x: a2[0], y: Math.round(y2) }, { x: a2[1], y: Math.round(y2) },
+          { x: L.lounge.cx - 215, y: L.lounge.cy - 6 },
           { x: L.lounge.cx - 100, y: L.lounge.cy - 8 }, { x: L.lounge.cx + 104, y: L.lounge.cy + 8 },
           { x: L.lounge.cx + 4, y: L.lounge.cy + 54 },
         ];
       } else {
         // 세로가 짧아 커피 앞에 한 자리만: 나머지는 라운지에 넓게
-        L.teaSpots = [{ x: a1[1], y: Math.round(y1) }].concat(loungeSpots.slice(0, 6));
+        L.teaSpots = [{ x: a1[1], y: Math.round(y1) }].concat(loungeSpots.slice(0, 7));
       }
     } else {
       L.lounge = null;
       L.coffee = { x: 800, y: wallY + Math.round(8 * U), w: 176, h: Math.round(L.CH * 0.72) };
-      // 커피 코너 앞쪽 + 테이블 바로 앞쪽에 7자리를 서로 떨어뜨려 둔다
+      // 커피 코너 앞쪽 + 테이블 바로 앞쪽에 서로 떨어뜨려 둔다 (8자리)
       L.teaSpots = [
         { x: L.coffee.x + L.coffee.w * 0.25, y: L.coffee.y + L.coffee.h + 34 },
         { x: L.coffee.x + L.coffee.w * 0.78, y: L.coffee.y + L.coffee.h + 48 },
@@ -788,6 +800,7 @@ function createApp(opts) {
         { x: 700, y: Math.round(wallY + L.floor * 0.85) },
         { x: 620, y: Math.round(wallY + L.floor * 0.88) },
         { x: 496, y: Math.round(wallY + L.floor * 0.89) },
+        { x: 350, y: Math.round(wallY + L.floor * 0.89) },
       ];
     }
     // 화면 밖으로 나가지 않게만 보정(자리는 이미 테이블을 피해 골라 둠)
@@ -796,7 +809,7 @@ function createApp(opts) {
       y: Math.round(cl(p.y, wallY + 86, H - 40)),
     }));
 
-    // 회의실 테이블 의자 (7마리 전원이 겹치지 않게 앉도록 7석)
+    // 회의실 테이블 의자 (8마리 전원이 겹치지 않게 앉도록 8석)
     const t = L.table;
     L.chairs = [
       { x: Math.round(t.cx - t.rx * 0.62), y: Math.round(t.cy - t.ry * 0.52), view: 'front', side: 'far' },
@@ -804,8 +817,9 @@ function createApp(opts) {
       { x: Math.round(t.cx + t.rx * 0.62), y: Math.round(t.cy - t.ry * 0.52), view: 'front', side: 'far' },
       { x: Math.round(t.cx - t.rx - 34 * U), y: Math.round(t.cy + t.ry * 0.30), view: 'front', side: 'left' },
       { x: Math.round(t.cx + t.rx + 34 * U), y: Math.round(t.cy + t.ry * 0.30), view: 'front', side: 'right' },
-      { x: Math.round(t.cx - t.rx * 0.42), y: Math.round(t.cy + t.ry * 1.05 + 46 * U), view: 'front', turn: 0.55, side: 'near' },
-      { x: Math.round(t.cx + t.rx * 0.42), y: Math.round(t.cy + t.ry * 1.05 + 46 * U), view: 'front', turn: -0.55, side: 'near' },
+      { x: Math.round(t.cx - t.rx * 0.62), y: Math.round(t.cy + t.ry * 1.05 + 46 * U), view: 'front', turn: 0.55, side: 'near' },
+      { x: Math.round(t.cx + t.rx * 0.62), y: Math.round(t.cy + t.ry * 1.05 + 46 * U), view: 'front', turn: -0.55, side: 'near' },
+      { x: Math.round(t.cx), y: Math.round(t.cy + t.ry * 1.05 + 46 * U), view: 'front', turn: 0, side: 'near' },
     ];
 
     // 개인 책상 (소품은 캐릭터 좌석을 피해 배치)
@@ -1076,7 +1090,7 @@ function createApp(opts) {
     app.mode = m;
     app.chars.forEach((c) => { c.stretch = 0; c.lookBack = 0; });
     if (m === 'work') {
-      const order = ['owl', 'fox', 'cat', 'dog', 'squirrel', 'penguin', 'tiger'];
+      const order = ['owl', 'fox', 'cat', 'dog', 'squirrel', 'penguin', 'rabbit', 'tiger'];
       order.forEach((id, i) => {
         const ch = byId(app.chars, id);
         const spot = L.workSpots[i % L.workSpots.length];
@@ -1086,6 +1100,8 @@ function createApp(opts) {
           ch.roamT = rnd(2, 4.4) + i * 0.9;
           // 여행 담당 펭귄은 라운지·창가 쪽에서 자주 어슬렁거린다
           if (id === 'penguin') ch.roamT = rnd(1.6, 3.2);
+          // 콘텐츠 담당 토끼는 사진 찍으러 이리저리 돌아다닌다
+          if (id === 'rabbit') ch.roamT = rnd(2.2, 4.0);
           goSit(ch, spot, spot.kind === 'table' ? 'table' : spot.kind === 'stand' ? 'study' : 'desk');
         }
       });
@@ -1243,7 +1259,7 @@ function createApp(opts) {
       app.meetingT -= dt;
       if (app.meetingT <= 0) {
         app.meetingT = 5.2;
-        const order = ['tiger', 'owl', 'penguin', 'fox', 'squirrel', 'cat', 'dog'];
+        const order = ['tiger', 'owl', 'penguin', 'fox', 'squirrel', 'cat', 'dog', 'rabbit'];
         const id = order[app.meetingIdx % order.length];
         app.meetingIdx++;
         const ch = byId(app.chars, id);
@@ -1327,10 +1343,20 @@ function createApp(opts) {
       const rest = spots.filter((s) => (L.lounge && Math.hypot(s.x - L.lounge.cx, s.y - L.lounge.cy) < 280) || Math.hypot(s.x - L.coffee.x, s.y - L.coffee.y) < 320);
       if (rest.length) spots = rest;
     }
-    // 이미 서 있는 친구와 겹치지 않는 자리를 우선
+    // 이미 서 있는 친구와 겹치지 않는 자리를 우선 (걸어가고 있는 친구의 목적지도 피한다)
     const others = app.chars.filter((c) => c !== ch);
-    const free = spots.filter((s) => others.every((o) => Math.hypot((o.x || 0) - s.x, (o.y || 0) - s.y) > 96));
+    const taken = others.map((o) => (o.path.length ? o.path[o.path.length - 1] : { x: o.x, y: o.y }));
+    const room = (s) => {
+      let m = 1e9;
+      for (const o of taken) {
+        const d = Math.hypot((o.x || 0) - s.x, (o.y || 0) - s.y);
+        if (d < m) m = d;
+      }
+      return m;
+    };
+    const free = spots.filter((s) => room(s) > 96);
     if (free.length) spots = free;
+    else spots = spots.slice().sort((a, b) => room(b) - room(a)).slice(0, 1);
     const s = pick(spots);
     goTo(ch, s.x, s.y, () => {
       if (app.mode !== 'work') return;
@@ -2075,6 +2101,14 @@ function createApp(opts) {
         g.fillStyle = '#f2a24a';
         ell(g, x - 7 * u + swing * 0.5, yy - 2.5 * u, 11 * u, 5 * u); g.fill();
         ell(g, x + 7 * u - swing * 0.5, yy - 2.5 * u, 11 * u, 5 * u); g.fill();
+      } else if (ch.id === 'rabbit') {
+        // 토끼: 크림색 다리 + 분홍 발
+        g.fillStyle = shade(sp.fur, -0.07);
+        rr(g, x - 13 * u + swing * 0.5, yy - 25 * u, 11 * u, 24 * u, 6 * u); g.fill();
+        rr(g, x + 2 * u - swing * 0.5, yy - 25 * u, 11 * u, 24 * u, 6 * u); g.fill();
+        g.fillStyle = '#efc7c1';
+        ell(g, x - 7.5 * u + swing * 0.5, yy - 2 * u, 9 * u, 4.6 * u); g.fill();
+        ell(g, x + 7.5 * u - swing * 0.5, yy - 2 * u, 9 * u, 4.6 * u); g.fill();
       } else {
         g.fillStyle = sp.dark;
         rr(g, x - 14 * u + swing * 0.5, yy - 26 * u, 11 * u, 25 * u, 5 * u); g.fill();
@@ -2087,7 +2121,7 @@ function createApp(opts) {
 
     // 좌석 자세에서는 발끝만 살짝
     if (seated) {
-      g.fillStyle = ch.id === 'penguin' ? '#f2a24a' : shade(sp.dark, 0.15);
+      g.fillStyle = ch.id === 'penguin' ? '#f2a24a' : ch.id === 'rabbit' ? '#efc7c1' : shade(sp.dark, 0.15);
       ell(g, x - 10 * u, yy - 1 * u, 7 * u, 4 * u); g.fill();
       ell(g, x + 10 * u, yy - 1 * u, 7 * u, 4 * u); g.fill();
     }
@@ -2145,7 +2179,7 @@ function createApp(opts) {
     // 머리
     const headR = 33 * u;
     const headCY = yy - 112 * u;
-    ch._top = headCY - headR - 2 * u;
+    ch._top = headCY - headR - (ch.id === 'rabbit' ? 37 * u : 2 * u);
     drawEars(g, ch, x, headCY, u, back);
     circ(g, x, headCY, headR); fill(g, sp.fur);
 
@@ -2206,6 +2240,16 @@ function createApp(opts) {
         g.lineTo(x + s * 26 * u, hy - 42 * u);
         g.lineTo(x + s * 27 * u, hy - 21 * u);
         g.closePath(); g.fill();
+      }
+    } else if (ch.id === 'rabbit') {
+      // 길게 세운 귀 (안쪽은 분홍)
+      for (const s of [-1, 1]) {
+        g.save();
+        g.translate(x + s * 12 * u, hy - 20 * u);
+        g.rotate(s * 0.16);
+        ell(g, 0, -22 * u, 10 * u, 26 * u); fill(g, sp.fur);
+        ell(g, 0, -23 * u, 5.4 * u, 19 * u); fill(g, '#f7c6d2');
+        g.restore();
       }
     } else if (ch.id === 'owl') {
       for (const s of [-1, 1]) {
@@ -2282,10 +2326,32 @@ function createApp(opts) {
         circ(g, x + eyeDX + 1.4 * u, eyeY - 1.6 * u, 1.5 * u); fill(g, '#fff');
       }
       // 볼
-      ell(g, x - 22 * u, hy + 12 * u, 6 * u, 4 * u); fillA(g, '#ef9a9a', ch.id === 'cat' ? 0.5 : 0.35);
-      ell(g, x + 22 * u, hy + 12 * u, 6 * u, 4 * u); fillA(g, '#ef9a9a', ch.id === 'cat' ? 0.5 : 0.35);
+      ell(g, x - 22 * u, hy + 12 * u, 6 * u, 4 * u); fillA(g, '#ef9a9a', ch.id === 'cat' ? 0.5 : ch.id === 'rabbit' ? 0.5 : 0.35);
+      ell(g, x + 22 * u, hy + 12 * u, 6 * u, 4 * u); fillA(g, '#ef9a9a', ch.id === 'cat' ? 0.5 : ch.id === 'rabbit' ? 0.5 : 0.35);
       // 코/입
-      if (ch.id === 'cat') {
+      if (ch.id === 'rabbit') {
+        // 흰 입 주변 털 + 분홍 코 + 앞니 + 수염
+        ell(g, x, hy + 15 * u, 14 * u, 10 * u); fill(g, sp.fur2);
+        g.fillStyle = '#e8869f';
+        ell(g, x, hy + 11 * u, 4.4 * u, 3.4 * u); g.fill();
+        g.strokeStyle = '#2b2118'; g.lineWidth = 1.4 * u; g.lineCap = 'round';
+        g.beginPath(); g.moveTo(x, hy + 14 * u); g.lineTo(x, hy + 18 * u); g.stroke();
+        g.beginPath(); g.moveTo(x - 4.5 * u, hy + 18 * u); g.quadraticCurveTo(x - 2 * u, hy + 21 * u, x, hy + 18 * u); g.stroke();
+        g.beginPath(); g.moveTo(x + 4.5 * u, hy + 18 * u); g.quadraticCurveTo(x + 2 * u, hy + 21 * u, x, hy + 18 * u); g.stroke();
+        g.fillStyle = '#fffdf8';
+        rr(g, x - 3.4 * u, hy + 20 * u, 6.8 * u, 6 * u, 2 * u); g.fill();
+        g.strokeStyle = '#e3d2c4'; g.lineWidth = 0.8 * u;
+        g.beginPath(); g.moveTo(x, hy + 20 * u); g.lineTo(x, hy + 26 * u); g.stroke();
+        g.strokeStyle = 'rgba(125,105,90,0.5)'; g.lineWidth = 1.1 * u;
+        for (const s of [-1, 1]) {
+          for (let i = 0; i < 2; i++) {
+            g.beginPath();
+            g.moveTo(x + s * 13 * u, hy + 12 * u + i * 3 * u);
+            g.lineTo(x + s * 27 * u, hy + 8 * u + i * 6 * u);
+            g.stroke();
+          }
+        }
+      } else if (ch.id === 'cat') {
         g.strokeStyle = '#2b2118'; g.lineWidth = 1.6 * u;
         g.beginPath(); g.arc(x - 3.5 * u, hy + 12 * u, 3.5 * u, 0, Math.PI); g.stroke();
         g.beginPath(); g.arc(x + 3.5 * u, hy + 12 * u, 3.5 * u, 0, Math.PI); g.stroke();
@@ -2370,6 +2436,11 @@ function createApp(opts) {
       g.lineTo(x + 34 * u, yy - 26 * u + wag * 8);
       g.lineTo(x + 18 * u, yy - 16 * u);
       g.closePath(); g.fill();
+    } else if (ch.id === 'rabbit') {
+      // 동그란 솜꼬리
+      circ(g, x + 24 * u, yy - 40 * u, 11 * u); fill(g, sp.fur2);
+      g.strokeStyle = 'rgba(170,140,120,0.45)'; g.lineWidth = 1.3 * u;
+      circ(g, x + 24 * u, yy - 40 * u, 11 * u); g.stroke();
     }
   }
 
@@ -2437,6 +2508,27 @@ function createApp(opts) {
       circ(g, x + 17 * u, bodyCY + 11 * u, 11 * u); fill(g, '#ffffff');
       g.strokeStyle = sp.accent; g.lineWidth = 2 * u; circ(g, x + 17 * u, bodyCY + 11 * u, 11 * u); g.stroke();
       txt(g, '✈', x + 17 * u, bodyCY + 12 * u, 12 * u, sp.accent2, 'center', 800);
+    } else if (ch.id === 'rabbit') {
+      // 분홍 스카프
+      g.fillStyle = sp.accent;
+      rr(g, x - 19 * u, hy + 27 * u, 38 * u, 10 * u, 5 * u); g.fill();
+      g.fillStyle = shade(sp.accent, -0.16);
+      rr(g, x + 5 * u, hy + 34 * u, 11 * u, 16 * u, 4 * u); g.fill();
+      g.fillStyle = 'rgba(255,255,255,0.55)';
+      rr(g, x - 12 * u, hy + 29 * u, 6 * u, 6 * u, 2 * u); g.fill();
+      rr(g, x + 2 * u, hy + 29 * u, 6 * u, 6 * u, 2 * u); g.fill();
+      // 목에 건 미니 카메라 (SNS 크리에이터 포인트)
+      g.strokeStyle = '#6b5647'; g.lineWidth = 2 * u;
+      g.beginPath(); g.moveTo(x - 14 * u, hy + 32 * u); g.lineTo(x - 3 * u, bodyCY - 6 * u); g.stroke();
+      g.save();
+      g.translate(x + 12 * u, bodyCY + 7 * u); g.rotate(0.08);
+      g.fillStyle = '#4b3f37'; rr(g, -12 * u, -8 * u, 24 * u, 16 * u, 3.5 * u); g.fill();
+      g.fillStyle = '#6d5c50'; rr(g, -5 * u, -10 * u, 9 * u, 3 * u, 1.4 * u); g.fill();
+      circ(g, 0, 0, 5.6 * u); fill(g, '#9ad2e8');
+      circ(g, 0, 0, 2.8 * u); fill(g, '#2b3a44');
+      circ(g, -1.7 * u, -1.7 * u, 1.2 * u); fill(g, '#ffffff');
+      g.fillStyle = '#ffd166'; circ(g, 8.5 * u, -4.5 * u, 1.7 * u); g.fill();
+      g.restore();
     }
   }
 
@@ -3375,6 +3467,17 @@ function initDetailModal(api, taskApi) {
     if (note) { sec('예약 전 확인'); para(note); }
   }
 
+  function renderRabbit(d) {
+    const head = pickStr(d.headline);
+    if (head) { sec('담당 업무'); big(head); }
+    const sum = pickStr(d.summary, d.note);
+    if (sum && sum !== head) { sec('이렇게 해 드려요'); para(sum); }
+    const recent = toList(d.recent || d.lines, 6);
+    if (recent.length) { sec('최근 결과물'); ul(recent); }
+    const tip = pickStr(d.tip);
+    if (tip) { sec('업무 지시 방법'); para(tip); }
+  }
+
   function renderFallback(ch, d) {
     sec('최근 소식');
     const lines = toList(d.lines, 6);
@@ -3408,6 +3511,7 @@ function initDetailModal(api, taskApi) {
       else if (cur === 'cat') renderCat(d);
       else if (cur === 'fox') renderFox(d);
       else if (cur === 'penguin') renderPenguin(d);
+      else if (cur === 'rabbit') renderRabbit(d);
       else renderFallback(ch, d);
     } catch (e) {
       reportError('detail-render', e);
