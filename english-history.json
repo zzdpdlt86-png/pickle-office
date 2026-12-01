@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-01",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 4,
+  "count": 5,
   "sentences": [
+    {
+      "id": "2026-12-01-credit-cards",
+      "date": "2026-12-01",
+      "dateLabel": "12월 1일 (화)",
+      "slots": [
+        { "at": "17:00", "round": "1/2 신규" }
+      ],
+      "theme": "결제·여행 회화",
+      "phrase": "Do you take credit cards?",
+      "pron": "두 유 테이크 크레딧 카즈",
+      "meaning": "신용카드 되나요?",
+      "tip": "결제할 때 accept보다 take를 훨씬 자주 씁니다. 해외 식당이나 상점에서 카드 결제 여부를 물을 때 딱 한 마디로 통하는 표현이에요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Do you take credit cards?", "ko": "신용카드 되나요?" },
+            { "who": "B", "en": "Yes, Visa and Mastercard are fine.", "ko": "네, 비자랑 마스터카드 됩니다." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-01-how-long",
       "date": "2026-12-01",

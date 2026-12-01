@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 15:05 KST",
+  "updated_at": "2026-12-01 17:05 KST",
   "kb": {
     "total": 32,
     "fcbga": 12,
@@ -40,7 +40,7 @@
     "owl": "지식베이스 32건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "12월 첫날! 벌리기보다 한 가지를 깔끔히 마무리하기 좋은 날이에요.",
-    "dog": "How long does it take? (복습)",
+    "dog": "Do you take credit cards?",
     "squirrel": "AI 뻥 걸러내는 3단 역검증 프롬프트!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!"
   },
@@ -62,12 +62,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-01 15:05",
-      "phrase": "How long does it take?",
-      "meaning": "얼마나 걸리나요? (2/2 복습)",
-      "example": "A: Let's order some food here.\nB: Sounds good. How long does it take to arrive?",
-      "exampleKo": "A: 여기서 음식 좀 시키자.\nB: 좋아. 도착하는 데 얼마나 걸려?",
-      "tip": "오후 1시 문장 복습! 뒤에 'to + 동사'를 붙이면 '~하는 데 얼마나 걸리나요?'로 바로 확장할 수 있어요.",
+      "asOf": "2026-12-01 17:05",
+      "phrase": "Do you take credit cards?",
+      "meaning": "신용카드 되나요? (1/2 신규)",
+      "example": "A: Do you take credit cards?\nB: Yes, Visa and Mastercard are fine.",
+      "exampleKo": "A: 신용카드 되나요?\nB: 네, 비자랑 마스터카드 됩니다.",
+      "tip": "accept보다 take를 훨씬 자주 써요. 해외 식당이나 상점에서 카드 결제 여부를 물을 때 딱 한 마디로 통합니다.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
