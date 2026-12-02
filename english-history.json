@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-02",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 6,
+  "count": 7,
   "sentences": [
+    {
+      "id": "2026-12-02-far-from-here",
+      "date": "2026-12-02",
+      "dateLabel": "12월 2일 (수)",
+      "slots": [
+        { "at": "11:00", "round": "1/2 신규" }
+      ],
+      "theme": "길·거리 묻기",
+      "phrase": "Is it far from here?",
+      "pron": "이즈 잇 파 프롬 히어",
+      "meaning": "여기서 먼가요?",
+      "tip": "길이나 장소를 물을 때 '여기서 멀어요?' 하고 가볍게 물어보기 딱 좋은 문장입니다. 걸어갈 만한 거리인지 궁금할 땐 Can I walk there?를 이어서 써 보세요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, is it far from here?", "ko": "실례지만, 여기서 먼가요?" },
+            { "who": "B", "en": "No, it's about a five-minute walk.", "ko": "아니요, 걸어서 5분 정도예요." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-01-bill-please",
       "date": "2026-12-01",
