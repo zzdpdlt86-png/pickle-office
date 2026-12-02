@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 6,
   "sentences": [
@@ -8,19 +8,28 @@
       "date": "2026-12-01",
       "dateLabel": "12월 1일 (화)",
       "slots": [
-        { "at": "21:00", "round": "1/2 신규" }
+        { "at": "21:00", "round": "1/2 신규" },
+        { "at": "12/2 09:00", "round": "2/2 복습" }
       ],
       "theme": "식당·여행 회화",
       "phrase": "Can I have the bill, please?",
       "pron": "캔 아이 해브 더 빌, 플리즈",
       "meaning": "계산서 좀 주시겠어요?",
       "tip": "식당에서 식사를 마치고 계산할 때 가장 정중하고 자연스러운 표현이에요. bill 대신 check를 써서 Can I have the check, please?라고 해도 똑같이 통합니다.",
+      "review": "여러 명이 함께 식사한 뒤 테이블에서 계산할 때도, 카운터로 가기 전에 자리를 정리하며 자연스럽게 쓰기 좋습니다. 분리 계산을 요청할 땐 'Can we pay separately?'만 뒤에 붙여 보세요.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, can I have the bill, please?", "ko": "저기요, 계산서 좀 주시겠어요?" },
             { "who": "B", "en": "Sure, I'll bring it right over.", "ko": "네, 바로 가져다드릴게요." }
+          ]
+        },
+        {
+          "label": "복습 예문",
+          "lines": [
+            { "who": "A", "en": "We're all finished. Can I have the bill, please?", "ko": "다 먹었습니다. 계산서 좀 주시겠어요?" },
+            { "who": "B", "en": "Of course. Would you like to pay by card or cash?", "ko": "물론이죠. 카드로 결제하시겠어요, 현금으로 하시겠어요?" }
           ]
         }
       ]
