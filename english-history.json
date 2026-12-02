@@ -8,19 +8,28 @@
       "date": "2026-12-02",
       "dateLabel": "12월 2일 (수)",
       "slots": [
-        { "at": "11:00", "round": "1/2 신규" }
+        { "at": "11:00", "round": "1/2 신규" },
+        { "at": "13:00", "round": "2/2 복습" }
       ],
       "theme": "길·거리 묻기",
       "phrase": "Is it far from here?",
       "pron": "이즈 잇 파 프롬 히어",
       "meaning": "여기서 먼가요?",
       "tip": "길이나 장소를 물을 때 '여기서 멀어요?' 하고 가볍게 물어보기 딱 좋은 문장입니다. 걸어갈 만한 거리인지 궁금할 땐 Can I walk there?를 이어서 써 보세요.",
+      "review": "특정 장소에서 얼마나 먼지 물을 땐 from here 대신 'Is it far from the hotel?'(호텔에서 먼가요?)처럼 장소 이름만 바꿔 넣으면 됩니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, is it far from here?", "ko": "실례지만, 여기서 먼가요?" },
             { "who": "B", "en": "No, it's about a five-minute walk.", "ko": "아니요, 걸어서 5분 정도예요." }
+          ]
+        },
+        {
+          "label": "복습 예문",
+          "lines": [
+            { "who": "A", "en": "We want to go to the night market. Is it far from here?", "ko": "야시장에 가고 싶은데, 여기서 먼가요?" },
+            { "who": "B", "en": "A little bit. It takes about 15 minutes by taxi.", "ko": "조금 멀어요. 택시로 15분 정도 걸립니다." }
           ]
         }
       ]
