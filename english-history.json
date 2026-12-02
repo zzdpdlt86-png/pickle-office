@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-02",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 8,
+  "count": 9,
   "sentences": [
+    {
+      "id": "2026-12-02-just-looking",
+      "date": "2026-12-02",
+      "dateLabel": "12월 2일 (수)",
+      "slots": [
+        { "at": "19:00", "round": "1/2 신규" }
+      ],
+      "theme": "쇼핑·가게에서",
+      "phrase": "I'm just looking, thank you.",
+      "pron": "아임 저스트 루킹, 땡큐",
+      "meaning": "그냥 구경만 하는 중이에요, 감사합니다.",
+      "tip": "가게에서 직원이 Can I help you? 하고 다가올 때 부담 없이 웃으며 쓰기 좋은 한 마디입니다. just looking around라고 해도 같은 뜻이에요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Hi there! Let me know if you need any help.", "ko": "안녕하세요! 도움 필요하시면 말씀하세요." },
+            { "who": "B", "en": "I'm just looking, thank you.", "ko": "그냥 구경만 하는 중이에요, 감사합니다." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-02-what-do-you-recommend",
       "date": "2026-12-02",
