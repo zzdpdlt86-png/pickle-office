@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 13:05 KST",
+  "updated_at": "2026-12-02 13:06 KST",
   "kb": {
     "total": 39,
     "fcbga": 13,
@@ -21,7 +21,7 @@
     },
     {
       "name": "초급 영어",
-      "at": "11:05",
+      "at": "13:05",
       "state": "완료"
     },
     {
@@ -40,7 +40,7 @@
     "owl": "지식베이스 39건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "오늘은 아이디어가 실제 결과로 이어지는 날! 늘 하던 방식에 객관적 근거 하나만 더 챙겨 보세요.",
-    "dog": "Is it far from here?",
+    "dog": "Is it far from here? (복습!)",
     "squirrel": "메모 10줄 → 임원 요약+기술 표 30초 변환!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "은주네 순대곱창전골 카드뉴스 4장 완성!"
@@ -63,12 +63,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-02 11:05",
+      "asOf": "2026-12-02 13:05",
       "phrase": "Is it far from here?",
-      "meaning": "여기서 먼가요? (1/2 신규)",
-      "example": "A: Excuse me, is it far from here?\nB: No, it's about a five-minute walk.",
-      "exampleKo": "A: 실례지만, 여기서 먼가요?\nB: 아니요, 걸어서 5분 정도예요.",
-      "tip": "길이나 장소를 물을 때 딱 한 마디로 통하는 문장입니다. 걸어갈 수 있는지 물을 땐 Can I walk there?를 이어서 써 보세요.",
+      "meaning": "여기서 먼가요? (2/2 복습)",
+      "example": "A: We want to go to the night market. Is it far from here?\nB: A little bit. It takes about 15 minutes by taxi.",
+      "exampleKo": "A: 야시장에 가고 싶은데, 여기서 먼가요?\nB: 조금 멀어요. 택시로 15분 정도 걸립니다.",
+      "tip": "오전 11시 문장 복습! from here 대신 from the hotel처럼 기준 장소만 바꿔 넣으면 응용도 바로 됩니다.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
