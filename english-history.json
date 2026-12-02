@@ -8,7 +8,8 @@
       "date": "2026-12-02",
       "dateLabel": "12월 2일 (수)",
       "slots": [
-        { "at": "19:00", "round": "1/2 신규" }
+        { "at": "19:00", "round": "1/2 신규" },
+        { "at": "21:00", "round": "2/2 복습" }
       ],
       "theme": "쇼핑·가게에서",
       "phrase": "I'm just looking, thank you.",
@@ -21,6 +22,13 @@
           "lines": [
             { "who": "A", "en": "Hi there! Let me know if you need any help.", "ko": "안녕하세요! 도움 필요하시면 말씀하세요." },
             { "who": "B", "en": "I'm just looking, thank you.", "ko": "그냥 구경만 하는 중이에요, 감사합니다." }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Are you looking for anything in particular?", "ko": "혹시 특별히 찾으시는 거 있으세요?" },
+            { "who": "B", "en": "No, I'm just looking, thank you.", "ko": "아니요, 그냥 구경만 하는 중이에요, 감사합니다." }
           ]
         }
       ]

@@ -21,7 +21,7 @@
     },
     {
       "name": "초급 영어",
-      "at": "19:05",
+      "at": "21:05",
       "state": "완료"
     },
     {
@@ -64,11 +64,11 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-02 19:05",
+      "asOf": "2026-12-02 21:05",
       "phrase": "I'm just looking, thank you.",
-      "meaning": "그냥 구경만 하는 중이에요, 감사합니다. (1/2 신규)",
-      "example": "A: Hi there! Let me know if you need any help.\nB: I'm just looking, thank you.",
-      "exampleKo": "A: 안녕하세요! 도움 필요하시면 말씀하세요.\nB: 그냥 구경만 하는 중이에요, 감사합니다.",
+      "meaning": "그냥 구경만 하는 중이에요, 감사합니다. (2/2 복습)",
+      "example": "A: Are you looking for anything in particular?\nB: No, I'm just looking, thank you.",
+      "exampleKo": "A: 혹시 특별히 찾으시는 거 있으세요?\nB: 아니요, 그냥 구경만 하는 중이에요, 감사합니다.",
       "tip": "가게에서 직원이 다가올 때 부담 없이 웃으며 쓰기 좋은 한 마디입니다. just looking around라고 해도 좋아요.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
