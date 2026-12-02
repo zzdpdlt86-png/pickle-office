@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-02",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 7,
+  "count": 8,
   "sentences": [
+    {
+      "id": "2026-12-02-what-do-you-recommend",
+      "date": "2026-12-02",
+      "dateLabel": "12월 2일 (수)",
+      "slots": [
+        { "at": "15:00", "round": "1/2 신규" }
+      ],
+      "theme": "식당·주문하기",
+      "phrase": "What do you recommend?",
+      "pron": "왓 두 유 레커멘드",
+      "meaning": "뭘 추천하시나요?",
+      "tip": "식당이나 카페에서 메뉴를 고르기 어려울 때 가장 쓰기 좋은 한 마디입니다. 뒤에 for lunch(점심으로)나 here(여기서)를 붙이면 더 자연스러워요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Everything looks good. What do you recommend?", "ko": "다 맛있어 보이네요. 뭘 추천하시나요?" },
+            { "who": "B", "en": "Our grilled chicken is very popular.", "ko": "저희 집 구운 치킨이 제일 인기가 많아요." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-02-far-from-here",
       "date": "2026-12-02",

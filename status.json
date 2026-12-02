@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 13:06 KST",
+  "updated_at": "2026-12-02 15:06 KST",
   "kb": {
     "total": 39,
     "fcbga": 13,
@@ -21,7 +21,7 @@
     },
     {
       "name": "초급 영어",
-      "at": "13:05",
+      "at": "15:05",
       "state": "완료"
     },
     {
@@ -40,7 +40,7 @@
     "owl": "지식베이스 39건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "오늘은 아이디어가 실제 결과로 이어지는 날! 늘 하던 방식에 객관적 근거 하나만 더 챙겨 보세요.",
-    "dog": "Is it far from here? (복습!)",
+    "dog": "What do you recommend?",
     "squirrel": "메모 10줄 → 임원 요약+기술 표 30초 변환!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "은주네 순대곱창전골 카드뉴스 4장 완성!"
@@ -63,12 +63,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-02 13:05",
-      "phrase": "Is it far from here?",
-      "meaning": "여기서 먼가요? (2/2 복습)",
-      "example": "A: We want to go to the night market. Is it far from here?\nB: A little bit. It takes about 15 minutes by taxi.",
-      "exampleKo": "A: 야시장에 가고 싶은데, 여기서 먼가요?\nB: 조금 멀어요. 택시로 15분 정도 걸립니다.",
-      "tip": "오전 11시 문장 복습! from here 대신 from the hotel처럼 기준 장소만 바꿔 넣으면 응용도 바로 됩니다.",
+      "asOf": "2026-12-02 15:05",
+      "phrase": "What do you recommend?",
+      "meaning": "뭘 추천하시나요? (1/2 신규)",
+      "example": "A: Everything looks good. What do you recommend?\nB: Our grilled chicken is very popular.",
+      "exampleKo": "A: 다 맛있어 보이네요. 뭘 추천하시나요?\nB: 저희 집 구운 치킨이 제일 인기가 많아요.",
+      "tip": "식당이나 카페에서 메뉴 고르기 어려울 때 쓰기 좋은 한 마디입니다. 뒤에 for lunch나 here를 붙여도 좋아요.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
