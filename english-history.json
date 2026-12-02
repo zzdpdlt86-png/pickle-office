@@ -8,19 +8,28 @@
       "date": "2026-12-02",
       "dateLabel": "12월 2일 (수)",
       "slots": [
-        { "at": "15:00", "round": "1/2 신규" }
+        { "at": "15:00", "round": "1/2 신규" },
+        { "at": "17:00", "round": "2/2 복습" }
       ],
       "theme": "식당·주문하기",
       "phrase": "What do you recommend?",
       "pron": "왓 두 유 레커멘드",
       "meaning": "뭘 추천하시나요?",
       "tip": "식당이나 카페에서 메뉴를 고르기 어려울 때 가장 쓰기 좋은 한 마디입니다. 뒤에 for lunch(점심으로)나 here(여기서)를 붙이면 더 자연스러워요.",
+      "review": "특정 메뉴나 음료를 콕 집어 물을 땐 'What drink do you recommend?'(음료는 뭘 추천하시나요?)처럼 What 뒤에 명사만 끼워 넣으면 됩니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Everything looks good. What do you recommend?", "ko": "다 맛있어 보이네요. 뭘 추천하시나요?" },
             { "who": "B", "en": "Our grilled chicken is very popular.", "ko": "저희 집 구운 치킨이 제일 인기가 많아요." }
+          ]
+        },
+        {
+          "label": "복습 예문",
+          "lines": [
+            { "who": "A", "en": "It's my first time here. What do you recommend for dinner?", "ko": "여기 처음 왔는데, 저녁으로 뭘 추천하시나요?" },
+            { "who": "B", "en": "Try the seafood pasta. It's fresh today.", "ko": "해산물 파스타 드셔 보세요. 오늘 재료가 신선해요." }
           ]
         }
       ]
