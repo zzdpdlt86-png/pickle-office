@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:06 KST",
+  "updated_at": "2026-12-02 17:06 KST",
   "kb": {
     "total": 39,
     "fcbga": 13,
@@ -21,7 +21,7 @@
     },
     {
       "name": "초급 영어",
-      "at": "15:05",
+      "at": "17:05",
       "state": "완료"
     },
     {
@@ -40,7 +40,7 @@
     "owl": "지식베이스 39건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "오늘은 아이디어가 실제 결과로 이어지는 날! 늘 하던 방식에 객관적 근거 하나만 더 챙겨 보세요.",
-    "dog": "What do you recommend?",
+    "dog": "What do you recommend? (복습!)",
     "squirrel": "메모 10줄 → 임원 요약+기술 표 30초 변환!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "은주네 순대곱창전골 카드뉴스 4장 완성!"
@@ -63,12 +63,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-02 15:05",
+      "asOf": "2026-12-02 17:05",
       "phrase": "What do you recommend?",
-      "meaning": "뭘 추천하시나요? (1/2 신규)",
-      "example": "A: Everything looks good. What do you recommend?\nB: Our grilled chicken is very popular.",
-      "exampleKo": "A: 다 맛있어 보이네요. 뭘 추천하시나요?\nB: 저희 집 구운 치킨이 제일 인기가 많아요.",
-      "tip": "식당이나 카페에서 메뉴 고르기 어려울 때 쓰기 좋은 한 마디입니다. 뒤에 for lunch나 here를 붙여도 좋아요.",
+      "meaning": "뭘 추천하시나요? (2/2 복습)",
+      "example": "A: It's my first time here. What do you recommend for dinner?\nB: Try the seafood pasta. It's fresh today.",
+      "exampleKo": "A: 여기 처음 왔는데, 저녁으로 뭘 추천하시나요?\nB: 해산물 파스타 드셔 보세요. 오늘 재료가 신선해요.",
+      "tip": "오후 3시 문장 복습! What drink do you recommend?처럼 What 뒤에 명사를 넣으면 원하는 종류만 콕 집어 물어볼 수 있어요.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
