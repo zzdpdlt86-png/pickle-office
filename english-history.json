@@ -8,19 +8,28 @@
       "date": "2026-12-03",
       "dateLabel": "12월 3일 (목)",
       "slots": [
-        { "at": "17:00", "round": "1/2 신규" }
+        { "at": "17:00", "round": "1/2 신규" },
+        { "at": "19:00", "round": "2/2 복습" }
       ],
       "theme": "장소·길 묻기",
       "phrase": "Where is the restroom?",
       "pron": "웨어 이즈 더 레스트룸",
       "meaning": "화장실이 어디예요?",
       "tip": "공공장소나 식당, 카페에서 가장 정중하고 무난하게 쓰이는 표현입니다. 백화점이나 마트 안에서는 'Where is the bathroom?'이라고 해도 똑같이 통합니다.",
+      "review": "동남아나 해외 식당에서 화장실이 몇 층인지 물을 땐 직원이 'It's on the second floor.'(2층에 있어요.)처럼 층수를 알려줄 때가 많으니 'second floor', 'right/left' 단어만 귀 기울여 들으시면 됩니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, where is the restroom?", "ko": "실례지만, 화장실이 어디예요?" },
             { "who": "B", "en": "Go straight and turn left.", "ko": "쭉 직진해서 왼쪽으로 도세요." }
+          ]
+        },
+        {
+          "label": "복습 예문",
+          "lines": [
+            { "who": "A", "en": "Hi, where is the restroom here?", "ko": "저기요, 여기 화장실이 어디에 있나요?" },
+            { "who": "B", "en": "It's right next to the exit on the second floor.", "ko": "2층 출구 바로 옆에 있어요." }
           ]
         }
       ]
