@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 13:04 KST",
+  "updated_at": "2026-12-03 13:06 KST",
   "kb": {
     "total": 50,
     "fcbga": 15,
@@ -40,7 +40,7 @@
     "owl": "지식베이스 50건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "오늘은 공들여 온 일들이 톱니바퀴처럼 딱 맞아떨어지는 날! 욕심내서 벌리기보다 핵심 2가지만 깔끔하게 매듭지어 보세요.",
-    "dog": "What time does it close?",
+    "dog": "How much is this?",
     "squirrel": "구글 시트 안에서 바로 돌리는 '내장형 AI 분석 사이드바' 제작법!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "19:30 트렌드 구조 분석 + 21:00 블로그 제작 준비 완료!"
@@ -64,12 +64,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-03 11:03",
-      "phrase": "What time does it close?",
-      "meaning": "몇 시에 문 닫나요? (2/2 복습)",
-      "example": "A: Excuse me, what time does the store close today?\nB: We close at 9 PM.",
-      "exampleKo": "A: 실례지만, 오늘 가게 몇 시에 문 닫나요?\nB: 밤 9시에 문 닫습니다.",
-      "tip": "it 대신 'the store', 'the museum'처럼 장소 이름만 바꿔 넣으면 바로 응용할 수 있어요.",
+      "asOf": "2026-12-03 13:06",
+      "phrase": "How much is this?",
+      "meaning": "이거 얼마예요? (1/2 신규)",
+      "example": "A: Excuse me, how much is this?\nB: That one is twenty dollars.",
+      "exampleKo": "A: 실례지만, 이거 얼마예요?\nB: 그건 20달러입니다.",
+      "tip": "물건을 가리키며 쓰기 좋은 기본 문장입니다. 여러 개를 물을 땐 'How much are these?'라고 하면 돼요.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
