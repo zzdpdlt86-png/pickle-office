@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 09:03 KST",
+  "updated_at": "2026-12-03 11:03 KST",
   "kb": {
     "total": 50,
     "fcbga": 15,
@@ -64,12 +64,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-03 09:03",
+      "asOf": "2026-12-03 11:03",
       "phrase": "What time does it close?",
-      "meaning": "몇 시에 문 닫나요? (1/2 신규)",
-      "example": "A: Let's grab a coffee before we head back.\nB: Sounds good! What time does it close?",
-      "exampleKo": "A: 돌아가기 전에 커피 한 잔 마시고 가자.\nB: 좋아! 몇 시에 문 닫는지 알아?",
-      "tip": "'더짓(does it)'을 자연스럽게 이어 읽으면 훨씬 부드럽습니다. 여는 시간을 물을 땐 close만 open으로 바꿔 보세요.",
+      "meaning": "몇 시에 문 닫나요? (2/2 복습)",
+      "example": "A: Excuse me, what time does the store close today?\nB: We close at 9 PM.",
+      "exampleKo": "A: 실례지만, 오늘 가게 몇 시에 문 닫나요?\nB: 밤 9시에 문 닫습니다.",
+      "tip": "it 대신 'the store', 'the museum'처럼 장소 이름만 바꿔 넣으면 바로 응용할 수 있어요.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"

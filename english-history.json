@@ -8,19 +8,28 @@
       "date": "2026-12-03",
       "dateLabel": "12월 3일 (목)",
       "slots": [
-        { "at": "09:00", "round": "1/2 신규" }
+        { "at": "09:00", "round": "1/2 신규" },
+        { "at": "11:00", "round": "2/2 복습" }
       ],
       "theme": "가게·영업시간 묻기",
       "phrase": "What time does it close?",
       "pron": "왓 타임 더짓 클로즈",
       "meaning": "몇 시에 문 닫나요?",
       "tip": "'더짓(does it)'을 자연스럽게 이어 읽으면 훨씬 부드럽습니다. 여는 시간을 물을 땐 close만 open으로 바꿔서 'What time does it open?'이라고 하면 됩니다.",
+      "review": "특정 가게 이름을 넣어서 'What time does the museum close?'(박물관은 몇 시에 문 닫나요?)처럼 it 대신 장소 이름만 바꿔 넣으면 응용 끝입니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Let's grab a coffee before we head back.", "ko": "돌아가기 전에 커피 한 잔 마시고 가자." },
             { "who": "B", "en": "Sounds good! What time does it close?", "ko": "좋아! 몇 시에 문 닫는지 알아?" }
+          ]
+        },
+        {
+          "label": "복습 예문",
+          "lines": [
+            { "who": "A", "en": "Excuse me, what time does the store close today?", "ko": "실례지만, 오늘 가게 몇 시에 문 닫나요?" },
+            { "who": "B", "en": "We close at 9 PM.", "ko": "밤 9시에 문 닫습니다." }
           ]
         }
       ]
