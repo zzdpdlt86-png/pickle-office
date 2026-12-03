@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:03 KST",
+  "updated_at": "2026-12-03 09:03 KST",
   "kb": {
     "total": 50,
     "fcbga": 15,
@@ -40,7 +40,7 @@
     "owl": "지식베이스 50건 최신화 끝냈어요!",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "오늘은 공들여 온 일들이 톱니바퀴처럼 딱 맞아떨어지는 날! 욕심내서 벌리기보다 핵심 2가지만 깔끔하게 매듭지어 보세요.",
-    "dog": "I'm just looking, thank you.",
+    "dog": "What time does it close?",
     "squirrel": "메모 10줄 → 임원 요약+기술 표 30초 변환!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "19:30 트렌드 구조 분석 + 21:00 블로그 제작 준비 완료!"
@@ -64,12 +64,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-02 21:05",
-      "phrase": "I'm just looking, thank you.",
-      "meaning": "그냥 구경만 하는 중이에요, 감사합니다. (2/2 복습)",
-      "example": "A: Are you looking for anything in particular?\nB: No, I'm just looking, thank you.",
-      "exampleKo": "A: 혹시 특별히 찾으시는 거 있으세요?\nB: 아니요, 그냥 구경만 하는 중이에요, 감사합니다.",
-      "tip": "가게에서 직원이 다가올 때 부담 없이 웃으며 쓰기 좋은 한 마디입니다. just looking around라고 해도 좋아요.",
+      "asOf": "2026-12-03 09:03",
+      "phrase": "What time does it close?",
+      "meaning": "몇 시에 문 닫나요? (1/2 신규)",
+      "example": "A: Let's grab a coffee before we head back.\nB: Sounds good! What time does it close?",
+      "exampleKo": "A: 돌아가기 전에 커피 한 잔 마시고 가자.\nB: 좋아! 몇 시에 문 닫는지 알아?",
+      "tip": "'더짓(does it)'을 자연스럽게 이어 읽으면 훨씬 부드럽습니다. 여는 시간을 물을 땐 close만 open으로 바꿔 보세요.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
