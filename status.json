@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 17:03 KST",
+  "updated_at": "2026-12-03 19:03 KST",
   "kb": {
     "total": 50,
     "fcbga": 15,
@@ -64,12 +64,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-03 17:03",
+      "asOf": "2026-12-03 19:03",
       "phrase": "Where is the restroom?",
-      "meaning": "화장실이 어디예요? (1/2 신규)",
-      "example": "A: Excuse me, where is the restroom?\nB: Go straight and turn left.",
-      "exampleKo": "A: 실례지만, 화장실이 어디예요?\nB: 쭉 직진해서 왼쪽으로 도세요.",
-      "tip": "식당·카페·공항 어디서나 가장 정중하고 무난하게 쓰이는 표현입니다.",
+      "meaning": "화장실이 어디예요? (2/2 복습)",
+      "example": "A: Hi, where is the restroom here?\nB: It's right next to the exit on the second floor.",
+      "exampleKo": "A: 저기요, 여기 화장실이 어디에 있나요?\nB: 2층 출구 바로 옆에 있어요.",
+      "tip": "답변에서 'left/right'(왼쪽/오른쪽), 'second floor'(2층) 같은 핵심 단어만 잡으시면 됩니다.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
