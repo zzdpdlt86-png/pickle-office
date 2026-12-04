@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-04",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 13,
+  "count": 14,
   "sentences": [
+    {
+      "id": "2026-12-04-take-picture",
+      "date": "2026-12-04",
+      "dateLabel": "12월 4일 (금)",
+      "slots": [
+        { "at": "11:00", "round": "1/2 신규" }
+      ],
+      "theme": "여행·사진 부탁",
+      "phrase": "Could you take a picture of us?",
+      "pron": "쿠쥬 테이크 어 픽처 오브 어스",
+      "meaning": "저희 사진 좀 찍어 주실 수 있나요?",
+      "tip": "가족이나 일행과 함께 사진을 찍고 싶을 때 스마트폰을 살짝 건네며 쓰는 가장 자연스러운 부탁입니다. 혼자 찍을 땐 'us' 대신 'me'로 바꾸면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, could you take a picture of us?", "ko": "실례지만, 저희 사진 좀 찍어 주실 수 있나요?" },
+            { "who": "B", "en": "Of course! Say cheese!", "ko": "물론이죠! 하나, 둘, 셋!" }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-03-check-in",
       "date": "2026-12-03",
