@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 20:07 KST",
+  "updated_at": "2026-12-04 21:04 KST",
   "kb": {
     "total": 62,
     "fcbga": 17,
@@ -65,12 +65,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-04 19:04",
+      "asOf": "2026-12-04 21:04",
       "phrase": "Where is the nearest subway station?",
-      "meaning": "가장 가까운 지하철역이 어디예요? (1/2 신규)",
-      "example": "A: Excuse me, where is the nearest subway station?\nB: Go straight two blocks and turn left.",
-      "exampleKo": "A: 실례지만, 가장 가까운 지하철역이 어디예요?\nB: 두 블록 직진해서 왼쪽으로 도세요.",
-      "tip": "'subway station' 대신 'convenience store(편의점)'나 'pharmacy(약국)'로 바꿔 쓰기도 좋아요.",
+      "meaning": "가장 가까운 지하철역이 어디예요? (2/2 복습)",
+      "example": "A: Where is the nearest subway station? Is it far?\nB: Not at all, just five minutes on foot.",
+      "exampleKo": "A: 가장 가까운 지하철역이 어디예요? 먼가요?\nB: 전혀 안 멀어요, 걸어서 딱 5분이에요.",
+      "tip": "걸어서 몇 분인지 이어서 물으려면 'How long does it take on foot?'을 붙이면 자연스럽습니다.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
