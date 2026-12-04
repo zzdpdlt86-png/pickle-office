@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 08:04 KST",
+  "updated_at": "2026-12-04 09:04 KST",
   "kb": {
     "total": 62,
     "fcbga": 17,
@@ -66,12 +66,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-03 21:02",
+      "asOf": "2026-12-04 09:04",
       "phrase": "I'd like to check in, please.",
-      "meaning": "체크인하고 싶어요. (1/2 신규)",
-      "example": "A: Hello, I'd like to check in, please.\nB: Welcome! May I see your passport?",
-      "exampleKo": "A: 안녕하세요, 체크인하려고 합니다.\nB: 어서 오세요! 여권 좀 보여주시겠어요?",
-      "tip": "호텔 프런트나 공항 카운터에서 여권을 내밀며 가장 정중하게 쓰는 첫인사입니다.",
+      "meaning": "체크인하고 싶어요. (2/2 복습)",
+      "example": "A: Hi, I'd like to check in, please. Under Ryu.\nB: Sure! Here is your room key. Breakfast is from 7 a.m.",
+      "exampleKo": "A: 안녕하세요, 체크인하고 싶어요. 류(Ryu) 이름으로 예약했어요.\nB: 네! 여기 객실 키 드립니다. 조식은 오전 7시부터입니다.",
+      "tip": "예약자 이름을 덧붙일 땐 뒤에 'Under [성]'만 붙이면 바로 통합니다.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"

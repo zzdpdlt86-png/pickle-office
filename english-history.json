@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 13,
   "sentences": [
@@ -8,19 +8,28 @@
       "date": "2026-12-03",
       "dateLabel": "12월 3일 (목)",
       "slots": [
-        { "at": "21:00", "round": "1/2 신규" }
+        { "at": "21:00", "round": "1/2 신규" },
+        { "at": "12/4 09:00", "round": "2/2 복습" }
       ],
       "theme": "호텔·체크인",
       "phrase": "I'd like to check in, please.",
       "pron": "아이드 라이크 투 체크인, 플리즈",
       "meaning": "체크인하고 싶어요.",
       "tip": "I want to보다 훨씬 부드럽고 정중한 'I'd like to (~하고 싶어요)' 표현입니다. 호텔 프런트나 공항 카운터에 도착하자마자 여권을 내밀며 딱 이 한 마디만 하시면 됩니다.",
+      "review": "공항 카운터나 리조트 체크인 시 예약자 이름을 함께 말하고 싶다면 'I'd like to check in, please. Under Ryu.'(류 이름으로 체크인할게요.)처럼 짧게 덧붙이면 바로 통합니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Hello, I'd like to check in, please.", "ko": "안녕하세요, 체크인하려고 합니다." },
             { "who": "B", "en": "Welcome! May I see your passport and booking confirmation?", "ko": "어서 오세요! 여권과 예약 확인서 좀 보여주시겠어요?" }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Hi, I'd like to check in, please. Under Ryu.", "ko": "안녕하세요, 체크인하고 싶어요. 류(Ryu) 이름으로 예약했어요." },
+            { "who": "B", "en": "Sure! Here is your room key. Breakfast is from 7 a.m.", "ko": "네! 여기 객실 키 드립니다. 조식은 오전 7시부터입니다." }
           ]
         }
       ]
