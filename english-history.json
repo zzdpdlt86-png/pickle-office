@@ -8,19 +8,28 @@
       "date": "2026-12-04",
       "dateLabel": "12월 4일 (금)",
       "slots": [
-        { "at": "19:00", "round": "1/2 신규" }
+        { "at": "19:00", "round": "1/2 신규" },
+        { "at": "21:00", "round": "2/2 복습" }
       ],
       "theme": "길 묻기·교통",
       "phrase": "Where is the nearest subway station?",
       "pron": "웨어 이즈 더 니어리스트 서브웨이 스테이션",
       "meaning": "가장 가까운 지하철역이 어디예요?",
       "tip": "낯선 동네나 해외에서 길을 물을 때 가장 많이 쓰는 문장입니다. 'subway station' 대신 'convenience store(편의점)'나 'pharmacy(약국)'로 바꿔 쓰기도 좋아요.",
+      "review": "걸어서 얼마나 걸리는지 바로 이어서 묻고 싶다면 'How long does it take on foot?'(걸어서 얼마나 걸리나요?)을 붙여 보세요.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, where is the nearest subway station?", "ko": "실례지만, 가장 가까운 지하철역이 어디예요?" },
             { "who": "B", "en": "Go straight two blocks and turn left.", "ko": "두 블록 직진해서 왼쪽으로 도세요." }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Where is the nearest subway station? Is it far?", "ko": "가장 가까운 지하철역이 어디예요? 먼가요?" },
+            { "who": "B", "en": "Not at all, just five minutes on foot.", "ko": "전혀 안 멀어요, 걸어서 딱 5분이에요." }
           ]
         }
       ]
