@@ -8,19 +8,28 @@
       "date": "2026-12-04",
       "dateLabel": "12월 4일 (금)",
       "slots": [
-        { "at": "15:00", "round": "1/2 신규" }
+        { "at": "15:00", "round": "1/2 신규" },
+        { "at": "17:00", "round": "2/2 복습" }
       ],
       "theme": "식당·자리 요청",
       "phrase": "Can we get a table for three?",
       "pron": "캔 위 겟 어 테이블 포 쓰리",
       "meaning": "세 명 자리 있을까요?",
       "tip": "식당이나 카페에 들어가서 인원수를 말할 때 가장 자연스러운 표현입니다. 'for + 숫자'만 바꾸면 2명(for two), 4명(for four)처럼 바로 응용할 수 있어요.",
+      "review": "창가 자리나 야외 자리를 원할 때는 문장 뒤에 'by the window'나 'outside'만 붙이면 됩니다. (Can we get a table for three by the window?)",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Hi, can we get a table for three?", "ko": "안녕하세요, 세 명 자리 있을까요?" },
             { "who": "B", "en": "Sure, right this way please.", "ko": "네, 이쪽으로 오세요." }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Can we get a table for three by the window?", "ko": "창가 쪽으로 세 명 자리 있을까요?" },
+            { "who": "B", "en": "Give me just a minute, I'll check for you.", "ko": "잠시만요, 확인해 드릴게요." }
           ]
         }
       ]

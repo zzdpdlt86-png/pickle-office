@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:05 KST",
+  "updated_at": "2026-12-04 17:04 KST",
   "kb": {
     "total": 62,
     "fcbga": 17,
@@ -66,12 +66,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-04 15:05",
+      "asOf": "2026-12-04 17:04",
       "phrase": "Can we get a table for three?",
-      "meaning": "세 명 자리 있을까요? (1/2 신규)",
-      "example": "A: Hi, can we get a table for three?\nB: Sure, right this way please.",
-      "exampleKo": "A: 안녕하세요, 세 명 자리 있을까요?\nB: 네, 이쪽으로 오세요.",
-      "tip": "'for + 숫자'만 바꾸면 2명(for two), 4명(for four)처럼 바로 응용할 수 있어요.",
+      "meaning": "세 명 자리 있을까요? (2/2 복습)",
+      "example": "A: Can we get a table for three by the window?\nB: Give me just a minute, I'll check for you.",
+      "exampleKo": "A: 창가 쪽으로 세 명 자리 있을까요?\nB: 잠시만요, 확인해 드릴게요.",
+      "tip": "창가 자리나 야외 자리를 원할 땐 뒤에 'by the window'나 'outside'를 붙이면 됩니다.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
