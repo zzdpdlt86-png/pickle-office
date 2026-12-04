@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:05 KST",
+  "updated_at": "2026-12-04 15:05 KST",
   "kb": {
     "total": 62,
     "fcbga": 17,
@@ -40,7 +40,7 @@
     "owl": "지식베이스 62건 완료! 오늘 밤 토끼 주제는 'TGV 무접착 동박전극 충진'이에요.",
     "fox": "토요일 채용 동향 첫 브리핑 준비 중",
     "cat": "금요일 마무리는 차분한 페이스 유지가 답! 부담이 몰려와도 한 번에 하나씩 정리하면 오히려 평가가 올라가는 날이에요.",
-    "dog": "Could you take a picture of us?",
+    "dog": "Can we get a table for three?",
     "squirrel": "서버·설치 없이 파일 1개로 돌리는 '엑셀·CSV 복붙형 대시보드' 제작법!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "12/3 블로그 완성본 #2 제작 완료! '고전류에서 JGB 레벨러가 끊어지는 이유' (도식 2장 포함)"
@@ -66,12 +66,12 @@
       }
     },
     "dog": {
-      "asOf": "2026-12-04 13:04",
-      "phrase": "Could you take a picture of us?",
-      "meaning": "저희 사진 좀 찍어 주실 수 있나요? (2/2 복습)",
-      "example": "A: Could you take a picture of us? Just press this button.\nB: Sure, I'll take two or three for you!",
-      "exampleKo": "A: 저희 사진 좀 찍어 주실 수 있나요? 이 버튼만 누르시면 돼요.\nB: 네, 두세 장 찍어드릴게요!",
-      "tip": "여러 장 부탁할 땐 'a picture' 대신 'a few pictures'로 바꾸면 됩니다.",
+      "asOf": "2026-12-04 15:05",
+      "phrase": "Can we get a table for three?",
+      "meaning": "세 명 자리 있을까요? (1/2 신규)",
+      "example": "A: Hi, can we get a table for three?\nB: Sure, right this way please.",
+      "exampleKo": "A: 안녕하세요, 세 명 자리 있을까요?\nB: 네, 이쪽으로 오세요.",
+      "tip": "'for + 숫자'만 바꾸면 2명(for two), 4명(for four)처럼 바로 응용할 수 있어요.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
