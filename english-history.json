@@ -8,19 +8,28 @@
       "date": "2026-12-04",
       "dateLabel": "12월 4일 (금)",
       "slots": [
-        { "at": "11:00", "round": "1/2 신규" }
+        { "at": "11:00", "round": "1/2 신규" },
+        { "at": "13:00", "round": "2/2 복습" }
       ],
       "theme": "여행·사진 부탁",
       "phrase": "Could you take a picture of us?",
       "pron": "쿠쥬 테이크 어 픽처 오브 어스",
       "meaning": "저희 사진 좀 찍어 주실 수 있나요?",
       "tip": "가족이나 일행과 함께 사진을 찍고 싶을 때 스마트폰을 살짝 건네며 쓰는 가장 자연스러운 부탁입니다. 혼자 찍을 땐 'us' 대신 'me'로 바꾸면 됩니다.",
+      "review": "사진을 여러 장 찍어달라고 부탁할 때는 'Could you take a few pictures of us?'(사진 몇 장만 찍어주실 수 있나요?)라고 하면 한 번에 여러 컷을 받을 수 있어요.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, could you take a picture of us?", "ko": "실례지만, 저희 사진 좀 찍어 주실 수 있나요?" },
             { "who": "B", "en": "Of course! Say cheese!", "ko": "물론이죠! 하나, 둘, 셋!" }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Could you take a picture of us? Just press this button.", "ko": "저희 사진 좀 찍어 주실 수 있나요? 이 버튼만 누르시면 돼요." },
+            { "who": "B", "en": "Sure, I'll take two or three for you!", "ko": "네, 두세 장 찍어드릴게요!" }
           ]
         }
       ]
