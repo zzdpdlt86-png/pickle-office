@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 20:07 KST",
+ "updated_at": "2026-12-05 21:05 KST",
  "kb": {
   "total": 78,
   "fcbga": 22,
@@ -40,7 +40,7 @@
   "owl": "12/5 블로그 3곳 조사 완료 · 밤 21시 토끼 주제로 No.70(TGV 저유전 완충층 · 박리강도 2배) 넘겼어요!",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "토요일엔 머릿속에 묵혀둔 계획을 가볍게 꺼내 정리하기 좋아요. 사소한 고집만 한 톤 내려놓으면 훨씬 편안한 주말이 됩니다.",
-  "dog": "Can I leave my bags here?",
+  "dog": "Can I get this to go?",
   "squirrel": "공개 논문 PDF 10편을 '오픈북 DB'로 묶는 NotebookLM 00_가이드 아키텍처!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/5 19:30 인기 구조 분석 완료! 인스타 '끝-1장 체크리스트' · 블로그 '서론 직후 목차+비교표'",
@@ -67,12 +67,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-05 19:06",
-   "phrase": "Can I leave my bags here?",
-   "meaning": "여기 짐 좀 맡겨도 될까요? (2/2 복습)",
-   "example": "A: Can I leave my bags here for a few hours?\nB: Of course. Just pick them up before 6 PM.",
-   "exampleKo": "A: 몇 시간 동안 여기 짐 좀 맡겨도 될까요?\nB: 물론이죠. 오후 6시 전까지만 찾아가시면 됩니다.",
-   "tip": "호텔 체크인 전이나 체크아웃 후 프런트에 짐을 맡길 때 가장 자연스럽게 쓰는 표현입니다. 뒤에 'for a few hours'(몇 시간 동안)를 붙이면 더 구체적이에요.",
+   "asOf": "2026-12-05 21:05",
+   "phrase": "Can I get this to go?",
+   "meaning": "이거 포장해 주실 수 있나요? (1/2 신규)",
+   "example": "A: Excuse me, can I get this to go?\nB: Sure! I'll pack it up for you.",
+   "exampleKo": "A: 실례지만, 이거 포장해 주실 수 있나요?\nB: 물론이죠! 바로 포장해 드릴게요.",
+   "tip": "음식이나 음료를 매장에서 먹지 않고 포장해 갈 때 가장 흔히 쓰는 표현입니다. 'For here or to go?'라는 질문에도 'To go, please.'라고 답하면 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
