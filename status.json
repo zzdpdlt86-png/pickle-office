@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 09:06 KST",
+ "updated_at": "2026-12-05 11:06 KST",
  "kb": {
   "total": 78,
   "fcbga": 22,
@@ -68,12 +68,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-05 09:06",
+   "asOf": "2026-12-05 11:06",
    "phrase": "Can I try this on?",
-   "meaning": "이거 입어 봐도 될까요? (1/2 신규)",
-   "example": "A: Excuse me, can I try this on?\nB: Sure, the fitting room is right over there.",
-   "exampleKo": "A: 실례지만, 이거 입어 봐도 될까요?\nB: 물론이죠, 탈의실은 바로 저쪽이에요.",
-   "tip": "옷·신발·모자·선글라스 등 몸에 걸쳐 보는 건 모두 'try ~ on'을 씁니다. 신발처럼 짝이 있는 건 'Can I try these on?'이라고 하면 됩니다.",
+   "meaning": "이거 입어 봐도 될까요? (2/2 복습)",
+   "example": "A: Can I try this jacket on?\nB: Of course! Let me know if you need another size.",
+   "exampleKo": "A: 이 재킷 입어 봐도 될까요?\nB: 물론이죠! 다른 사이즈 필요하시면 말씀하세요.",
+   "tip": "다른 사이즈를 물을 때는 'Do you have this in a larger size?'(더 큰 사이즈 있나요?)를 이어 붙이면 편해요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
