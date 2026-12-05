@@ -8,7 +8,8 @@
       "date": "2026-12-05",
       "dateLabel": "12월 5일 (토)",
       "slots": [
-        { "at": "17:00", "round": "1/2 신규" }
+        { "at": "17:00", "round": "1/2 신규" },
+        { "at": "19:00", "round": "2/2 복습" }
       ],
       "theme": "호텔·짐 보관",
       "phrase": "Can I leave my bags here?",
@@ -21,6 +22,13 @@
           "lines": [
             { "who": "A", "en": "Excuse me, can I leave my bags here before check-in?", "ko": "실례지만, 체크인 전에 여기 짐 좀 맡겨도 될까요?" },
             { "who": "B", "en": "Sure! Here is your claim tag.", "ko": "물론이죠! 여기 보관증입니다." }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Can I leave my bags here for a few hours?", "ko": "몇 시간 동안 여기 짐 좀 맡겨도 될까요?" },
+            { "who": "B", "en": "Of course. Just pick them up before 6 PM.", "ko": "물론이죠. 오후 6시 전까지만 찾아가시면 됩니다." }
           ]
         }
       ]
