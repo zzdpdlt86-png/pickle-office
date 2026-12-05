@@ -8,7 +8,8 @@
       "date": "2026-12-05",
       "dateLabel": "12월 5일 (토)",
       "slots": [
-        { "at": "13:00", "round": "1/2 신규" }
+        { "at": "13:00", "round": "1/2 신규" },
+        { "at": "15:00", "round": "2/2 복습" }
       ],
       "theme": "대화·소통",
       "phrase": "Could you speak a little slower?",
@@ -21,6 +22,13 @@
           "lines": [
             { "who": "A", "en": "Sorry, could you speak a little slower?", "ko": "죄송하지만, 조금만 천천히 말씀해 주시겠어요?" },
             { "who": "B", "en": "Oh, sure! Let me say that again.", "ko": "아, 네! 다시 말씀드릴게요." }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, could you speak a little slower?", "ko": "실례지만, 조금만 천천히 말씀해 주시겠어요?" },
+            { "who": "B", "en": "No problem. Your gate is B12.", "ko": "물론이죠. 탑승구는 B12번입니다." }
           ]
         }
       ]
