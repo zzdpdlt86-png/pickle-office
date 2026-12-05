@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 16,
+  "count": 17,
   "sentences": [
+    {
+      "id": "2026-12-05-try-this-on",
+      "date": "2026-12-05",
+      "dateLabel": "12월 5일 (토)",
+      "slots": [
+        { "at": "09:00", "round": "1/2 신규" }
+      ],
+      "theme": "쇼핑·옷 입어보기",
+      "phrase": "Can I try this on?",
+      "pron": "캔 아이 트라이 디스 온",
+      "meaning": "이거 입어 봐도 될까요?",
+      "tip": "옷·신발·모자·선글라스 등 몸에 걸쳐 보는 건 모두 'try ~ on'을 씁니다. 신발처럼 짝이 있는 물건은 'these'로 바꿔서 'Can I try these on?'이라고 하면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, can I try this on?", "ko": "실례지만, 이거 입어 봐도 될까요?" },
+            { "who": "B", "en": "Sure, the fitting room is right over there.", "ko": "물론이죠, 탈의실은 바로 저쪽이에요." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-04-nearest-subway",
       "date": "2026-12-04",
