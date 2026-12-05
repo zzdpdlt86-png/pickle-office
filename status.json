@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 08:06 KST",
+ "updated_at": "2026-12-05 09:06 KST",
  "kb": {
   "total": 78,
   "fcbga": 22,
@@ -40,7 +40,7 @@
   "owl": "지식베이스 78건 갱신! 20시 조사 뒤 토끼 주제로 No.73 블라인드비아 나노보이드(20→7 nm)를 1순위로 보고 있어요.",
   "fox": "토요일 채용 동향 첫 브리핑 준비 중",
   "cat": "토요일엔 머릿속에 묵혀둔 계획을 가볍게 꺼내 정리하기 좋아요. 사소한 고집만 한 톤 내려놓으면 훨씬 편안한 주말이 됩니다.",
-  "dog": "Where is the nearest subway station?",
+  "dog": "Can I try this on?",
   "squirrel": "서버·설치 없이 파일 1개로 돌리는 '엑셀·CSV 복붙형 대시보드' 제작법!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/4 블로그 #3 완성! 'SPS 가속제 5 ppm 임계점, 왜 넣어도 둔해질까' (도식 2장 + 네이버용)"
@@ -68,12 +68,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-04 21:04",
-   "phrase": "Where is the nearest subway station?",
-   "meaning": "가장 가까운 지하철역이 어디예요? (2/2 복습)",
-   "example": "A: Where is the nearest subway station? Is it far?\nB: Not at all, just five minutes on foot.",
-   "exampleKo": "A: 가장 가까운 지하철역이 어디예요? 먼가요?\nB: 전혀 안 멀어요, 걸어서 딱 5분이에요.",
-   "tip": "걸어서 몇 분인지 이어서 물으려면 'How long does it take on foot?'을 붙이면 자연스럽습니다.",
+   "asOf": "2026-12-05 09:06",
+   "phrase": "Can I try this on?",
+   "meaning": "이거 입어 봐도 될까요? (1/2 신규)",
+   "example": "A: Excuse me, can I try this on?\nB: Sure, the fitting room is right over there.",
+   "exampleKo": "A: 실례지만, 이거 입어 봐도 될까요?\nB: 물론이죠, 탈의실은 바로 저쪽이에요.",
+   "tip": "옷·신발·모자·선글라스 등 몸에 걸쳐 보는 건 모두 'try ~ on'을 씁니다. 신발처럼 짝이 있는 건 'Can I try these on?'이라고 하면 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
