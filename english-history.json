@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-05",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 17,
+  "count": 18,
   "sentences": [
+    {
+      "id": "2026-12-05-speak-slower",
+      "date": "2026-12-05",
+      "dateLabel": "12월 5일 (토)",
+      "slots": [
+        { "at": "13:00", "round": "1/2 신규" }
+      ],
+      "theme": "대화·소통",
+      "phrase": "Could you speak a little slower?",
+      "pron": "쿠쥬 스픽 어 리틀 슬로워",
+      "meaning": "조금만 천천히 말씀해 주시겠어요?",
+      "tip": "상대방 말이 빨라서 놓쳤을 때 당황하지 않고 쓰는 가장 정중한 표현입니다. 끝에 'please'를 붙이면 더 부드러워요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Sorry, could you speak a little slower?", "ko": "죄송하지만, 조금만 천천히 말씀해 주시겠어요?" },
+            { "who": "B", "en": "Oh, sure! Let me say that again.", "ko": "아, 네! 다시 말씀드릴게요." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-05-try-this-on",
       "date": "2026-12-05",
