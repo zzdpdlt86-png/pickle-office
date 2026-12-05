@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 14:07 KST",
+ "updated_at": "2026-12-05 15:06 KST",
  "kb": {
   "total": 78,
   "fcbga": 22,
@@ -68,11 +68,11 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-05 13:06",
+   "asOf": "2026-12-05 15:06",
    "phrase": "Could you speak a little slower?",
-   "meaning": "조금만 천천히 말씀해 주시겠어요? (1/2 신규)",
-   "example": "A: Sorry, could you speak a little slower?\nB: Oh, sure! Let me say that again.",
-   "exampleKo": "A: 죄송하지만, 조금만 천천히 말씀해 주시겠어요?\nB: 아, 네! 다시 말씀드릴게요.",
+   "meaning": "조금만 천천히 말씀해 주시겠어요? (2/2 복습)",
+   "example": "A: Excuse me, could you speak a little slower?\nB: No problem. Your gate is B12.",
+   "exampleKo": "A: 실례지만, 조금만 천천히 말씀해 주시겠어요?\nB: 물론이죠. 탑승구는 B12번입니다.",
    "tip": "상대방 말이 빨라서 놓쳤을 때 당황하지 않고 쓰는 가장 정중한 표현입니다. 끝에 'please'를 붙이면 더 부드러워요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
