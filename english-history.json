@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-05",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 19,
+  "count": 20,
   "sentences": [
+    {
+      "id": "2026-12-05-to-go",
+      "date": "2026-12-05",
+      "dateLabel": "12월 5일 (토)",
+      "slots": [
+        { "at": "21:00", "round": "1/2 신규" }
+      ],
+      "theme": "식당·카페 포장",
+      "phrase": "Can I get this to go?",
+      "pron": "캔 아이 겟 디스 투 고",
+      "meaning": "이거 포장해 주실 수 있나요?",
+      "tip": "음식이나 음료를 매장에서 먹지 않고 포장해 갈 때 가장 흔히 쓰는 표현입니다. 직원이 'For here or to go?'(드시고 가시나요, 포장하시나요?)라고 물었을 때도 'To go, please.'라고 답하면 바로 통합니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, can I get this to go?", "ko": "실례지만, 이거 포장해 주실 수 있나요?" },
+            { "who": "B", "en": "Sure! I'll pack it up for you.", "ko": "물론이죠! 바로 포장해 드릴게요." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-05-leave-bags",
       "date": "2026-12-05",
