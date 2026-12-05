@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 11:06 KST",
+ "updated_at": "2026-12-05 13:06 KST",
  "kb": {
   "total": 78,
   "fcbga": 22,
@@ -40,7 +40,7 @@
   "owl": "지식베이스 78건 갱신! 20시 조사 뒤 토끼 주제로 No.73 블라인드비아 나노보이드(20→7 nm)를 1순위로 보고 있어요.",
   "fox": "토요일 채용 동향 첫 브리핑 준비 중",
   "cat": "토요일엔 머릿속에 묵혀둔 계획을 가볍게 꺼내 정리하기 좋아요. 사소한 고집만 한 톤 내려놓으면 훨씬 편안한 주말이 됩니다.",
-  "dog": "Can I try this on?",
+  "dog": "Could you speak a little slower?",
   "squirrel": "서버·설치 없이 파일 1개로 돌리는 '엑셀·CSV 복붙형 대시보드' 제작법!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/4 블로그 #3 완성! 'SPS 가속제 5 ppm 임계점, 왜 넣어도 둔해질까' (도식 2장 + 네이버용)"
@@ -68,12 +68,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-05 11:06",
-   "phrase": "Can I try this on?",
-   "meaning": "이거 입어 봐도 될까요? (2/2 복습)",
-   "example": "A: Can I try this jacket on?\nB: Of course! Let me know if you need another size.",
-   "exampleKo": "A: 이 재킷 입어 봐도 될까요?\nB: 물론이죠! 다른 사이즈 필요하시면 말씀하세요.",
-   "tip": "다른 사이즈를 물을 때는 'Do you have this in a larger size?'(더 큰 사이즈 있나요?)를 이어 붙이면 편해요.",
+   "asOf": "2026-12-05 13:06",
+   "phrase": "Could you speak a little slower?",
+   "meaning": "조금만 천천히 말씀해 주시겠어요? (1/2 신규)",
+   "example": "A: Sorry, could you speak a little slower?\nB: Oh, sure! Let me say that again.",
+   "exampleKo": "A: 죄송하지만, 조금만 천천히 말씀해 주시겠어요?\nB: 아, 네! 다시 말씀드릴게요.",
+   "tip": "상대방 말이 빨라서 놓쳤을 때 당황하지 않고 쓰는 가장 정중한 표현입니다. 끝에 'please'를 붙이면 더 부드러워요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
