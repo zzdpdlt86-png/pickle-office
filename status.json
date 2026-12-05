@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 15:06 KST",
+ "updated_at": "2026-12-05 17:06 KST",
  "kb": {
   "total": 78,
   "fcbga": 22,
@@ -40,7 +40,7 @@
   "owl": "지식베이스 78건 갱신! 20시 조사 뒤 토끼 주제로 No.73 블라인드비아 나노보이드(20→7 nm)를 1순위로 보고 있어요.",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "토요일엔 머릿속에 묵혀둔 계획을 가볍게 꺼내 정리하기 좋아요. 사소한 고집만 한 톤 내려놓으면 훨씬 편안한 주말이 됩니다.",
-  "dog": "Could you speak a little slower?",
+  "dog": "Can I leave my bags here?",
   "squirrel": "공개 논문 PDF 10편을 '오픈북 DB'로 묶는 NotebookLM 00_가이드 아키텍처!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/4 블로그 #3 완성! 'SPS 가속제 5 ppm 임계점, 왜 넣어도 둔해질까' (도식 2장 + 네이버용)"
@@ -68,12 +68,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-05 15:06",
-   "phrase": "Could you speak a little slower?",
-   "meaning": "조금만 천천히 말씀해 주시겠어요? (2/2 복습)",
-   "example": "A: Excuse me, could you speak a little slower?\nB: No problem. Your gate is B12.",
-   "exampleKo": "A: 실례지만, 조금만 천천히 말씀해 주시겠어요?\nB: 물론이죠. 탑승구는 B12번입니다.",
-   "tip": "상대방 말이 빨라서 놓쳤을 때 당황하지 않고 쓰는 가장 정중한 표현입니다. 끝에 'please'를 붙이면 더 부드러워요.",
+   "asOf": "2026-12-05 17:06",
+   "phrase": "Can I leave my bags here?",
+   "meaning": "여기 짐 좀 맡겨도 될까요? (1/2 신규)",
+   "example": "A: Excuse me, can I leave my bags here before check-in?\nB: Sure! Here is your claim tag.",
+   "exampleKo": "A: 실례지만, 체크인 전에 여기 짐 좀 맡겨도 될까요?\nB: 물론이죠! 여기 보관증입니다.",
+   "tip": "호텔 체크인 전이나 체크아웃 후 프런트에 짐을 맡길 때 가장 자연스럽게 쓰는 표현입니다. 뒤에 'for a few hours'(몇 시간 동안)를 붙이면 더 구체적이에요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
