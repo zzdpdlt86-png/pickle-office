@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 13:07 KST",
+ "updated_at": "2026-12-05 14:07 KST",
  "kb": {
   "total": 78,
   "fcbga": 22,
@@ -32,13 +32,13 @@
   {
    "name": "채용 동향",
    "at": "토 14:00",
-   "state": "대기"
+   "state": "완료"
   }
  ],
  "quotes": {
   "tiger": "자정 업데이트 완료 · 신규 14건 추가! (총 78건)",
   "owl": "지식베이스 78건 갱신! 20시 조사 뒤 토끼 주제로 No.73 블라인드비아 나노보이드(20→7 nm)를 1순위로 보고 있어요.",
-  "fox": "토요일 채용 동향 첫 브리핑 준비 중",
+  "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "토요일엔 머릿속에 묵혀둔 계획을 가볍게 꺼내 정리하기 좋아요. 사소한 고집만 한 톤 내려놓으면 훨씬 편안한 주말이 됩니다.",
   "dog": "Could you speak a little slower?",
   "squirrel": "공개 논문 PDF 10편을 '오픈북 DB'로 묶는 NotebookLM 00_가이드 아키텍처!",
@@ -99,13 +99,14 @@
    "lucky": "따뜻한 차 한 잔 · 여유로운 오후 산책"
   },
   "fox": {
-   "headline": "토요일 14:00 첫 주간 브리핑 준비 중",
-   "summary": "아직 첫 브리핑 전이에요. 매주 토요일 14:00에 그 주 신규 공고와 마감 임박·조건 변경 건, 채용 시장 변동을 정리해 올립니다. 지난주와 변동이 거의 없으면 억지로 채우지 않고 짧게 알려 드려요.",
+   "asOf": "2026-12-05",
+   "headline": "12/5 첫 주간 브리핑 · KCC글라스 12/12 마감 및 글로벌 3건 확인",
+   "summary": "국내 유리기판(KCC글라스)과 글로벌 소재·장비사(Corning·AMAT·Lam Research)의 유효 공고 4건 및 SKC 앱솔릭스·IDM 동향을 정리했습니다.",
    "scope": [
-    "글로벌 약품·소재사 — MKS Atotech, Uyemura, DuPont/Qnity, Corning(Glass Core)",
-    "글로벌 장비사 — Applied Materials, Lam Research, Ebara (ECD·전기도금)",
-    "국내 IDM — SK하이닉스·삼성전자 (HBM·TSV·첨단 패키징 Cu 도금)",
-    "PCB·PKG·유리기판 — SKC 앱솔릭스, KCC글라스, 앰코, 이비덴·신코·TSMC"
+    "KCC글라스 (용인 기흥 · 12/12 마감) — 반도체 유리기판 도금 공정 경력 7년+",
+    "Corning (서울/아산/대만) — Glass Core Advanced Packaging & Metallization Expert (10년+)",
+    "Applied Materials (싱가포르 · 11/26 게시) — R&D Process Engineer (Electroplating)",
+    "Lam Research (미국 OR · 11/30 게시) — Process Engineer 4 (Sabre 3D ECD/WETS)"
    ]
   },
   "penguin": {
