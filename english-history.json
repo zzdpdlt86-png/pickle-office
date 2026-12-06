@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-06",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 21,
+  "count": 22,
   "sentences": [
+    {
+      "id": "2026-12-06-breakfast-included",
+      "date": "2026-12-06",
+      "dateLabel": "12월 6일 (일)",
+      "slots": [
+        { "at": "15:00", "round": "1/2 신규" }
+      ],
+      "theme": "호텔·숙소",
+      "phrase": "Is breakfast included?",
+      "pron": "이즈 브렉퍼스트 인클루디드",
+      "meaning": "조식이 포함되어 있나요?",
+      "tip": "호텔이나 리조트 체크인할 때 프런트에서 가장 자주 확인하는 필수 표현입니다. 'included'는 '포함된'이라는 뜻이라 'Is Wi-Fi included?'(와이파이도 포함인가요?)처럼 바꿔 쓰기도 좋아요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Here is your room key. Enjoy your stay!", "ko": "여기 객실 키입니다. 편안히 머무르세요!" },
+            { "who": "B", "en": "Thank you. Is breakfast included?", "ko": "감사합니다. 조식이 포함되어 있나요?" }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-06-write-it-down",
       "date": "2026-12-06",
