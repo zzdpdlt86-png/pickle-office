@@ -8,19 +8,28 @@
       "date": "2026-12-06",
       "dateLabel": "12월 6일 (일)",
       "slots": [
-        { "at": "15:00", "round": "1/2 신규" }
+        { "at": "15:00", "round": "1/2 신규" },
+        { "at": "17:00", "round": "2/2 복습" }
       ],
       "theme": "호텔·숙소",
       "phrase": "Is breakfast included?",
       "pron": "이즈 브렉퍼스트 인클루디드",
       "meaning": "조식이 포함되어 있나요?",
       "tip": "호텔이나 리조트 체크인할 때 프런트에서 가장 자주 확인하는 필수 표현입니다. 'included'는 '포함된'이라는 뜻이라 'Is Wi-Fi included?'(와이파이도 포함인가요?)처럼 바꿔 쓰기도 좋아요.",
+      "review": "조식 시간까지 함께 물어보고 싶으면 'Is breakfast included, and what time does it start?'(조식이 포함되어 있나요? 몇 시부터 시작하나요?)로 이어가 보세요.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Here is your room key. Enjoy your stay!", "ko": "여기 객실 키입니다. 편안히 머무르세요!" },
             { "who": "B", "en": "Thank you. Is breakfast included?", "ko": "감사합니다. 조식이 포함되어 있나요?" }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, is breakfast included in our booking?", "ko": "실례지만, 저희 예약에 조식이 포함되어 있나요?" },
+            { "who": "B", "en": "Yes, it is served from 7 to 10 AM on the 2nd floor.", "ko": "네, 오전 7시부터 10시까지 2층에서 제공됩니다." }
           ]
         }
       ]
