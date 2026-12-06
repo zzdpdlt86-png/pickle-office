@@ -8,19 +8,28 @@
       "date": "2026-12-06",
       "dateLabel": "12월 6일 (일)",
       "slots": [
-        { "at": "19:00", "round": "1/2 신규" }
+        { "at": "19:00", "round": "1/2 신규" },
+        { "at": "21:00", "round": "2/2 복습" }
       ],
       "theme": "이동·교통",
       "phrase": "Could you call a taxi for me?",
       "pron": "쿠쥬 콜 어 택시 포 미",
       "meaning": "택시 좀 불러 주실 수 있나요?",
       "tip": "호텔 프런트나 식당 직원에게 택시 호출을 부탁할 때 쓰는 정중한 표현입니다. 'call a taxi for me'를 'book a taxi for me'(예약해 주시겠어요)로 바꿔도 자연스러워요.",
+      "review": "공항이나 역처럼 목적지를 함께 말할 때는 'Could you call a taxi for me to the airport?'처럼 뒤에 'to + 장소'만 붙이면 바로 통합니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, could you call a taxi for me?", "ko": "실례지만, 택시 좀 불러 주실 수 있나요?" },
             { "who": "B", "en": "Sure. Where are you heading?", "ko": "물론이죠. 어디로 가시나요?" }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Could you call a taxi for me to the airport?", "ko": "공항으로 가는 택시 좀 불러 주실 수 있나요?" },
+            { "who": "B", "en": "Of course. It'll be here in five minutes.", "ko": "물론이죠. 5분 안에 도착할 겁니다." }
           ]
         }
       ]
