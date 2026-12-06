@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 15:02 KST",
+ "updated_at": "2026-12-06 17:02 KST",
  "kb": {
   "total": 97,
   "fcbga": 27,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "15:02",
+   "at": "17:02",
    "state": "완료"
   },
   {
@@ -70,12 +70,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-06 15:02",
+   "asOf": "2026-12-06 17:02",
    "phrase": "Is breakfast included?",
-   "meaning": "조식이 포함되어 있나요? (1/2 신규)",
-   "example": "A: Here is your room key. Enjoy your stay!\nB: Thank you. Is breakfast included?",
-   "exampleKo": "A: 여기 객실 키입니다. 편안히 머무르세요!\nB: 감사합니다. 조식이 포함되어 있나요?",
-   "tip": "호텔·리조트 체크인할 때 프런트에서 가장 자주 쓰는 표현입니다. 'included'만 기억하면 여러 가지로 응용할 수 있어요.",
+   "meaning": "조식이 포함되어 있나요? (2/2 복습)",
+   "example": "A: Excuse me, is breakfast included in our booking?\nB: Yes, it is served from 7 to 10 AM on the 2nd floor.",
+   "exampleKo": "A: 실례지만, 저희 예약에 조식이 포함되어 있나요?\nB: 네, 오전 7시부터 10시까지 2층에서 제공됩니다.",
+   "tip": "조식 시간까지 함께 물어보고 싶으면 'Is breakfast included, and what time does it start?'로 이어가 보세요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
