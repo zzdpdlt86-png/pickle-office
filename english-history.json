@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-06",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 22,
+  "count": 23,
   "sentences": [
+    {
+      "id": "2026-12-06-call-a-taxi",
+      "date": "2026-12-06",
+      "dateLabel": "12월 6일 (일)",
+      "slots": [
+        { "at": "19:00", "round": "1/2 신규" }
+      ],
+      "theme": "이동·교통",
+      "phrase": "Could you call a taxi for me?",
+      "pron": "쿠쥬 콜 어 택시 포 미",
+      "meaning": "택시 좀 불러 주실 수 있나요?",
+      "tip": "호텔 프런트나 식당 직원에게 택시 호출을 부탁할 때 쓰는 정중한 표현입니다. 'call a taxi for me'를 'book a taxi for me'(예약해 주시겠어요)로 바꿔도 자연스러워요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, could you call a taxi for me?", "ko": "실례지만, 택시 좀 불러 주실 수 있나요?" },
+            { "who": "B", "en": "Sure. Where are you heading?", "ko": "물론이죠. 어디로 가시나요?" }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-06-breakfast-included",
       "date": "2026-12-06",
