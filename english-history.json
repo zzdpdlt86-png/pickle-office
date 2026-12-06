@@ -8,19 +8,28 @@
       "date": "2026-12-06",
       "dateLabel": "12월 6일 (일)",
       "slots": [
-        { "at": "11:00", "round": "1/2 신규" }
+        { "at": "11:00", "round": "1/2 신규" },
+        { "at": "13:00", "round": "2/2 복습" }
       ],
       "theme": "소통·메모 부탁",
       "phrase": "Could you write it down for me?",
       "pron": "쿠쥬 라잇 잇 다운 포 미",
       "meaning": "적어 주실 수 있나요?",
       "tip": "상대방이 알려주는 주소, 와이파이 비밀번호, 가격이나 예약 번호가 귀로 잘 안 들릴 때 종이나 메모지를 내밀며 쓰는 가장 편한 표현입니다. 'write ~ down'은 '적어 두다'라는 뜻이에요.",
+      "review": "여행지에서 와이파이 비밀번호나 택시 목적지를 확인할 때도 'Could you write it down on my phone?'(제 폰에 적어 주실 수 있나요?)처럼 바로 응용할 수 있어요.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Sorry, could you write it down for me?", "ko": "죄송하지만, 적어 주실 수 있나요?" },
             { "who": "B", "en": "Sure! Here is the address.", "ko": "물론이죠! 여기 주소입니다." }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Could you write it down for me? The Wi-Fi password, please.", "ko": "적어 주실 수 있나요? 와이파이 비밀번호요." },
+            { "who": "B", "en": "No problem. Let me write it on this napkin.", "ko": "물론이죠. 이 냅킨에 적어 드릴게요." }
           ]
         }
       ]
