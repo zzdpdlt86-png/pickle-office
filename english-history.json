@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 23,
+  "count": 24,
   "sentences": [
+    {
+      "id": "2026-12-07-buy-a-ticket",
+      "date": "2026-12-07",
+      "dateLabel": "12월 7일 (월)",
+      "slots": [
+        { "at": "09:00", "round": "1/2 신규" }
+      ],
+      "theme": "교통·입장권",
+      "phrase": "Where can I buy a ticket?",
+      "pron": "웨어 캔 아이 바이 어 티켓",
+      "meaning": "표는 어디서 살 수 있나요?",
+      "tip": "기차역, 공항, 박물관, 관광지 입구에서 매표소나 키오스크 위치를 물을 때 가장 편하게 쓰는 문장입니다. 'Where can I ~?(어디서 ~할 수 있나요?)' 패턴만 익혀 두면 다양하게 응용할 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, where can I buy a ticket?", "ko": "실례지만, 표는 어디서 살 수 있나요?" },
+            { "who": "B", "en": "Over there at the machine on your right.", "ko": "저쪽 오른쪽에 있는 발권기에서 사실 수 있어요." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-06-call-a-taxi",
       "date": "2026-12-06",
