@@ -8,19 +8,27 @@
       "date": "2026-12-07",
       "dateLabel": "12월 7일 (월)",
       "slots": [
-        { "at": "13:00", "round": "1/2 신규" }
+        { "at": "13:00", "round": "1/2 신규" },
+        { "at": "15:00", "round": "2/2 복습" }
       ],
       "theme": "쇼핑·가격 문의",
       "phrase": "How much is this?",
       "pron": "하우 머치 이즈 디스",
       "meaning": "이거 얼마예요?",
-      "tip": "가격표가 없는 시장, 기념품점, 카페에서 손으로 가리키며 가장 쉽게 쓸 수 있는 표현입니다. 여러 개를 함께 물을 때는 'How much are these?'로 바꾸면 됩니다.",
+      "tip": "가격표가 없는 시장, 기념품점, 카페에서 손으로 가리키며 가장 쉽게 쓸 수 있는 표현입니다. 여러 개를 합쳐 계산할 때는 뒤에 'in total'을 붙여 보세요.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, how much is this?", "ko": "저기요, 이거 얼마예요?" },
             { "who": "B", "en": "It's fifteen dollars.", "ko": "15달러입니다." }
+          ]
+        },
+        {
+          "label": "응용 예문 (합계)",
+          "lines": [
+            { "who": "A", "en": "How much is this in total?", "ko": "이거 전부 해서 얼마예요?" },
+            { "who": "B", "en": "That comes to twenty-four dollars.", "ko": "총 24달러입니다." }
           ]
         }
       ]

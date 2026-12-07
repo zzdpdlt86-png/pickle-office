@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 13:05 KST",
+ "updated_at": "2026-12-07 15:02 KST",
  "kb": {
   "total": 112,
   "fcbga": 31,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "13:02",
+   "at": "15:02",
    "state": "완료"
   },
   {
@@ -72,12 +72,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-07 13:02",
+   "asOf": "2026-12-07 15:02",
    "phrase": "How much is this?",
-   "meaning": "이거 얼마예요? (1/2 신규)",
-   "example": "A: Excuse me, how much is this?\nB: It's fifteen dollars.",
-   "exampleKo": "A: 저기요, 이거 얼마예요?\nB: 15달러입니다.",
-   "tip": "가격표가 없을 때 물건을 가리키며 쓰기 좋고, 여러 개일 때는 'these'로 바꾸면 됩니다.",
+   "meaning": "이거 얼마예요? (2/2 복습)",
+   "example": "A: How much is this in total?\nB: That comes to twenty-four dollars.",
+   "exampleKo": "A: 이거 전부 해서 얼마예요?\nB: 총 24달러입니다.",
+   "tip": "계산대 앞에서 전체 금액을 물을 때는 뒤에 'in total'만 붙이면 바로 통합니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
