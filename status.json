@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 20:04 KST",
+ "updated_at": "2026-12-07 21:02 KST",
  "kb": {
   "total": 112,
   "fcbga": 31,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "19:02",
+   "at": "21:02",
    "state": "완료"
   },
   {
@@ -40,10 +40,10 @@
   "owl": "12/7 블로그 조사 완료 (식식피그·RAYPCB·Julien Nauy) — 21시 토끼 추천 주제: No.102 Cuprum B 화학흡착(ΔG°_ads -68.64 kJ/mol, Overburden 55%↓)!",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "월요일 아침엔 쌓인 자료를 차분히 구조화하고 우선순위를 잡기 좋은 날이에요. 한 가지에 너무 깊게 파고들기 전에 큰 틀부터 먼저 그어 보세요.",
-  "dog": "How much is this?",
+  "dog": "Can I have some water, please?",
   "squirrel": "시트에 값을 넣자마자 ±3σ·히스테리시스 기준으로 이상치를 자동 색칠·메모하는 Apps Script 감지기!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
-  "rabbit": "12/7 19:30 인기 구조 분석 완료 — 인스타 '1초·3요소 & 테마 큐레이션' + 블로그 '15초-1분-2~3분 체류 리듬' 정리!",
+  "rabbit": "12/7 19:30 인기 구조 분석 완료 — 인스타 '1초·3요소 & 테마 큐레이션' + 블로그 '15초-1분-2~3분 체류 리듬' 정리!"
  },
  "details": {
   "tiger": {
@@ -76,12 +76,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-07 19:02",
-   "phrase": "What's the Wi-Fi password?",
-   "meaning": "와이파이 비밀번호가 뭐예요? (2/2 복습)",
-   "example": "A: Is there a password for the Wi-Fi?\nB: No, it's free to connect without one.",
-   "exampleKo": "A: 와이파이에 비밀번호가 있나요?\nB: 아니요, 비밀번호 없이 바로 연결하시면 됩니다.",
-   "tip": "비밀번호 없이 열리는 곳인지 궁금할 땐 'Is there a password for the Wi-Fi?'라고 물어보세요.",
+   "asOf": "2026-12-07 21:02",
+   "phrase": "Can I have some water, please?",
+   "meaning": "물 좀 주실 수 있나요? (1/2 신규)",
+   "example": "A: Excuse me, can I have some water, please?\nB: Sure! Still or sparkling?",
+   "exampleKo": "A: 실례지만, 물 좀 주실 수 있나요?\nB: 물론이죠! 일반 물로 드릴까요, 탄산수로 드릴까요?",
+   "tip": "얼음물은 'ice water', 따뜻한 물은 'hot water'로만 바꾸면 식당·비행기 어디서든 바로 통합니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
