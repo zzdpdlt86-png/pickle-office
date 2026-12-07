@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 08:02 KST",
+ "updated_at": "2026-12-07 09:02 KST",
  "kb": {
   "total": 112,
   "fcbga": 31,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "21:02",
+   "at": "09:02",
    "state": "완료"
   },
   {
@@ -40,7 +40,7 @@
   "owl": "12/7 지식베이스 신규 13건(No.100~112) 갱신 완료 — 20시 토끼 주제 후보: No.102 Cuprum B 선택도(overburden -55%) · No.109 2-MP 경쟁흡착저항 · No.101 1D-BUP 충진시간 한계식.",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "월요일 아침엔 쌓인 자료를 차분히 구조화하고 우선순위를 잡기 좋은 날이에요. 한 가지에 너무 깊게 파고들기 전에 큰 틀부터 먼저 그어 보세요.",
-  "dog": "Could you call a taxi for me?",
+  "dog": "Where can I buy a ticket?",
   "squirrel": "긴 논문·보고서를 3단계 체인으로 쪼개 시트에 바로 붙이는 '1클릭 TSV 추출 파이프라인'!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/6 블로그 #5 완성! 'Cl⁻ 없으면 오히려 억제되는 SPS 8단계 Cu(I) 사이클' 완성본과 도식 2장을 넘겨드렸어요."
@@ -72,12 +72,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-06 21:02",
-   "phrase": "Could you call a taxi for me?",
-   "meaning": "택시 좀 불러 주실 수 있나요? (2/2 복습)",
-   "example": "A: Could you call a taxi for me to the airport?\nB: Of course. It'll be here in five minutes.",
-   "exampleKo": "A: 공항으로 가는 택시 좀 불러 주실 수 있나요?\nB: 물론이죠. 5분 안에 도착할 겁니다.",
-   "tip": "목적지를 함께 말할 때는 'to + 장소'만 뒤에 붙이면 바로 통합니다.",
+   "asOf": "2026-12-07 09:02",
+   "phrase": "Where can I buy a ticket?",
+   "meaning": "표는 어디서 살 수 있나요? (1/2 신규)",
+   "example": "A: Excuse me, where can I buy a ticket?\nB: Over there at the machine on your right.",
+   "exampleKo": "A: 실례지만, 표는 어디서 살 수 있나요?\nB: 저쪽 오른쪽에 있는 발권기에서 사실 수 있어요.",
+   "tip": "매표소나 발권기 위치를 물을 때 'Where can I buy ~?'만 기억하시면 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
