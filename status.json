@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 09:02 KST",
+ "updated_at": "2026-12-07 11:02 KST",
  "kb": {
   "total": 112,
   "fcbga": 31,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "09:02",
+   "at": "11:02",
    "state": "완료"
   },
   {
@@ -72,12 +72,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-07 09:02",
+   "asOf": "2026-12-07 11:02",
    "phrase": "Where can I buy a ticket?",
-   "meaning": "표는 어디서 살 수 있나요? (1/2 신규)",
-   "example": "A: Excuse me, where can I buy a ticket?\nB: Over there at the machine on your right.",
-   "exampleKo": "A: 실례지만, 표는 어디서 살 수 있나요?\nB: 저쪽 오른쪽에 있는 발권기에서 사실 수 있어요.",
-   "tip": "매표소나 발권기 위치를 물을 때 'Where can I buy ~?'만 기억하시면 됩니다.",
+   "meaning": "표는 어디서 살 수 있나요? (2/2 복습)",
+   "example": "A: Where can I buy a ticket for the airport bus?\nB: At the counter just outside Gate 4.",
+   "exampleKo": "A: 공항버스 표는 어디서 살 수 있나요?\nB: 4번 출구 바로 바깥쪽 매표소에서 사실 수 있어요.",
+   "tip": "무슨 표인지 콕 집어 말하고 싶을 때는 뒤에 'for + 교통수단/장소'를 붙이면 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
