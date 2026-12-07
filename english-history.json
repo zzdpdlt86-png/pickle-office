@@ -8,7 +8,8 @@
       "date": "2026-12-07",
       "dateLabel": "12월 7일 (월)",
       "slots": [
-        { "at": "17:00", "round": "1/2 신규" }
+        { "at": "17:00", "round": "1/2 신규" },
+        { "at": "19:00", "round": "2/2 복습" }
       ],
       "theme": "카페·호텔 편의",
       "phrase": "What's the Wi-Fi password?",
@@ -21,6 +22,13 @@
           "lines": [
             { "who": "A", "en": "Excuse me, what's the Wi-Fi password?", "ko": "실례지만 와이파이 비밀번호가 뭐예요?" },
             { "who": "B", "en": "It's written on the receipt.", "ko": "영수증에 적혀 있어요." }
+          ]
+        },
+        {
+          "label": "응용 예문 (비밀번호 유무)",
+          "lines": [
+            { "who": "A", "en": "Is there a password for the Wi-Fi?", "ko": "와이파이에 비밀번호가 있나요?" },
+            { "who": "B", "en": "No, it's free to connect without one.", "ko": "아니요, 비밀번호 없이 바로 연결하시면 됩니다." }
           ]
         }
       ]

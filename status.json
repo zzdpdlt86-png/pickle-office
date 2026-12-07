@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 17:02 KST",
+ "updated_at": "2026-12-07 19:02 KST",
  "kb": {
   "total": 112,
   "fcbga": 31,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "17:02",
+   "at": "19:02",
    "state": "완료"
   },
   {
@@ -72,12 +72,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-07 17:02",
+   "asOf": "2026-12-07 19:02",
    "phrase": "What's the Wi-Fi password?",
-   "meaning": "와이파이 비밀번호가 뭐예요? (1/2 신규)",
-   "example": "A: Excuse me, what's the Wi-Fi password?\nB: It's written on the receipt.",
-   "exampleKo": "A: 실례지만 와이파이 비밀번호가 뭐예요?\nB: 영수증에 적혀 있어요.",
-   "tip": "카페나 호텔에서 바로 쓰기 좋고, 와이파이 유무를 먼저 물을 땐 'Do you have Wi-Fi?'라고 하면 됩니다.",
+   "meaning": "와이파이 비밀번호가 뭐예요? (2/2 복습)",
+   "example": "A: Is there a password for the Wi-Fi?\nB: No, it's free to connect without one.",
+   "exampleKo": "A: 와이파이에 비밀번호가 있나요?\nB: 아니요, 비밀번호 없이 바로 연결하시면 됩니다.",
+   "tip": "비밀번호 없이 열리는 곳인지 궁금할 땐 'Is there a password for the Wi-Fi?'라고 물어보세요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
