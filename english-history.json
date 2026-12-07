@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-07",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 25,
+  "count": 26,
   "sentences": [
+    {
+      "id": "2026-12-07-whats-the-wifi-password",
+      "date": "2026-12-07",
+      "dateLabel": "12월 7일 (월)",
+      "slots": [
+        { "at": "17:00", "round": "1/2 신규" }
+      ],
+      "theme": "카페·호텔 편의",
+      "phrase": "What's the Wi-Fi password?",
+      "pron": "왓츠 더 와이파이 패스워드",
+      "meaning": "와이파이 비밀번호가 뭐예요?",
+      "tip": "카페나 호텔 로비에서 바로 쓸 수 있는 필수 문장입니다. 먼저 와이파이가 되는지 물을 땐 'Do you have Wi-Fi?'라고 하면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, what's the Wi-Fi password?", "ko": "실례지만 와이파이 비밀번호가 뭐예요?" },
+            { "who": "B", "en": "It's written on the receipt.", "ko": "영수증에 적혀 있어요." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-07-how-much-is-this",
       "date": "2026-12-07",

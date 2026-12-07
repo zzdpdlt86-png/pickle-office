@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 15:02 KST",
+ "updated_at": "2026-12-07 17:02 KST",
  "kb": {
   "total": 112,
   "fcbga": 31,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "15:02",
+   "at": "17:02",
    "state": "완료"
   },
   {
@@ -72,12 +72,12 @@
    }
   },
   "dog": {
-   "asOf": "2026-12-07 15:02",
-   "phrase": "How much is this?",
-   "meaning": "이거 얼마예요? (2/2 복습)",
-   "example": "A: How much is this in total?\nB: That comes to twenty-four dollars.",
-   "exampleKo": "A: 이거 전부 해서 얼마예요?\nB: 총 24달러입니다.",
-   "tip": "계산대 앞에서 전체 금액을 물을 때는 뒤에 'in total'만 붙이면 바로 통합니다.",
+   "asOf": "2026-12-07 17:02",
+   "phrase": "What's the Wi-Fi password?",
+   "meaning": "와이파이 비밀번호가 뭐예요? (1/2 신규)",
+   "example": "A: Excuse me, what's the Wi-Fi password?\nB: It's written on the receipt.",
+   "exampleKo": "A: 실례지만 와이파이 비밀번호가 뭐예요?\nB: 영수증에 적혀 있어요.",
+   "tip": "카페나 호텔에서 바로 쓰기 좋고, 와이파이 유무를 먼저 물을 땐 'Do you have Wi-Fi?'라고 하면 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
