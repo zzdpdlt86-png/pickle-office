@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 08:06 KST",
+ "updated_at": "2026-12-08 09:06 KST",
  "kb": {
   "total": 127,
   "fcbga": 36,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "21:02",
+   "at": "09:05",
    "state": "완료"
   },
   {
@@ -63,12 +63,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-07 21:02",
+   "asOf": "2026-12-08 09:05",
    "phrase": "Can I have some water, please?",
-   "meaning": "물 좀 주실 수 있나요? (1/2 신규)",
-   "example": "A: Excuse me, can I have some water, please?\nB: Sure! Still or sparkling?",
-   "exampleKo": "A: 실례지만, 물 좀 주실 수 있나요?\nB: 물론이죠! 일반 물로 드릴까요, 탄산수로 드릴까요?",
-   "tip": "얼음물은 'ice water', 따뜻한 물은 'hot water'로만 바꾸면 식당·비행기 어디서든 바로 통합니다.",
+   "meaning": "물 좀 주실 수 있나요? (2/2 복습)",
+   "example": "A: Can I have some ice water, please?\nB: Of course! I'll bring it right away.",
+   "exampleKo": "A: 얼음물 좀 주실 수 있나요?\nB: 물론이죠! 바로 가져다드릴게요.",
+   "tip": "얼음물은 'ice water', 따뜻한 물은 'hot water'로 단어만 바꾸면 어디서든 바로 통합니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
