@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 11:06 KST",
+ "updated_at": "2026-12-08 13:05 KST",
  "kb": {
   "total": 127,
   "fcbga": 36,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "11:05",
+   "at": "13:05",
    "state": "완료"
   },
   {
@@ -63,12 +63,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-08 11:05",
+   "asOf": "2026-12-08 13:05",
    "phrase": "What time is check-out?",
-   "meaning": "체크아웃은 몇 시인가요? (1/2 신규)",
-   "example": "A: Here is your room key. Enjoy your stay!\nB: Thank you. What time is check-out?",
-   "exampleKo": "A: 여기 객실 키입니다. 편안히 머무르세요!\nB: 감사합니다. 체크아웃은 몇 시인가요?",
-   "tip": "호텔에 체크인할 때 미리 확인해 두면 마지막 날 일정을 여유 있게 잡기 좋습니다.",
+   "meaning": "체크아웃은 몇 시인가요? (2/2 복습)",
+   "example": "A: Excuse me, what time is check-out tomorrow?\nB: It's at 11 AM, and you can leave your bags with us anytime.",
+   "exampleKo": "A: 실례지만, 내일 체크아웃은 몇 시인가요?\nB: 오전 11시이고, 짐은 언제든 프런트에 맡기실 수 있어요.",
+   "tip": "체크아웃 후 짐을 맡기고 싶을 땐 'and can I leave my bags here?'를 이어 붙이면 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"

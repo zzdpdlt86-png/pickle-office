@@ -8,19 +8,28 @@
       "date": "2026-12-08",
       "dateLabel": "12월 8일 (화)",
       "slots": [
-        { "at": "11:00", "round": "1/2 신규" }
+        { "at": "11:00", "round": "1/2 신규" },
+        { "at": "13:00", "round": "2/2 복습" }
       ],
       "theme": "호텔·숙소",
       "phrase": "What time is check-out?",
       "pron": "왓 타임 이즈 체크아웃",
       "meaning": "체크아웃은 몇 시인가요?",
       "tip": "호텔이나 리조트에 체크인할 때 미리 확인해 두면 마지막 날 일정을 여유 있게 잡기 좋습니다. 조금 더 늦게 나오고 싶을 땐 'Can I have a late check-out?'이라고 물어보세요.",
+      "review": "체크아웃 후에도 공항 가기 전까지 짐을 맡기고 싶을 땐 'What time is check-out, and can I leave my bags here?'처럼 어제 배운 표현과 이어 쓰면 딱 좋습니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Here is your room key. Enjoy your stay!", "ko": "여기 객실 키입니다. 편안히 머무르세요!" },
             { "who": "B", "en": "Thank you. What time is check-out?", "ko": "감사합니다. 체크아웃은 몇 시인가요?" }
+          ]
+        },
+        {
+          "label": "복습 대화 (짐 보관 연계)",
+          "lines": [
+            { "who": "A", "en": "Excuse me, what time is check-out tomorrow?", "ko": "실례지만, 내일 체크아웃은 몇 시인가요?" },
+            { "who": "B", "en": "It's at 11 AM, and you can leave your bags with us anytime.", "ko": "오전 11시이고, 짐은 언제든 프런트에 맡기실 수 있어요." }
           ]
         }
       ]
