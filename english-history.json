@@ -8,19 +8,28 @@
       "date": "2026-12-08",
       "dateLabel": "12월 8일 (화)",
       "slots": [
-        { "at": "15:00", "round": "1/2 신규" }
+        { "at": "15:00", "round": "1/2 신규" },
+        { "at": "17:00", "round": "2/2 복습" }
       ],
       "theme": "도움 요청",
       "phrase": "Could you help me with this?",
       "pron": "쿠쥬 헬프 미 윗 디스",
       "meaning": "이거 좀 도와주실 수 있나요?",
       "tip": "공항 키오스크, 무거운 짐, 길 찾기 등 막막한 상황에서 손으로 가리키며 가장 정중하고 자연스럽게 도움을 청할 때 쓰는 표현입니다. 'with this'를 빼고 'Could you help me?'라고만 해도 바로 통합니다.",
+      "review": "공항이나 기차역 무인 발권기 앞에서 화면을 가리키며 'Could you help me with this machine?'이라고 하거나, 서류 작성 중 막힌 칸을 짚으며 'Could you help me with this form?'처럼 뒤에 명사만 붙이면 바로 응용됩니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, could you help me with this?", "ko": "실례지만, 이거 좀 도와주실 수 있나요?" },
             { "who": "B", "en": "Sure! What seems to be the problem?", "ko": "물론이죠! 어떤 게 안 되시나요?" }
+          ]
+        },
+        {
+          "label": "복습 대화 (무인 발권기·키오스크)",
+          "lines": [
+            { "who": "A", "en": "Sorry, could you help me with this machine?", "ko": "죄송하지만, 이 기계 사용 좀 도와주실 수 있나요?" },
+            { "who": "B", "en": "Of course! Just tap your card right here.", "ko": "물론이죠! 여기 화면에 카드를 대시면 됩니다." }
           ]
         }
       ]
