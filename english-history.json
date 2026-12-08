@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 27,
   "sentences": [
@@ -8,19 +8,28 @@
       "date": "2026-12-07",
       "dateLabel": "12월 7일 (월)",
       "slots": [
-        { "at": "21:00", "round": "1/2 신규" }
+        { "at": "21:00", "round": "1/2 신규" },
+        { "at": "12/8 09:00", "round": "2/2 복습" }
       ],
       "theme": "식당·기내 요청",
       "phrase": "Can I have some water, please?",
       "pron": "캔 아이 해브 썸 워터, 플리즈",
       "meaning": "물 좀 주실 수 있나요?",
       "tip": "식당이나 비행기 안에서 물이나 음료를 부탁할 때 가장 기본이 되는 표현입니다. 얼음물을 원할 땐 'ice water', 따뜻한 물은 'hot water'로만 바꾸면 바로 통합니다.",
+      "review": "식당에서 얼음물을 부탁할 때는 'Can I have some ice water, please?'처럼 water 앞에 ice나 hot만 붙여서 바로 응용해 보세요.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Excuse me, can I have some water, please?", "ko": "실례지만, 물 좀 주실 수 있나요?" },
             { "who": "B", "en": "Sure! Still or sparkling?", "ko": "물론이죠! 일반 물로 드릴까요, 탄산수로 드릴까요?" }
+          ]
+        },
+        {
+          "label": "복습 대화 (얼음물)",
+          "lines": [
+            { "who": "A", "en": "Can I have some ice water, please?", "ko": "얼음물 좀 주실 수 있나요?" },
+            { "who": "B", "en": "Of course! I'll bring it right away.", "ko": "물론이죠! 바로 가져다드릴게요." }
           ]
         }
       ]
