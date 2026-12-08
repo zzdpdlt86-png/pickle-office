@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-08",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 28,
+  "count": 29,
   "sentences": [
+    {
+      "id": "2026-12-08-help-me-with-this",
+      "date": "2026-12-08",
+      "dateLabel": "12월 8일 (화)",
+      "slots": [
+        { "at": "15:00", "round": "1/2 신규" }
+      ],
+      "theme": "도움 요청",
+      "phrase": "Could you help me with this?",
+      "pron": "쿠쥬 헬프 미 윗 디스",
+      "meaning": "이거 좀 도와주실 수 있나요?",
+      "tip": "공항 키오스크, 무거운 짐, 길 찾기 등 막막한 상황에서 손으로 가리키며 가장 정중하고 자연스럽게 도움을 청할 때 쓰는 표현입니다. 'with this'를 빼고 'Could you help me?'라고만 해도 바로 통합니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Excuse me, could you help me with this?", "ko": "실례지만, 이거 좀 도와주실 수 있나요?" },
+            { "who": "B", "en": "Sure! What seems to be the problem?", "ko": "물론이죠! 어떤 게 안 되시나요?" }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-08-what-time-is-checkout",
       "date": "2026-12-08",
