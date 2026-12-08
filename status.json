@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 15:05 KST",
+ "updated_at": "2026-12-08 17:05 KST",
  "kb": {
   "total": 127,
   "fcbga": 36,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "15:05",
+   "at": "17:05",
    "state": "완료"
   },
   {
@@ -63,12 +63,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-08 15:05",
+   "asOf": "2026-12-08 17:05",
    "phrase": "Could you help me with this?",
-   "meaning": "이거 좀 도와주실 수 있나요? (1/2 신규)",
-   "example": "A: Excuse me, could you help me with this?\nB: Sure! What seems to be the problem?",
-   "exampleKo": "A: 실례지만, 이거 좀 도와주실 수 있나요?\nB: 물론이죠! 어떤 게 안 되시나요?",
-   "tip": "공항 키오스크나 짐, 주문 등 도움이 필요할 때 손으로 가리키며 가장 쓰기 좋은 만능 표현입니다.",
+   "meaning": "이거 좀 도와주실 수 있나요? (2/2 복습)",
+   "example": "A: Sorry, could you help me with this machine?\nB: Of course! Just tap your card right here.",
+   "exampleKo": "A: 죄송하지만, 이 기계 사용 좀 도와주실 수 있나요?\nB: 물론이죠! 여기 화면에 카드를 대시면 됩니다.",
+   "tip": "공항 키오스크나 서류 등 막힐 때 손으로 가리키며 'with this machine / form'처럼 응용해 보세요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
