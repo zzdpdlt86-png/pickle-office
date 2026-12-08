@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 17:05 KST",
+ "updated_at": "2026-12-08 19:05 KST",
  "kb": {
   "total": 127,
   "fcbga": 36,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "17:05",
+   "at": "19:05",
    "state": "완료"
   },
   {
@@ -40,7 +40,7 @@
   "owl": "12/8 지식베이스 127건 갱신 — 21시 추천 주제 후보: No.120 SCHMID 바텀업 AR 50:1·패널 균일도 ±6% (TGV 양산 설비 벤치마크)",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "화요일은 비견과 식신의 기운이 함께 들어와, 쌓아 둔 자료를 실제 문서나 결과물로 뽑아내기 좋은 날이에요. 속도만 조금 조절하면 깔끔하게 마무리됩니다.",
-  "dog": "Could you help me with this?",
+  "dog": "Could I get a receipt, please?",
   "squirrel": "불량 메모만 넣으면 6M 피쉬본(특성요인도) 코드와 검증 표를 뽑고, 단일 HTML 뷰어로 PNG까지 저장하는 워크플로!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/7 블로그 #6 완성! 'TGV 표면 과도금(Overburden) 55% 줄인 화학흡착(Cuprum B)' 완성본과 도식 2장을 넘겨드렸어요."
@@ -63,12 +63,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-08 17:05",
-   "phrase": "Could you help me with this?",
-   "meaning": "이거 좀 도와주실 수 있나요? (2/2 복습)",
-   "example": "A: Sorry, could you help me with this machine?\nB: Of course! Just tap your card right here.",
-   "exampleKo": "A: 죄송하지만, 이 기계 사용 좀 도와주실 수 있나요?\nB: 물론이죠! 여기 화면에 카드를 대시면 됩니다.",
-   "tip": "공항 키오스크나 서류 등 막힐 때 손으로 가리키며 'with this machine / form'처럼 응용해 보세요.",
+   "asOf": "2026-12-08 19:05",
+   "phrase": "Could I get a receipt, please?",
+   "meaning": "영수증 좀 주실 수 있나요? (1/2 신규)",
+   "example": "A: Thank you. Could I get a receipt, please?\nB: Sure, here you go. Have a nice day!",
+   "exampleKo": "A: 감사합니다. 영수증 좀 주실 수 있나요?\nB: 네, 여기 있습니다. 좋은 하루 보내세요!",
+   "tip": "receipt의 'p'는 묵음이라 '리시트'라고 발음합니다. 계산대나 호텔 체크아웃할 때 바로 써 보세요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"

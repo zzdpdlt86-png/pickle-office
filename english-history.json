@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-08",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 29,
+  "count": 30,
   "sentences": [
+    {
+      "id": "2026-12-08-receipt-please",
+      "date": "2026-12-08",
+      "dateLabel": "12월 8일 (화)",
+      "slots": [
+        { "at": "19:00", "round": "1/2 신규" }
+      ],
+      "theme": "결제·영수증 요청",
+      "phrase": "Could I get a receipt, please?",
+      "pron": "쿠다이 겟 어 리시트, 플리즈",
+      "meaning": "영수증 좀 주실 수 있나요?",
+      "tip": "receipt는 'p'가 묵음이라 '리시트'라고 읽습니다. 계산 후 영수증이 필요할 때, 혹은 해외 출장·여행에서 경비 증빙을 챙길 때 가장 정중하고 깔끔하게 쓰기 좋은 한 마디입니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Thank you. Could I get a receipt, please?", "ko": "감사합니다. 영수증 좀 주실 수 있나요?" },
+            { "who": "B", "en": "Sure, here you go. Have a nice day!", "ko": "네, 여기 있습니다. 좋은 하루 보내세요!" }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-08-help-me-with-this",
       "date": "2026-12-08",
