@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-08 21:15 KST",
+ "updated_at": "2026-12-09 00:30 KST",
  "kb": {
-  "total": 127,
-  "fcbga": 36,
-  "tgv": 49,
-  "rdl": 16,
-  "common": 26,
-  "latest": "No.115 IMPACT-IAAC S15-4 불용성 양극 DC BMV충진(dimple 2 µm↓·1~3 ASD) · No.119 TGV 계측 요구(크랙<1 µm·보이드<2 µm·측벽<50 nm) · No.120 SCHMID QuantumLine P+ 바텀업 AR 50:1·패널 균일도 ±6% · No.121 Intel 마스크리스 바텀업 TGV 특허(US2026/0381457A1) · No.126 레벨러 5계열 리뷰(Results in Chem.) · No.127 Methyl Violet 6 mg/L에서 인장 622 MPa"
+  "total": 142,
+  "fcbga": 40,
+  "tgv": 55,
+  "rdl": 17,
+  "common": 30,
+  "latest": "No.133 TGV CMP Cu/Ta 전기화학 제어(유리 RMS 0.56 nm·Cu 디싱 0.37 µm) · No.138 폴리에테르 억제제 BPA-21 TP 121.61%(PEG 112.36%) · No.130 마이크로비아 TCT Tg 153 °C — 150 °C에서만 보이드 등급 차별화 · No.134 유리-Cu 이온주입 계면(AR10 측벽 127~317 nm·5B) · No.137 TAIYO 500 nm CD RDL(EPTC 2026·12인치) · No.139 시드보강+제트유동 TSV 무보이드"
  },
  "routines": [
   {
@@ -36,8 +36,8 @@
   }
  ],
  "quotes": {
-  "tiger": "자정 업데이트 완료 · 신규 13건 추가! (총 127건)",
-  "owl": "12/8 경쟁 블로그 3곳 발굴 완료! 토끼 추천 주제: No.125 유리-구리 접착층 3종(Parylene-C·ALD·PSPI) 박리강도 10배 차이의 비밀",
+  "tiger": "자정 업데이트 완료 · 신규 13건 추가! (총 142건)",
+  "owl": "12/9 지식베이스 신규 기준 추천 주제 후보: No.138 폴리에테르 억제제 — BPA-21 TP 121.61% vs PEG-6000 112.36% (관통홀 도금 두께 균일도)",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "화요일은 비견과 식신의 기운이 함께 들어와, 쌓아 둔 자료를 실제 문서나 결과물로 뽑아내기 좋은 날이에요. 속도만 조금 조절하면 깔끔하게 마무리됩니다.",
   "dog": "Could I get a receipt, please?",
@@ -47,20 +47,20 @@
  },
  "details": {
   "tiger": {
-   "headline": "월요일 자정 루틴 완료 · 지식베이스 112건으로 갱신",
-   "note": "12/7 00:00 지식베이스 업데이트를 마쳤어요(신규 13건, 총 112건, FCBGA 31·TGV 42·RDL 15·공통 24). ChatGPT·제미나이 후보 각 10건과 자체 OpenAlex/Crossref 검색을 원문 초록·서지정보로 교차검증했고, 완전 중복 7건·동일주제 1건·범위외 1건은 제외, Elsevier 초록 미확보 13건은 보류했습니다. 오늘은 월요일이라 08:05 운세 → 13:05 AI 활용 팁 → 21:02 초급 영어 순으로 진행됩니다."
+   "headline": "화요일 자정 루틴 완료 · 지식베이스 142건으로 갱신",
+   "note": "12/9 00:00 지식베이스 업데이트를 마쳤어요(신규 13건, 총 142건, FCBGA 40·TGV 55·RDL 17·공통 30). ChatGPT 후보 4건·제미나이 후보 7건과 자체 OpenAlex/Crossref/J-STAGE/보도자료 검증을 교차 확인했고, 중복 7건·범위외 2건은 제외, Elsevier 초록 미확보 11건은 보류했습니다. 이번 주제는 TGV 후공정·신뢰성(CMP 평탄화, 이온주입 계면, 박형유리 핸들링, 무전해 시드 열신뢰성)과 도금 첨가제 정량 비교입니다."
   },
   "owl": {
-   "asOf": "2026-12-08 20:07",
-   "headline": "12/8 경쟁 블로그 3곳 발굴 + 토끼 추천 주제(No.125 유리-Cu 접착층 3종 박리강도 10배 비교) 전달",
+   "asOf": "2026-12-09 00:30",
+   "headline": "12/9 자정 지식베이스 갱신(신규 13건·총 142건) 반영 — 토끼 추천 주제 후보 No.138 폴리에테르 억제제 TP 비교",
    "recent": [
-    "12/8 경쟁 블로그 조사: 송송23(TGV 기초)·와다다다(JLCPCB 비아 옵션)·Embedded.com(FCBGA 난제) 3곳 추가, 토끼 추천 주제 No.125(Parylene-C·ALD·PSPI) 전달",
-    "12/8 00:35 자정 지식베이스 갱신: 신규 13건(No.115~127), 총 127건(FCBGA 36·TGV 49·RDL 16·공통 26)",
-    "12/8 신규 핵심: No.120 SCHMID QuantumLine P+ — TGV 바텀업 AR 50:1 무보이드·패널 균일도 ±6%·처리량 4~5배(2026-11-23 보도자료)",
-    "12/8 신규: No.119 TGV 계측 리뷰 — 크랙<1 µm·보이드<2 µm·측벽거칠기<50 nm·테이퍼 0.1°·초당 수천 비아 검사 요구",
-    "12/8 신규: No.121 Intel 마스크리스 바텀업 TGV 도금 특허(US2026/0381457A1, 2026-11-26 공개)",
-    "12/8 신규: No.115 IMPACT-IAAC S15-4 — 불용성 양극 DC BMV 충진 dimple 2 µm 미만·1~3 A/dm²",
-    "12/8 신규: No.126 레벨러 5계열 리뷰(Results in Chem. 32:104031) — 12/5 보류분 초록 확보로 등재"
+    "12/9 00:30 자정 지식베이스 갱신: 신규 13건(No.130~142), 총 142건(FCBGA 40·TGV 55·RDL 17·공통 30)",
+    "12/9 신규 핵심: No.133 ECS JSST — TGV CMP에서 Cu/Ta 단계별 슬러리 제어, 알칼리 마무리 유리 RMS 0.56 nm·산성 마무리 Cu 디싱 0.37 µm",
+    "12/9 신규: No.138 Transactions of the IMF — BPA-21 폴리에테르 억제제 TP 108.59%(100 mg/L)·121.61%(200 mg/L) vs PEG-6000 112.36%",
+    "12/9 신규: No.130 Microelectronics Reliability — 마이크로비아 TCT 상한온도가 품질 변별력 결정(Tg 153 °C, 150 °C에서만 보이드 등급 차별화)",
+    "12/9 신규: No.134 Research Square 프리프린트 — Cu 이온주입+스퍼터로 접착층 없는 유리-Cu 계면, AR10 TGV 측벽 127~317 nm·cross-cut 5B",
+    "12/9 신규: No.137 TAIYO HOLDINGS — imec 공동 12인치 500 nm CD RDL(EPTC 2026, 12/4 발표)",
+    "12/9 신규: No.131 MKS-Atotech Everplate Cu 300 FG(하이브리드 본딩 fine-grain Cu)·No.132 MacDermid PPR+VF-TH 500 동향"
    ]
   },
   "dog": {
