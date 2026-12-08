@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-08",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 27,
+  "count": 28,
   "sentences": [
+    {
+      "id": "2026-12-08-what-time-is-checkout",
+      "date": "2026-12-08",
+      "dateLabel": "12월 8일 (화)",
+      "slots": [
+        { "at": "11:00", "round": "1/2 신규" }
+      ],
+      "theme": "호텔·숙소",
+      "phrase": "What time is check-out?",
+      "pron": "왓 타임 이즈 체크아웃",
+      "meaning": "체크아웃은 몇 시인가요?",
+      "tip": "호텔이나 리조트에 체크인할 때 미리 확인해 두면 마지막 날 일정을 여유 있게 잡기 좋습니다. 조금 더 늦게 나오고 싶을 땐 'Can I have a late check-out?'이라고 물어보세요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Here is your room key. Enjoy your stay!", "ko": "여기 객실 키입니다. 편안히 머무르세요!" },
+            { "who": "B", "en": "Thank you. What time is check-out?", "ko": "감사합니다. 체크아웃은 몇 시인가요?" }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-07-some-water-please",
       "date": "2026-12-07",
