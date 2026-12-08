@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 20:07 KST",
+ "updated_at": "2026-12-08 21:06 KST",
  "kb": {
   "total": 127,
   "fcbga": 36,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "19:05",
+   "at": "21:05",
    "state": "완료"
   },
   {
@@ -64,11 +64,11 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-08 19:05",
+   "asOf": "2026-12-08 21:05",
    "phrase": "Could I get a receipt, please?",
-   "meaning": "영수증 좀 주실 수 있나요? (1/2 신규)",
-   "example": "A: Thank you. Could I get a receipt, please?\nB: Sure, here you go. Have a nice day!",
-   "exampleKo": "A: 감사합니다. 영수증 좀 주실 수 있나요?\nB: 네, 여기 있습니다. 좋은 하루 보내세요!",
+   "meaning": "영수증 좀 주실 수 있나요? (2/2 복습)",
+   "example": "A: Could I get a receipt, please?\nB: Of course. Do you need a printed copy?",
+   "exampleKo": "A: 영수증 좀 주실 수 있나요?\nB: 물론이죠. 종이로 출력해 드릴까요?",
    "tip": "receipt의 'p'는 묵음이라 '리시트'라고 발음합니다. 계산대나 호텔 체크아웃할 때 바로 써 보세요.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
