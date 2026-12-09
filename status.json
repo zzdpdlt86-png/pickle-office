@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 20:06 KST",
+ "updated_at": "2026-12-09 21:03 KST",
  "kb": {
   "total": 142,
   "fcbga": 40,
@@ -40,7 +40,7 @@
   "owl": "12/9 블로그 3곳 발굴(깊이보는리포트·Superior Ceramics·Paragon) · 21시 토끼 추천 주제: No.133 TGV CMP 슬러리 화학(유리 RMS 0.56 nm vs Cu 디싱 0.37 µm)",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "수요일은 실력과 주관이 또렷해지는 날이에요. 여러 일을 벌리기보다 굵직한 한두 가지에 힘을 모으고, 협업할 땐 한 박자만 여유를 두면 깔끔합니다.",
-  "dog": "Do you have an English menu?",
+  "dog": "I have a reservation.",
   "squirrel": "엑셀 실험 데이터를 넣으면 python-pptx가 1페이지 조건비교 슬라이드를 매번 같은 서식으로 다시 써 줍니다!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/8 블로그 #7 완성! '유리-Cu 접착층 3종(Parylene-C·ALD·PSPI) 박리강도 10배' 완성본과 도식 2장을 넘겨드렸어요."
@@ -66,12 +66,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-09 19:04",
-   "phrase": "Do you have an English menu?",
-   "meaning": "영어 메뉴판 있나요? (2/2 복습)",
-   "example": "A: Do you have an English menu?\nB: No, sorry. You can scan this QR code for English.",
-   "exampleKo": "A: 영어 메뉴판 있나요?\nB: 죄송하지만 없어요. 이 QR코드를 찍으시면 영어로 보실 수 있어요.",
-   "tip": "요즘은 종이 메뉴판 대신 QR코드를 찍어 보라고 안내하는 곳도 많습니다. scan this QR code라는 말이 나오면 휴대폰 카메라로 찍으시면 됩니다.",
+   "asOf": "2026-12-09 21:03",
+   "phrase": "I have a reservation.",
+   "meaning": "예약했어요. (1/2 신규)",
+   "example": "A: Hi, I have a reservation under Ryu.\nB: Welcome! Let me check your name.",
+   "exampleKo": "A: 안녕하세요, 류씨로 예약했어요.\nB: 어서 오세요! 성함 확인해 드릴게요.",
+   "tip": "식당이나 호텔 카운터에 도착해서 가장 먼저 꺼내는 한마디입니다. 뒤에 성함(under Ryu)이나 인원(for three)을 붙이면 바로 안내받을 수 있습니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
