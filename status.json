@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 13:05 KST",
+ "updated_at": "2026-12-09 13:06 KST",
  "kb": {
   "total": 142,
   "fcbga": 40,
@@ -40,7 +40,7 @@
   "owl": "12/9 지식베이스 신규 기준 추천 주제 후보: No.138 폴리에테르 억제제 — BPA-21 TP 121.61% vs PEG-6000 112.36% (관통홀 도금 두께 균일도)",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "수요일은 실력과 주관이 또렷해지는 날이에요. 여러 일을 벌리기보다 굵직한 한두 가지에 힘을 모으고, 협업할 땐 한 박자만 여유를 두면 깔끔합니다.",
-  "dog": "Could you take me to this address?",
+  "dog": "Can I get a window seat, please?",
   "squirrel": "엑셀 실험 데이터를 넣으면 python-pptx가 1페이지 조건비교 슬라이드를 매번 같은 서식으로 다시 써 줍니다!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/8 블로그 #7 완성! '유리-Cu 접착층 3종(Parylene-C·ALD·PSPI) 박리강도 10배' 완성본과 도식 2장을 넘겨드렸어요."
@@ -64,12 +64,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-09 11:05",
-   "phrase": "Could you take me to this address?",
-   "meaning": "이 주소로 가 주실 수 있나요? (2/2 복습)",
-   "example": "A: Could you take me to this address, please?\nB: No problem. Is it near the station?",
-   "exampleKo": "A: 이 주소로 가 주시겠어요?\nB: 문제없어요. 역 근처인가요?",
-   "tip": "택시에 타서 주소나 호텔 이름을 보여 주며 이 한마디를 하면 됩니다. address는 강세가 뒤에 와서 '어드레스'처럼 들립니다.",
+   "asOf": "2026-12-09 13:06",
+   "phrase": "Can I get a window seat, please?",
+   "meaning": "창가 자리로 주실 수 있나요? (1/2 신규)",
+   "example": "A: Can I get a window seat, please?\nB: Sure. 14A is by the window.",
+   "exampleKo": "A: 창가 자리로 주실 수 있나요?\nB: 네. 14A가 창가 자리입니다.",
+   "tip": "체크인 카운터·탑승구에서 좌석 변경할 때 쓰는 한마디입니다. 복도석은 aisle seat('아일 시트')라고 합니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
