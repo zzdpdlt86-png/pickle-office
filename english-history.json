@@ -8,19 +8,28 @@
       "date": "2026-12-09",
       "dateLabel": "12월 9일 (수)",
       "slots": [
-        { "at": "13:00", "round": "1/2 신규" }
+        { "at": "13:00", "round": "1/2 신규" },
+        { "at": "15:00", "round": "2/2 복습" }
       ],
       "theme": "항공·좌석 요청",
       "phrase": "Can I get a window seat, please?",
       "pron": "캔 아이 겟 어 윈도우 시트, 플리즈",
       "meaning": "창가 자리로 주실 수 있나요?",
       "tip": "체크인 카운터나 탑승구에서 좌석을 바꿀 때 쓰는 한마디입니다. aisle seat(복도석)은 '아일 시트'라고 읽으니 같이 외워 두시면 좋습니다.",
+      "review": "창가 자리가 만석일 때는 직원이 복도석(aisle seat)을 대신 권하기도 합니다. 그때 괜찮으면 “Yes, an aisle seat is fine.”이라고 답하면 됩니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Can I get a window seat, please?", "ko": "창가 자리로 주실 수 있나요?" },
             { "who": "B", "en": "Sure. 14A is by the window.", "ko": "네. 14A가 창가 자리입니다." }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Can I get a window seat, please?", "ko": "창가 자리로 주실 수 있나요?" },
+            { "who": "B", "en": "Window seats are full, sorry. How about an aisle seat?", "ko": "죄송하지만 창가 자리는 다 찼어요. 복도석은 어떠세요?" }
           ]
         }
       ]
