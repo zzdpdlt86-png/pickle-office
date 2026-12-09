@@ -1,8 +1,30 @@
 {
   "updated_at": "2026-12-09",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 33,
+  "count": 34,
   "sentences": [
+    {
+      "id": "2026-12-09-reservation",
+      "date": "2026-12-09",
+      "dateLabel": "12월 9일 (수)",
+      "slots": [
+        { "at": "21:00", "round": "1/2 신규" }
+      ],
+      "theme": "호텔·식당 도착",
+      "phrase": "I have a reservation.",
+      "pron": "아이 해브 어 레저베이션",
+      "meaning": "예약했어요.",
+      "tip": "식당이나 호텔 카운터에 도착해서 가장 먼저 꺼내는 한마디입니다. 뒤에 성함(under Ryu)이나 인원(for three)을 붙이면 바로 안내받을 수 있습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            { "who": "A", "en": "Hi, I have a reservation under Ryu.", "ko": "안녕하세요, 류씨로 예약했어요." },
+            { "who": "B", "en": "Welcome! Let me check your name.", "ko": "어서 오세요! 성함 확인해 드릴게요." }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-09-english-menu",
       "date": "2026-12-09",
