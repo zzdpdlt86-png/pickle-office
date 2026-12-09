@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 09:05 KST",
+ "updated_at": "2026-12-09 11:05 KST",
  "kb": {
   "total": 142,
   "fcbga": 40,
@@ -64,11 +64,11 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-09 09:05",
+   "asOf": "2026-12-09 11:05",
    "phrase": "Could you take me to this address?",
-   "meaning": "이 주소로 가 주실 수 있나요? (1/2 신규)",
-   "example": "A: Could you take me to this address?\nB: Sure. It's about 15 minutes from here.",
-   "exampleKo": "A: 이 주소로 가 주실 수 있나요?\nB: 네. 여기서 15분 정도 걸려요.",
+   "meaning": "이 주소로 가 주실 수 있나요? (2/2 복습)",
+   "example": "A: Could you take me to this address, please?\nB: No problem. Is it near the station?",
+   "exampleKo": "A: 이 주소로 가 주시겠어요?\nB: 문제없어요. 역 근처인가요?",
    "tip": "택시에 타서 주소나 호텔 이름을 보여 주며 이 한마디를 하면 됩니다. address는 강세가 뒤에 와서 '어드레스'처럼 들립니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
