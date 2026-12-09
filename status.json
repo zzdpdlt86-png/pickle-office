@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 13:06 KST",
+ "updated_at": "2026-12-09 15:04 KST",
  "kb": {
   "total": 142,
   "fcbga": 40,
@@ -64,12 +64,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-09 13:06",
+   "asOf": "2026-12-09 15:04",
    "phrase": "Can I get a window seat, please?",
-   "meaning": "창가 자리로 주실 수 있나요? (1/2 신규)",
-   "example": "A: Can I get a window seat, please?\nB: Sure. 14A is by the window.",
-   "exampleKo": "A: 창가 자리로 주실 수 있나요?\nB: 네. 14A가 창가 자리입니다.",
-   "tip": "체크인 카운터·탑승구에서 좌석 변경할 때 쓰는 한마디입니다. 복도석은 aisle seat('아일 시트')라고 합니다.",
+   "meaning": "창가 자리로 주실 수 있나요? (2/2 복습)",
+   "example": "A: Can I get a window seat, please?\nB: Window seats are full, sorry. How about an aisle seat?",
+   "exampleKo": "A: 창가 자리로 주실 수 있나요?\nB: 죄송하지만 창가 자리는 다 찼어요. 복도석은 어떠세요?",
+   "tip": "창가 자리가 만석이면 직원이 복도석(aisle seat)을 대신 권하기도 합니다. 괜찮으면 'Yes, an aisle seat is fine.'이라고 답하시면 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
