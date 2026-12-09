@@ -8,19 +8,28 @@
       "date": "2026-12-09",
       "dateLabel": "12월 9일 (수)",
       "slots": [
-        { "at": "17:00", "round": "1/2 신규" }
+        { "at": "17:00", "round": "1/2 신규" },
+        { "at": "19:00", "round": "2/2 복습" }
       ],
       "theme": "식당·메뉴 요청",
       "phrase": "Do you have an English menu?",
       "pron": "두 유 해브 언 잉글리시 메뉴",
       "meaning": "영어 메뉴판 있나요?",
       "tip": "해외 식당에서 현지어 메뉴판만 줄 때 바로 쓰는 한마디입니다. 사진이 있는 메뉴판을 원할 땐 “Do you have a menu with pictures?”라고 해도 잘 통합니다.",
+      "review": "요즘은 종이 메뉴판 대신 테이블 QR코드를 안내하거나 “We don't have one, sorry.”라고 답하는 곳도 많습니다. 그럴 땐 파파고나 카메라 번역으로 찍어 보면 바로 해결됩니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
           "lines": [
             { "who": "A", "en": "Do you have an English menu?", "ko": "영어 메뉴판 있나요?" },
             { "who": "B", "en": "Yes, here you go.", "ko": "네, 여기 있습니다." }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            { "who": "A", "en": "Do you have an English menu?", "ko": "영어 메뉴판 있나요?" },
+            { "who": "B", "en": "No, sorry. You can scan this QR code for English.", "ko": "죄송하지만 없어요. 이 QR코드를 찍으시면 영어로 보실 수 있어요." }
           ]
         }
       ]
