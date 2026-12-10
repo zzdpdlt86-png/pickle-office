@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 09:05 KST",
+ "updated_at": "2026-12-10 11:05 KST",
  "kb": {
   "total": 151,
   "fcbga": 40,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "09:05",
+   "at": "11:05",
    "state": "완료"
   },
   {
@@ -40,7 +40,7 @@
   "owl": "12/10 자정 지식베이스 신규 7건(No.145~151) — 20시 블로그 주제 후보: No.148 유리-Cu 밀착(CF₄ 플라즈마 88→1430 gf/cm)",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "만들어 둔 걸 꺼내 놓는 목요일이에요. 새로 벌이기보다 오전에 마무리하고 내놓는 쪽이 잘 풀립니다.",
-  "dog": "I have a reservation.",
+  "dog": "Can I have a bag, please?",
   "squirrel": "엑셀 실험 데이터를 넣으면 python-pptx가 1페이지 조건비교 슬라이드를 매번 같은 서식으로 다시 써 줍니다!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/9 블로그 #8 완성! 'TGV CMP 슬러리 화학 — Cu 디싱 0.37 µm vs 유리 Rq 0.56 nm' 완성본과 도식 2장을 넘겨드렸어요."
@@ -73,12 +73,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-10 09:05",
-   "phrase": "I have a reservation.",
-   "meaning": "예약했어요. (2/2 복습)",
-   "example": "A: Hi, I have a reservation for three at 7.\nB: Right this way, please.",
-   "exampleKo": "A: 안녕하세요, 7시에 세 명 예약했어요.\nB: 이쪽으로 안내해 드릴게요.",
-   "tip": "인원을 말할 땐 뒤에 for three를 붙이면 한 번에 통합니다. reservation은 가운데 저(zer)에 힘을 주면 잘 들립니다.",
+   "asOf": "2026-12-10 11:05",
+   "phrase": "Can I have a bag, please?",
+   "meaning": "봉투 하나 주실 수 있나요? (1/2 신규)",
+   "example": "A: Can I have a bag, please?\nB: Sure. Small or large?",
+   "exampleKo": "A: 봉투 하나 주실 수 있나요?\nB: 네. 작은 걸로 드릴까요, 큰 걸로 드릴까요?",
+   "tip": "편의점이나 마트 계산대에서 바로 쓰는 한마디입니다. Can I have를 캐나이 해브처럼 이어 말하면 자연스럽습니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
