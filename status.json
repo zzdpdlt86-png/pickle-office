@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 15:05 KST",
+ "updated_at": "2026-12-10 17:05 KST",
  "kb": {
   "total": 151,
   "fcbga": 40,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "15:05",
+   "at": "17:05",
    "state": "완료"
   },
   {
@@ -73,12 +73,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-10 15:05",
+   "asOf": "2026-12-10 17:05",
    "phrase": "Is this seat taken?",
-   "meaning": "이 자리 주인 있나요? (1/2 신규)",
-   "example": "A: Excuse me, is this seat taken?\nB: No, not at all. Go ahead.",
-   "exampleKo": "A: 실례지만, 이 자리 주인 있나요?\nB: 아니요, 비어 있어요. 앉으세요.",
-   "tip": "카페나 푸드코트, 공항 대기석에서 빈자리에 앉기 전에 건네는 정중한 한마디입니다. 상대가 No라고 하면 앉으셔도 됩니다.",
+   "meaning": "이 자리 주인 있나요? (2/2 복습)",
+   "example": "A: Is this seat taken?\nB: Yes, my friend is sitting there.",
+   "exampleKo": "A: 이 자리 주인 있나요?\nB: 네, 제 친구가 거기 앉을 거예요.",
+   "tip": "seat는 sit(앉다)보다 모음을 조금 길게 시잇으로 발음하면 자연스럽습니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
