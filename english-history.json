@@ -1,8 +1,41 @@
 {
   "updated_at": "2026-12-10",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 36,
+  "count": 37,
   "sentences": [
+    {
+      "id": "2026-12-10-check-this",
+      "date": "2026-12-10",
+      "dateLabel": "12월 10일 (목)",
+      "slots": [
+        {
+          "at": "19:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "확인·문의·여행",
+      "phrase": "Could you check this for me?",
+      "pron": "쿠쥬 체크 디스 포 미",
+      "meaning": "이거 좀 확인해 주실 수 있나요?",
+      "tip": "영수증 금액이나 예약 내역, 탑승 정보를 다시 확인해 달라고 부탁할 때 정중하게 쓰는 표현입니다. Could you~?로 시작해 부드럽게 들립니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, could you check this for me?",
+              "ko": "실례지만, 이거 좀 확인해 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, let me take a look.",
+              "ko": "네, 한번 볼게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-10-seat-taken",
       "date": "2026-12-10",
