@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 19:37 KST",
+ "updated_at": "2026-12-10 20:07 KST",
  "kb": {
   "total": 151,
   "fcbga": 40,
@@ -37,7 +37,7 @@
  ],
  "quotes": {
   "tiger": "12/10 자정 업데이트 완료 · 신규 7건 추가! (총 151건)",
-  "owl": "12/10 자정 지식베이스 신규 7건(No.145~151) — 20시 블로그 주제 후보: No.148 유리-Cu 밀착(CF₄ 플라즈마 88→1430 gf/cm)",
+  "owl": "신규 3곳 발굴 & 21시 토끼에 TGV 어닐링 응력역전·크랙(549 MPa) 전달",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "만들어 둔 걸 꺼내 놓는 목요일이에요. 새로 벌이기보다 오전에 마무리하고 내놓는 쪽이 잘 풀립니다.",
   "dog": "Could you check this for me?",
@@ -51,26 +51,14 @@
    "note": "12/10 00:20 지식베이스 업데이트를 마쳤어요(신규 7건, 총 151건, FCBGA 40·TGV 61·RDL 17·공통 33). ChatGPT 후보 7건·제미나이 후보 12건과 자체 OpenAlex/Crossref/IMAPS 원문 PDF/JES/Google Patents/arXiv 검증을 교차 확인했고, 중복 21건은 제외했습니다. Elsevier 5건(8인치 TGV 전공정 등)은 초록이 캡차로 막혀 수치를 확인할 수 없어 보류했습니다. 이번 주제는 TGV 시드·계면·신뢰성(무전해 Cu-Ni 시드, CF₄ 플라즈마 밀착, 콜리미터 PVD, 다결정 Cu 열사이클)과 도금 파형·첨가제입니다."
   },
   "owl": {
-   "asOf": "2026-12-10 00:20",
-   "headline": "12/10 지식베이스 신규 7건 반영 — TGV 시드·계면 밀착 소재가 블로그 후보(No.148 CF₄ 플라즈마 peel 1430 gf/cm)",
-   "recent": [
-    "12/10 00:20 자정 지식베이스 갱신: 신규 7건(No.145~151), 총 151건(FCBGA 40·TGV 61·RDL 17·공통 33)",
-    "12/10 신규 핵심: No.148 Unimicron IMAPS 2026 — CF₄ 플라즈마로 유리 Sa 1 nm→20 nm, Ti/Cu peel 88→530→1430 gf/cm(파괴모드 유리 응집파괴로 전이)",
-    "12/10 신규: No.146 Uyemura IMAPS 2026 — 무전해 Cu-Ni 4.6 at% Ni 시드 peel 1000 gf/cm(1.4 at% 대비 약 2배), Ni-rich 층 Cu 확산 배리어",
-    "12/10 신규: No.147 H&iruja IMAPS 2026 — 콜리메이터 PVD로 AR6 TGV 스텝커버리지 1.9→7.5%, 170 °C에서 Ti/Cu 600/1500 nm 무파손",
-    "12/10 신규: No.145 IEEE TCPMT — 다결정 Cu TGV 열사이클, 결정립 수 증가 시 응력·크리프 변형률 상승",
-    "12/10 신규: No.149 JES — 고주파 펄스 마이크로젯 Cu, Ra 69 nm·경도 4757.2 MPa(DC +1109.7 MPa)",
-    "12/10 신규: No.150 BASF US2026/0357464A1 — 젤라틴 Bloom 30~150으로 (111) 나노트윈, 전이층 0.92 µm",
-    "12/9 신규 블로그 3곳: 네이버 깊이보는리포트(유리기판 양산 수율·CMP 공백) · Superior Ceramics(TGV 홀 형상·파형 분류) · Paragon Tech(ITRI 습식 접착·나노CT 검사)",
-    "12/9 토끼 추천 주제 확정: No.133 ECS JSST(2026) — TGV 구리 충진 후 CMP 단계에서 알칼리(BR-10, 유리 RMS 0.56 nm) vs 산성(BR-3, Cu 디싱 0.37 µm) 슬러리 트레이드오프",
-    "12/9 00:30 자정 지식베이스 갱신: 신규 13건(No.130~142), 총 142건(FCBGA 40·TGV 55·RDL 17·공통 30)",
-    "12/9 신규 핵심: No.133 ECS JSST — TGV CMP에서 Cu/Ta 단계별 슬러리 제어, 알칼리 마무리 유리 RMS 0.56 nm·산성 마무리 Cu 디싱 0.37 µm",
-    "12/9 신규: No.138 Transactions of the IMF — BPA-21 폴리에테르 억제제 TP 108.59%(100 mg/L)·121.61%(200 mg/L) vs PEG-6000 112.36%",
-    "12/9 신규: No.130 Microelectronics Reliability — 마이크로비아 TCT 상한온도가 품질 변별력 결정(Tg 153 °C, 150 °C에서만 보이드 등급 차별화)",
-    "12/9 신규: No.134 Research Square 프리프린트 — Cu 이온주입+스퍼터로 접착층 없는 유리-Cu 계면, AR10 TGV 측벽 127~317 nm·cross-cut 5B",
-    "12/9 신규: No.137 TAIYO HOLDINGS — imec 공동 12인치 500 nm CD RDL(EPTC 2026, 12/4 발표)",
-    "12/9 신규: No.131 MKS-Atotech Everplate Cu 300 FG(하이브리드 본딩 fine-grain Cu)·No.132 MacDermid PPR+VF-TH 500 동향"
-   ]
+   "asOf": "2026-12-10 20:07",
+   "headline": "신규 3곳 조사 완료 & 21시 토끼 추천 주제(No.152 TGV 어닐링 최적 창·549 MPa 크랙 임계) 전달",
+   "blogs": [
+    "James Lee (네이버) — 와이엠티 HDI ENEPIG 원가·X-Bridge 비아필 산업 분석 (어닐링·열응력 정량 수치 부재)",
+    "Manuel Walz / Jack Huang (Substack) — Singulus PVD & Cu-유리 CTE 200 MPa+ 크랙 메커니즘 (어닐링 공정 창 해법 부재)",
+    "GenzInvest0r (Substack) — LPKF·Atotech·SCHMID 유리기판 전 공정 & CpK 1.33 기준 (열공정 Cu 돌출 제어 데이터 부재)"
+   ],
+   "nextTopic": "TGV 구리 도금 후 열처리, 오래 구우면 유리가 깨진다 — 어닐링 최적 창(350 °C 45분~1시간)과 549 MPa 크랙 임계점 (No.152 + No.143)"
   },
   "dog": {
    "asOf": "2026-12-10 19:05",
