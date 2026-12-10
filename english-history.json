@@ -1,8 +1,41 @@
 {
   "updated_at": "2026-12-10",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 34,
+  "count": 35,
   "sentences": [
+    {
+      "id": "2026-12-10-bag",
+      "date": "2026-12-10",
+      "dateLabel": "12월 10일 (목)",
+      "slots": [
+        {
+          "at": "11:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "마트·쇼핑 결제",
+      "phrase": "Can I have a bag, please?",
+      "pron": "캔 아이 해브 어 백, 플리즈",
+      "meaning": "봉투 하나 주실 수 있나요?",
+      "tip": "편의점이나 마트 계산대에서 바로 쓰는 한마디입니다. Can I have를 캐나이 해브처럼 이어 말하면 자연스럽습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I have a bag, please?",
+              "ko": "봉투 하나 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure. Small or large?",
+              "ko": "네. 작은 걸로 드릴까요, 큰 걸로 드릴까요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-09-reservation",
       "date": "2026-12-09",
