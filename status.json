@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 13:06 KST",
+ "updated_at": "2026-12-10 15:05 KST",
  "kb": {
   "total": 151,
   "fcbga": 40,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "13:05",
+   "at": "15:05",
    "state": "완료"
   },
   {
@@ -40,7 +40,7 @@
   "owl": "12/10 자정 지식베이스 신규 7건(No.145~151) — 20시 블로그 주제 후보: No.148 유리-Cu 밀착(CF₄ 플라즈마 88→1430 gf/cm)",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "만들어 둔 걸 꺼내 놓는 목요일이에요. 새로 벌이기보다 오전에 마무리하고 내놓는 쪽이 잘 풀립니다.",
-  "dog": "Can I have a bag, please?",
+  "dog": "Is this seat taken?",
   "squirrel": "엑셀 DOE 실험표를 붙여넣으면 상충 지표 사이의 '파레토 최적 조건'만 콕 집어 주는 단일 HTML 탐색기를 만들 수 있어요!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "12/9 블로그 #8 완성! 'TGV CMP 슬러리 화학 — Cu 디싱 0.37 µm vs 유리 Rq 0.56 nm' 완성본과 도식 2장을 넘겨드렸어요."
@@ -73,12 +73,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-10 13:05",
-   "phrase": "Can I have a bag, please?",
-   "meaning": "봉투 하나 주실 수 있나요? (2/2 복습)",
-   "example": "A: Can I have a bag, please?\nB: Yes, it's 10 cents. Is that okay?",
-   "exampleKo": "A: 봉투 하나 주실 수 있나요?\nB: 네, 유료(10센트)인데 괜찮으세요?",
-   "tip": "비닐봉투는 a plastic bag, 종이봉투는 a paper bag이라고 하면 되고, 필요 없을 땐 No bag, thanks.라고 답하면 됩니다.",
+   "asOf": "2026-12-10 15:05",
+   "phrase": "Is this seat taken?",
+   "meaning": "이 자리 주인 있나요? (1/2 신규)",
+   "example": "A: Excuse me, is this seat taken?\nB: No, not at all. Go ahead.",
+   "exampleKo": "A: 실례지만, 이 자리 주인 있나요?\nB: 아니요, 비어 있어요. 앉으세요.",
+   "tip": "카페나 푸드코트, 공항 대기석에서 빈자리에 앉기 전에 건네는 정중한 한마디입니다. 상대가 No라고 하면 앉으셔도 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"

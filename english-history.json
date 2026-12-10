@@ -1,8 +1,41 @@
 {
   "updated_at": "2026-12-10",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 35,
+  "count": 36,
   "sentences": [
+    {
+      "id": "2026-12-10-seat-taken",
+      "date": "2026-12-10",
+      "dateLabel": "12월 10일 (목)",
+      "slots": [
+        {
+          "at": "15:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "카페·식당·대기석",
+      "phrase": "Is this seat taken?",
+      "pron": "이즈 디스 싯 테이큰",
+      "meaning": "이 자리 주인 있나요?",
+      "tip": "카페나 푸드코트, 공항 대기석에서 빈자리에 앉기 전에 건네는 정중한 한마디입니다. 상대가 No라고 하면 앉으셔도 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, is this seat taken?",
+              "ko": "실례지만, 이 자리 주인 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "No, not at all. Go ahead.",
+              "ko": "아니요, 비어 있어요. 앉으세요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-10-bag",
       "date": "2026-12-10",
