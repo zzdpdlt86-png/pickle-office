@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 20:07 KST",
+ "updated_at": "2026-12-10 21:08 KST",
  "kb": {
   "total": 151,
   "fcbga": 40,
@@ -21,8 +21,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "19:05",
-   "state": "완료"
+   "at": "21:08",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "AI 활용 팁",
@@ -40,7 +40,7 @@
   "owl": "신규 3곳 발굴 & 21시 토끼에 TGV 어닐링 응력역전·크랙(549 MPa) 전달",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "만들어 둔 걸 꺼내 놓는 목요일이에요. 새로 벌이기보다 오전에 마무리하고 내놓는 쪽이 잘 풀립니다.",
-  "dog": "Could you check this for me?",
+  "dog": "Could you check this for me? (2/2 복습)",
   "squirrel": "엑셀 DOE 실험표를 붙여넣으면 상충 지표 사이의 '파레토 최적 조건'만 콕 집어 주는 단일 HTML 탐색기를 만들 수 있어요!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "캐러셀 음악 얹어 릴스 뷰어 진출 · 블로그 도식은 앞 문장 검증 자리에"
@@ -61,12 +61,11 @@
    "nextTopic": "TGV 구리 도금 후 열처리, 오래 구우면 유리가 깨진다 — 어닐링 최적 창(350 °C 45분~1시간)과 549 MPa 크랙 임계점 (No.152 + No.143)"
   },
   "dog": {
-   "asOf": "2026-12-10 19:05",
-   "phrase": "Could you check this for me?",
-   "meaning": "이거 좀 확인해 주실 수 있나요? (1/2 신규)",
-   "example": "A: Excuse me, could you check this for me?\nB: Sure, let me take a look.",
-   "exampleKo": "A: 실례지만, 이거 좀 확인해 주실 수 있나요?\nB: 네, 한번 볼게요.",
-   "tip": "영수증 금액이나 예약 내역, 탑승 정보를 다시 확인해 달라고 부탁할 때 정중하게 쓰는 표현입니다.",
+   "asOf": "2026-12-10 21:08",
+   "sentence": "Could you check this for me?",
+   "meaning": "이거 좀 확인해 주실 수 있나요?",
+   "round": "2/2 복습",
+   "example": "A: Could you check this for me? Is this the right gate? / B: Yes, you are at the right gate.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
