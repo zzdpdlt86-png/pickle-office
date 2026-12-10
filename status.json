@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 08:06 KST",
+ "updated_at": "2026-12-10 09:05 KST",
  "kb": {
   "total": 151,
   "fcbga": 40,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "21:05",
+   "at": "09:05",
    "state": "완료"
   },
   {
@@ -73,12 +73,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-09 21:03",
+   "asOf": "2026-12-10 09:05",
    "phrase": "I have a reservation.",
-   "meaning": "예약했어요. (1/2 신규)",
-   "example": "A: Hi, I have a reservation under Ryu.\nB: Welcome! Let me check your name.",
-   "exampleKo": "A: 안녕하세요, 류씨로 예약했어요.\nB: 어서 오세요! 성함 확인해 드릴게요.",
-   "tip": "식당이나 호텔 카운터에 도착해서 가장 먼저 꺼내는 한마디입니다. 뒤에 성함(under Ryu)이나 인원(for three)을 붙이면 바로 안내받을 수 있습니다.",
+   "meaning": "예약했어요. (2/2 복습)",
+   "example": "A: Hi, I have a reservation for three at 7.\nB: Right this way, please.",
+   "exampleKo": "A: 안녕하세요, 7시에 세 명 예약했어요.\nB: 이쪽으로 안내해 드릴게요.",
+   "tip": "인원을 말할 땐 뒤에 for three를 붙이면 한 번에 통합니다. reservation은 가운데 저(zer)에 힘을 주면 잘 들립니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
