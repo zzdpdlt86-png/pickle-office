@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 11:05 KST",
+ "updated_at": "2026-12-10 13:05 KST",
  "kb": {
   "total": 151,
   "fcbga": 40,
@@ -21,7 +21,7 @@
   },
   {
    "name": "초급 영어",
-   "at": "11:05",
+   "at": "13:05",
    "state": "완료"
   },
   {
@@ -73,12 +73,12 @@
    ]
   },
   "dog": {
-   "asOf": "2026-12-10 11:05",
+   "asOf": "2026-12-10 13:05",
    "phrase": "Can I have a bag, please?",
-   "meaning": "봉투 하나 주실 수 있나요? (1/2 신규)",
-   "example": "A: Can I have a bag, please?\nB: Sure. Small or large?",
-   "exampleKo": "A: 봉투 하나 주실 수 있나요?\nB: 네. 작은 걸로 드릴까요, 큰 걸로 드릴까요?",
-   "tip": "편의점이나 마트 계산대에서 바로 쓰는 한마디입니다. Can I have를 캐나이 해브처럼 이어 말하면 자연스럽습니다.",
+   "meaning": "봉투 하나 주실 수 있나요? (2/2 복습)",
+   "example": "A: Can I have a bag, please?\nB: Yes, it's 10 cents. Is that okay?",
+   "exampleKo": "A: 봉투 하나 주실 수 있나요?\nB: 네, 유료(10센트)인데 괜찮으세요?",
+   "tip": "비닐봉투는 a plastic bag, 종이봉투는 a paper bag이라고 하면 되고, 필요 없을 땐 No bag, thanks.라고 답하면 됩니다.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
