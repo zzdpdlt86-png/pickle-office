@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-10 21:08 KST",
+  "updated_at": "2026-12-11 09:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 37,
+  "count": 38,
   "sentences": [
+    {
+      "id": "2026-12-11-exchange-money",
+      "date": "2026-12-11",
+      "dateLabel": "12월 11일 (금)",
+      "slots": [
+        {
+          "at": "09:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "환전·공항·여행",
+      "phrase": "Where can I exchange money?",
+      "pron": "웨어 캔 아이 익스체인지 머니",
+      "meaning": "환전은 어디서 할 수 있나요?",
+      "tip": "공항, 호텔 프런트, 쇼핑몰 등에서 현지 화폐로 바꿀 때 가장 먼저 쓰게 되는 문장입니다. Where can I~? 패턴은 '~어디서 할 수 있나요?'라고 물을 때 입에 익혀 두면 아주 편리합니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, where can I exchange money?",
+              "ko": "실례합니다, 환전은 어디서 할 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "There is a currency exchange booth near gate 3.",
+              "ko": "3번 게이트 근처에 환전소가 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-10-check-this",
       "date": "2026-12-10",
