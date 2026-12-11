@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 13:05 KST",
+ "updated_at": "2026-12-11 15:03 KST",
  "kb": {
   "total": 164,
   "fcbga": 42,
@@ -21,8 +21,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "13:05",
-   "state": "완료 (1/2 신규)"
+   "at": "15:03",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "AI 활용 팁",
@@ -40,7 +40,7 @@
   "owl": "신규 3곳 발굴 & 21시 토끼에 TGV 어닐링 응력역전·크랙(549 MPa) 전달",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "금요일은 한 주 마감을 매끈하게! 작은 디테일이 빛나는 날이에요",
-  "dog": "How do I get there? (1/2 신규)",
+  "dog": "How do I get there? (2/2 복습)",
   "squirrel": "단면 SEM·X-ray 사진에 조건·Void Max·Dimple 배지를 붙여 1장 비교 PNG로 바로 뽑는 로컬 HTML 보드를 만들 수 있어요!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "어닐링 45분~1시간 창 · 549 MPa 크랙 선 · 돌출 0.88 µm는 CMP로"
@@ -61,11 +61,11 @@
    "nextTopic": "TGV 구리 도금 후 열처리, 오래 구우면 유리가 깨진다 — 어닐링 최적 창(350 °C 45분~1시간)과 549 MPa 크랙 임계점 (No.152 + No.143)"
   },
   "dog": {
-   "asOf": "2026-12-11 13:05",
+   "asOf": "2026-12-11 15:03",
    "sentence": "How do I get there?",
    "meaning": "거기까지 어떻게 가나요?",
-   "round": "1/2 신규",
-   "example": "A: I want to go to Ben Thanh Market. How do I get there? / B: You can walk for about ten minutes straight.",
+   "round": "2/2 복습",
+   "example": "A: How do I get there? Should I take a taxi? / B: Yes, a taxi takes about fifteen minutes.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
