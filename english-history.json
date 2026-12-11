@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 09:03 KST",
+  "updated_at": "2026-12-11 11:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 38,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "09:00",
           "round": "1/2 신규"
+        },
+        {
+          "at": "11:00",
+          "round": "2/2 복습"
         }
       ],
       "theme": "환전·공항·여행",
@@ -31,6 +35,21 @@
               "who": "B",
               "en": "There is a currency exchange booth near gate 3.",
               "ko": "3번 게이트 근처에 환전소가 있어요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, where can I exchange money?",
+              "ko": "실례합니다, 환전은 어디서 할 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "The exchange counter is right next to the exit.",
+              "ko": "환전 카운터는 출구 바로 옆에 있어요."
             }
           ]
         }
