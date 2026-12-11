@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-11 19:03 KST",
+  "updated_at": "2026-12-11 21:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 40,
+  "count": 41,
   "sentences": [
+    {
+      "id": "2026-12-11-how-long-is-the-wait",
+      "date": "2026-12-11",
+      "dateLabel": "12월 11일 (금)",
+      "slots": [
+        {
+          "at": "21:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·웨이팅·여행",
+      "phrase": "How long is the wait?",
+      "pron": "하우 롱 이즈 더 웨잇",
+      "meaning": "얼마나 기다려야 하나요?",
+      "tip": "인기 식당이나 카페, 놀이공원, 매표소 앞에서 대기 시간을 바로 물어볼 때 쓰는 네 단어 표현입니다. 'How long does it take?'(이동·작업 소요 시간)과 달리 '줄 서서 기다리는 시간'에 딱 맞습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Hi, we're three. How long is the wait?",
+              "ko": "안녕하세요, 세 명인데요. 얼마나 기다려야 하나요?"
+            },
+            {
+              "who": "B",
+              "en": "About fifteen minutes. Would you like to put your name down?",
+              "ko": "15분 정도 걸려요. 대기자 명단에 올려 드릴까요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-is-it-spicy",
       "date": "2026-12-11",

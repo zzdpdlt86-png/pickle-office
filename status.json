@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 20:08 KST",
+ "updated_at": "2026-12-11 21:03 KST",
  "kb": {
   "total": 164,
   "fcbga": 42,
@@ -40,7 +40,7 @@
   "owl": "신규 3곳 발굴 & 21시 토끼에 불용성 양극 버터플라이 충진·활성염소종 분해(No.158·153) 전달",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "금요일은 한 주 마감을 매끈하게! 작은 디테일이 빛나는 날이에요",
-  "dog": "Is it spicy? (2/2 복습)",
+  "dog": "How long is the wait? (1/2 신규)",
   "squirrel": "단면 SEM·X-ray 사진에 조건·Void Max·Dimple 배지를 붙여 1장 비교 PNG로 바로 뽑는 로컬 HTML 보드를 만들 수 있어요!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "어닐링 45분~1시간 창 · 549 MPa 크랙 선 · 돌출 0.88 µm는 CMP로"
@@ -61,11 +61,11 @@
    "nextTopic": "불용성 양극으로 바꾸면 왜 브라이트너가 녹아내릴까? — 활성염소종 분해와 Ir-Ta-Ti 양극 버터플라이 충진(딤플 79 µm·표면 Cu 9 µm) (No.158 + No.153)"
   },
   "dog": {
-   "asOf": "2026-12-11 19:03",
-   "sentence": "Is it spicy?",
-   "meaning": "매운가요?",
-   "round": "2/2 복습",
-   "example": "A: Is it spicy? My kid can't eat spicy food. / B: A little bit, but we can make it mild for you.",
+   "asOf": "2026-12-11 21:03",
+   "sentence": "How long is the wait?",
+   "meaning": "얼마나 기다려야 하나요?",
+   "round": "1/2 신규",
+   "example": "A: Hi, we're three. How long is the wait? / B: About fifteen minutes.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
