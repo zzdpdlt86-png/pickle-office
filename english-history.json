@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-11 11:03 KST",
+  "updated_at": "2026-12-11 13:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 38,
+  "count": 39,
   "sentences": [
+    {
+      "id": "2026-12-11-how-do-i-get-there",
+      "date": "2026-12-11",
+      "dateLabel": "12월 11일 (금)",
+      "slots": [
+        {
+          "at": "13:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "길찾기·이동·여행",
+      "phrase": "How do I get there?",
+      "pron": "하우 두 아이 겟 데어",
+      "meaning": "거기까지 어떻게 가나요?",
+      "tip": "목적지 이름이나 지도를 보여 주면서 '거기 어떻게 가요?'라고 물을 때 가장 쓰기 쉬운 표현입니다. 'there' 자리에 'to the airport'처럼 장소를 넣으면 응용도 바로 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "I want to go to Ben Thanh Market. How do I get there?",
+              "ko": "벤탄시장에 가고 싶은데, 거기까지 어떻게 가나요?"
+            },
+            {
+              "who": "B",
+              "en": "You can walk for about ten minutes straight.",
+              "ko": "쭉 직진해서 10분 정도 걸어가시면 돼요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-exchange-money",
       "date": "2026-12-11",
