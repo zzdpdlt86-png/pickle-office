@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 17:03 KST",
+  "updated_at": "2026-12-11 19:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 40,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "17:00",
           "round": "1/2 신규"
+        },
+        {
+          "at": "19:00",
+          "round": "2/2 복습"
         }
       ],
       "theme": "식당·주문·여행",
@@ -31,6 +35,21 @@
               "who": "B",
               "en": "No, it's not spicy at all.",
               "ko": "아니요, 전혀 안 매워요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Is it spicy? My kid can't eat spicy food.",
+              "ko": "매운가요? 아이가 매운 음식을 못 먹어서요."
+            },
+            {
+              "who": "B",
+              "en": "A little bit, but we can make it mild for you.",
+              "ko": "조금 매운데, 안 맵게 만들어 드릴 수 있어요."
             }
           ]
         }
