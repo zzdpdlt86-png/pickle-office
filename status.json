@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 09:03 KST",
+ "updated_at": "2026-12-11 11:03 KST",
  "kb": {
   "total": 164,
   "fcbga": 42,
@@ -21,8 +21,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "09:03",
-   "state": "완료 (1/2 신규)"
+   "at": "11:03",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "AI 활용 팁",
@@ -40,7 +40,7 @@
   "owl": "신규 3곳 발굴 & 21시 토끼에 TGV 어닐링 응력역전·크랙(549 MPa) 전달",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "금요일은 한 주 마감을 매끈하게! 작은 디테일이 빛나는 날이에요",
-  "dog": "Where can I exchange money? (1/2 신규)",
+  "dog": "Where can I exchange money? (2/2 복습)",
   "squirrel": "엑셀 DOE 실험표를 붙여넣으면 상충 지표 사이의 '파레토 최적 조건'만 콕 집어 주는 단일 HTML 탐색기를 만들 수 있어요!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "어닐링 45분~1시간 창 · 549 MPa 크랙 선 · 돌출 0.88 µm는 CMP로"
@@ -61,11 +61,11 @@
    "nextTopic": "TGV 구리 도금 후 열처리, 오래 구우면 유리가 깨진다 — 어닐링 최적 창(350 °C 45분~1시간)과 549 MPa 크랙 임계점 (No.152 + No.143)"
   },
   "dog": {
-   "asOf": "2026-12-11 09:03",
+   "asOf": "2026-12-11 11:03",
    "sentence": "Where can I exchange money?",
    "meaning": "환전은 어디서 할 수 있나요?",
-   "round": "1/2 신규",
-   "example": "A: Excuse me, where can I exchange money? / B: There is an exchange booth near gate 3.",
+   "round": "2/2 복습",
+   "example": "A: Excuse me, where can I exchange money? / B: The exchange counter is right next to the exit.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
