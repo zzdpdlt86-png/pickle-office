@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 19:05 KST",
+  "updated_at": "2026-12-12 21:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 44,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "19:00",
           "round": "1/2 신규"
+        },
+        {
+          "at": "21:00",
+          "round": "2/2 복습"
         }
       ],
       "theme": "쇼핑·사이즈 문의",
@@ -31,6 +35,21 @@
               "who": "B",
               "en": "Sure, what size are you looking for?",
               "ko": "네, 어떤 사이즈 찾으시나요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "I like this jacket, but it's a bit tight. Do you have this in another size?",
+              "ko": "이 재킷 마음에 드는데 조금 끼네요. 이거 다른 사이즈 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Let me check in the back for a larger one.",
+              "ko": "창고에 더 큰 사이즈가 있는지 확인해 볼게요."
             }
           ]
         }
