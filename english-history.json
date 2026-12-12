@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-12 17:05 KST",
+  "updated_at": "2026-12-12 19:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 43,
+  "count": 44,
   "sentences": [
+    {
+      "id": "2026-12-12-another-size",
+      "date": "2026-12-12",
+      "dateLabel": "12월 12일 (토)",
+      "slots": [
+        {
+          "at": "19:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "쇼핑·사이즈 문의",
+      "phrase": "Do you have this in another size?",
+      "pron": "두 유 해브 디스 인 어나더 사이즈",
+      "meaning": "이거 다른 사이즈 있나요?",
+      "tip": "옷이나 신발을 고르다가 다른 치수가 필요할 때 들고 있는 물건을 가리키며 바로 쓰는 표현입니다. 색상을 바꾸고 싶으면 'size'만 'color'로 바꿔서 'Do you have this in another color?'라고 하면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, do you have this in another size?",
+              "ko": "실례지만, 이거 다른 사이즈 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, what size are you looking for?",
+              "ko": "네, 어떤 사이즈 찾으시나요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-12-sit-outside",
       "date": "2026-12-12",
