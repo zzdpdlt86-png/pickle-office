@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 14:05 KST",
+ "updated_at": "2026-12-12 15:05 KST",
  "kb": {
   "total": 176,
   "fcbga": 45,
@@ -21,8 +21,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "13:06",
-   "state": "완료 (2/2 복습)"
+   "at": "15:05",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "AI 활용 팁",
@@ -40,7 +40,7 @@
   "owl": "신규 3곳 발굴 & 21시 토끼에 불용성 양극 버터플라이 충진·활성염소종 분해(No.158·153) 전달",
   "fox": "12/12 브리핑 완료 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 & 삼성·SK 패키징 개편 정리!",
   "cat": "토요일은 바람 쐬며 실속 챙기기 딱 좋은 날! 가볍게 움직여 보세요",
-  "dog": "I'd like to order, please. (2/2 복습)",
+  "dog": "Can we sit outside? (1/2 신규)",
   "squirrel": "펄스·Step Reverse 조건을 넣으면 파형·실효 전류(J_avg)·역전하비(Q_rev/Q_fwd)·예상 도금속도까지 바로 비교해 PNG로 뽑는 오프라인 HTML 계산기를 만들어 보세요!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "활성염소종이 브라이트너를 태운다 · 0.5 A/dm² 4시간 무보이드 · 딤플 79 µm는 CMP 몫"
@@ -68,12 +68,12 @@
    "nextTopic": "불용성 양극으로 바꾸면 왜 브라이트너가 녹아내릴까? — 활성염소종 분해와 Ir-Ta-Ti 양극 버터플라이 충진(딤플 79 µm·표면 Cu 9 µm) (No.158 + No.153)"
   },
   "dog": {
-   "asOf": "2026-12-12 13:06",
-   "phrase": "I'd like to order, please.",
-   "pron": "아이드 라이크 투 오더, 플리즈",
-   "meaning": "주문할게요.",
-   "round": "2/2 복습",
-   "dialog": "A: Are you ready to order? / B: Yes, I'd like to order, please. Can I get an iced Americano?",
+   "asOf": "2026-12-12 15:05",
+   "phrase": "Can we sit outside?",
+   "pron": "캔 위 싯 아웃사이드",
+   "meaning": "밖에 앉아도 될까요?",
+   "round": "1/2 신규",
+   "dialog": "A: Hi, can we sit outside? / B: Sure! Any table on the terrace is fine.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"

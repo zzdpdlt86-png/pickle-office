@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-12 13:06 KST",
+  "updated_at": "2026-12-12 15:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 42,
+  "count": 43,
   "sentences": [
+    {
+      "id": "2026-12-12-sit-outside",
+      "date": "2026-12-12",
+      "dateLabel": "12월 12일 (토)",
+      "slots": [
+        {
+          "at": "15:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·카페 자리 요청",
+      "phrase": "Can we sit outside?",
+      "pron": "캔 위 싯 아웃사이드",
+      "meaning": "밖에 앉아도 될까요?",
+      "tip": "날씨가 선선하거나 리조트 테라스·루프탑 카페에 갔을 때 야외 테이블을 요청하는 네 단어 표현입니다. 반대로 시원한 실내가 좋다면 'outside'만 'inside'로 바꿔서 'Can we sit inside?'라고 하면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Hi, can we sit outside?",
+              "ko": "안녕하세요, 밖에 앉아도 될까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure! Any table on the terrace is fine.",
+              "ko": "네! 테라스에 있는 자리 아무 데나 앉으시면 됩니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-12-order-please",
       "date": "2026-12-12",
