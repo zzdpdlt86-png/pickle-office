@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 09:05 KST",
+ "updated_at": "2026-12-12 11:05 KST",
  "kb": {
   "total": 176,
   "fcbga": 45,
@@ -21,8 +21,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "09:05",
-   "state": "완료 (2/2 복습)"
+   "at": "11:05",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "AI 활용 팁",
@@ -40,7 +40,7 @@
   "owl": "신규 3곳 발굴 & 21시 토끼에 불용성 양극 버터플라이 충진·활성염소종 분해(No.158·153) 전달",
   "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
   "cat": "토요일은 바람 쐬며 실속 챙기기 딱 좋은 날! 가볍게 움직여 보세요",
-  "dog": "How long is the wait? (2/2 복습)",
+  "dog": "I'd like to order, please. (1/2 신규)",
   "squirrel": "단면 SEM·X-ray 사진에 조건·Void Max·Dimple 배지를 붙여 1장 비교 PNG로 바로 뽑는 로컬 HTML 보드를 만들 수 있어요!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "활성염소종이 브라이트너를 태운다 · 0.5 A/dm² 4시간 무보이드 · 딤플 79 µm는 CMP 몫"
@@ -68,12 +68,12 @@
    "nextTopic": "불용성 양극으로 바꾸면 왜 브라이트너가 녹아내릴까? — 활성염소종 분해와 Ir-Ta-Ti 양극 버터플라이 충진(딤플 79 µm·표면 Cu 9 µm) (No.158 + No.153)"
   },
   "dog": {
-   "asOf": "2026-12-12 09:05",
-   "phrase": "How long is the wait?",
-   "pron": "하우 롱 이즈 더 웨잇",
-   "meaning": "얼마나 기다려야 하나요?",
-   "round": "2/2 복습",
-   "dialog": "A: Excuse me, how long is the wait for this ride? / B: It's about thirty minutes from here.",
+   "asOf": "2026-12-12 11:05",
+   "phrase": "I'd like to order, please.",
+   "pron": "아이드 라이크 투 오더, 플리즈",
+   "meaning": "주문할게요.",
+   "round": "1/2 신규",
+   "dialog": "A: Excuse me, I'd like to order, please. / B: Sure, what would you like to have?",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"

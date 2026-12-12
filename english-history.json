@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-12 09:05 KST",
+  "updated_at": "2026-12-12 11:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 41,
+  "count": 42,
   "sentences": [
+    {
+      "id": "2026-12-12-order-please",
+      "date": "2026-12-12",
+      "dateLabel": "12월 12일 (토)",
+      "slots": [
+        {
+          "at": "11:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·카페 주문",
+      "phrase": "I'd like to order, please.",
+      "pron": "아이드 라이크 투 오더, 플리즈",
+      "meaning": "주문할게요.",
+      "tip": "식당이나 카페에서 메뉴를 고른 뒤 직원을 부르며 가장 공손하고 자연스럽게 쓰는 표현입니다. 'I'd like to(~하고 싶어요)'는 'I want to'보다 훨씬 부드럽게 들려서 여행 내내 정말 자주 쓰게 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, I'd like to order, please.",
+              "ko": "실례합니다, 주문할게요."
+            },
+            {
+              "who": "B",
+              "en": "Sure, what would you like to have?",
+              "ko": "네, 어떤 걸로 드시겠어요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-how-long-is-the-wait",
       "date": "2026-12-11",
