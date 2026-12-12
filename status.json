@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 13:06 KST",
+ "updated_at": "2026-12-12 14:05 KST",
  "kb": {
   "total": 176,
   "fcbga": 45,
@@ -31,14 +31,14 @@
   },
   {
    "name": "채용 동향",
-   "at": "토 14:00",
+   "at": "토 14:05",
    "state": "완료"
   }
  ],
  "quotes": {
   "tiger": "12/12 자정 업데이트 완료 · 신규 10건 추가! (총 176건)",
   "owl": "신규 3곳 발굴 & 21시 토끼에 불용성 양극 버터플라이 충진·활성염소종 분해(No.158·153) 전달",
-  "fox": "12/5 첫 브리핑 완료 · KCC글라스 TGV 도금(12/12 마감)·Corning·AMAT·Lam 4건 정리!",
+  "fox": "12/12 브리핑 완료 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 & 삼성·SK 패키징 개편 정리!",
   "cat": "토요일은 바람 쐬며 실속 챙기기 딱 좋은 날! 가볍게 움직여 보세요",
   "dog": "I'd like to order, please. (2/2 복습)",
   "squirrel": "펄스·Step Reverse 조건을 넣으면 파형·실효 전류(J_avg)·역전하비(Q_rev/Q_fwd)·예상 도금속도까지 바로 비교해 PNG로 뽑는 오프라인 HTML 계산기를 만들어 보세요!",
@@ -98,14 +98,14 @@
    "tip": "생각이 곧장 말로 나가기 쉬운 날이라 가족·주변엔 한 톤만 부드럽게! 따뜻한 물도 자주 챙기세요."
   },
   "fox": {
-   "asOf": "2026-12-05",
-   "headline": "12/5 첫 주간 브리핑 · KCC글라스 12/12 마감 및 글로벌 3건 확인",
-   "summary": "국내 유리기판(KCC글라스)과 글로벌 소재·장비사(Corning·AMAT·Lam Research)의 유효 공고 4건 및 SKC 앱솔릭스·IDM 동향을 정리했습니다.",
+   "asOf": "2026-12-12",
+   "headline": "12/12 주간 브리핑 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 4건 & KCC글라스 오늘 마감",
+   "summary": "국내 MKS Atotech Korea·미국 앱솔릭스·독일 Atotech·AMAT 신규 공고 4건과, KCC글라스(12/12 마감)·삼성·SK 후공정 조직 개편 동향을 정리했습니다.",
    "scope": [
-    "KCC글라스 (용인 기흥 · 12/12 마감) — 반도체 유리기판 도금 공정 경력 7년+",
-    "Corning (서울/아산/대만) — Glass Core Advanced Packaging & Metallization Expert (10년+)",
-    "Applied Materials (싱가포르 · 11/26 게시) — R&D Process Engineer (Electroplating)",
-    "Lam Research (미국 OR · 11/30 게시) — Process Engineer 4 (Sabre 3D ECD/WETS)"
+    "MKS Atotech Korea (한국 R&D TechCenter · 12/3 게시) — Sr. Semiconductor System Engineer (ECD/ECP 5년+)",
+    "Absolics Inc. (미국 조지아 · 12/3 게시) — NPI Process Engineer (유리기판 Via Fill/TGV 3년+)",
+    "Atotech Deutschland (독일 베를린 · 12/8 게시) — (Senior) Application Engineer (AEP 전해도금)",
+    "Applied Materials (Remote Worldwide · 12/7 게시) — Polymer Chemist/Plating Expert"
    ]
   },
   "penguin": {
