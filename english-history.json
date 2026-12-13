@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-13 11:03 KST",
+  "updated_at": "2026-12-13 13:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 45,
+  "count": 46,
   "sentences": [
+    {
+      "id": "2026-12-13-where-is-the-exit",
+      "date": "2026-12-13",
+      "dateLabel": "12월 13일 (일)",
+      "slots": [
+        {
+          "at": "13:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "공항·지하철·길 찾기",
+      "phrase": "Where is the exit?",
+      "pron": "웨어 이즈 디 엑싯",
+      "meaning": "출구가 어디예요?",
+      "tip": "공항, 지하철역, 쇼핑몰이나 박물관에서 나가는 길을 찾을 때 가장 직관적인 네 단어 문장입니다. 'exit' 앞의 'the'는 모음 앞이라 '디'에 가깝게 발음하면 자연스럽습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, where is the exit?",
+              "ko": "실례지만, 출구가 어디예요?"
+            },
+            {
+              "who": "B",
+              "en": "Go straight and turn left at the end of the hall.",
+              "ko": "쭉 직진해서 복도 끝에서 왼쪽으로 도세요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-13-what-does-this-mean",
       "date": "2026-12-13",
