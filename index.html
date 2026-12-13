@@ -398,7 +398,7 @@ const SPECIES = {
   dog:      { name: '강아지', role: '영어 코치',      emoji: '🐶', tag: 'A',  brief: '영어', fur: '#e0b273', fur2: '#fff0d2', dark: '#6b4a26', accent: '#e0574f', accent2: '#4d1c18' },
   squirrel: { name: '다람쥐', role: 'AI 팁 큐레이터', emoji: '🐿️', tag: 'AI', brief: 'AI 팁', fur: '#c98b5e', fur2: '#f8e1c9', dark: '#57381d', accent: '#7fae6a', accent2: '#2c4423' },
   penguin:  { name: '펭귄',   role: '해외여행 계획',  emoji: '🐧', tag: '✈️', brief: '해외여행', fur: '#31406e', fur2: '#eaf5fd', dark: '#1c2647', accent: '#8ed4ef', accent2: '#0f3a4c' },
-  rabbit:   { name: '토끼',   role: 'SNS·콘텐츠 크리에이터', emoji: '🐰', tag: '📷', brief: 'SNS·콘텐츠', fur: '#f3e6da', fur2: '#fffaf3', dark: '#a2866f', accent: '#e88fa8', accent2: '#7a2f45' },
+  rabbit:   { name: '토끼',   role: '커리어 · 기술 갭 보드 관리', emoji: '🐰', tag: '📊', brief: '커리어 · 기술 갭 보드 관리', fur: '#f3e6da', fur2: '#fffaf3', dark: '#a2866f', accent: '#e88fa8', accent2: '#7a2f45' },
 };
 
 const CAST = ['tiger', 'owl', 'fox', 'cat', 'dog', 'squirrel', 'penguin', 'rabbit'];
@@ -3398,7 +3398,7 @@ function initDetailModal(api, taskApi) {
   }
 
   function renderSquirrel(d) {
-    sec('오늘의 AI 활용 팁');
+    sec('오늘의 실무 도구');
     const head = pickStr(d.headline, d.title);
     if (head) big(head);
     const sum = pickStr(d.summary, d.text, d.note);
@@ -3470,12 +3470,16 @@ function initDetailModal(api, taskApi) {
   function renderRabbit(d) {
     const head = pickStr(d.headline);
     if (head) { sec('담당 업무'); big(head); }
+    const role = pickStr(d.role);
+    if (role) { sec('새 역할'); para(role); }
     const sum = pickStr(d.summary, d.note);
     if (sum && sum !== head) { sec('이렇게 해 드려요'); para(sum); }
     const recent = toList(d.recent || d.lines, 6);
     if (recent.length) { sec('최근 결과물'); ul(recent); }
     const tip = pickStr(d.tip);
     if (tip) { sec('업무 지시 방법'); para(tip); }
+    const lk = d.link && typeof d.link === 'object' ? d.link : {};
+    link(pickStr(lk.label) || '📊 커리어 · 기술 갭 보드 열기', pickStr(lk.url) || './career-gap.html');
   }
 
   function renderFallback(ch, d) {
