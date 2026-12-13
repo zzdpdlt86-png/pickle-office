@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-12 21:05 KST",
+  "updated_at": "2026-12-13 09:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 44,
+  "count": 45,
   "sentences": [
+    {
+      "id": "2026-12-13-what-does-this-mean",
+      "date": "2026-12-13",
+      "dateLabel": "12월 13일 (일)",
+      "slots": [
+        {
+          "at": "09:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "일상·안내·메뉴 확인",
+      "phrase": "What does this mean?",
+      "pron": "왓 더즈 디스 민",
+      "meaning": "이거 무슨 뜻인가요?",
+      "tip": "해외 메뉴판, 안내문, 표지판이나 영수증에서 모르는 글자를 손으로 짚으며 바로 물어볼 수 있는 네 단어 표현입니다. 'What does + 단어 + mean?'처럼 궁금한 단어를 가운데 넣어도 그대로 통합니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, what does this mean?",
+              "ko": "실례지만, 이거 무슨 뜻인가요?"
+            },
+            {
+              "who": "B",
+              "en": "It means 'no entry' — you can't go through that door.",
+              "ko": "'출입 금지'라는 뜻이에요. 저 문으로는 지나갈 수 없어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-12-another-size",
       "date": "2026-12-12",
