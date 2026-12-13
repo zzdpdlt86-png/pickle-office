@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-13 19:03 KST",
+  "updated_at": "2026-12-13 21:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 47,
+  "count": 48,
   "sentences": [
+    {
+      "id": "2026-12-13-breakfast-start",
+      "date": "2026-12-13",
+      "dateLabel": "12월 13일 (일)",
+      "slots": [
+        {
+          "at": "21:00",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·리조트 조식",
+      "phrase": "What time does breakfast start?",
+      "pron": "왓 타임 더즈 브렉퍼스트 스타트",
+      "meaning": "조식은 몇 시에 시작하나요?",
+      "tip": "호텔이나 리조트에 체크인할 때 가장 자주 확인하는 5단어 표현입니다. 'What time does ~ start?' 패턴을 익혀 두면 투어나 셔틀, 공연 시작 시간도 단어만 바꿔 바로 물을 수 있습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, what time does breakfast start?",
+              "ko": "실례지만, 조식은 몇 시에 시작하나요?"
+            },
+            {
+              "who": "B",
+              "en": "It starts at 6:30 AM on the second floor.",
+              "ko": "2층에서 오전 6시 30분에 시작합니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-13-see-the-menu",
       "date": "2026-12-13",
