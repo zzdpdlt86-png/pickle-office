@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 08:04 KST",
+ "updated_at": "2026-12-14 09:03 KST",
  "kb": {
   "total": 194,
   "fcbga": 48,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "21:03",
-   "state": "완료 (1/2 신규)"
+   "at": "09:03",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "커리어 갭 보드",
@@ -40,7 +40,7 @@
   "owl": "지식베이스 194건 갱신(신규 8건) · 20시 경쟁 블로그 조사 때 PEG-Cl 공흡착(No.190)·AST 유리기판 파일럿(No.193) 참고",
   "fox": "12/12 브리핑 완료 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 & 삼성·SK 패키징 개편 정리!",
   "cat": "임술일 월요일! 해야 할 일이 많아 보여도 중심을 잡고 하나씩 정리하면 거뜬히 넘어갑니다",
-  "dog": "What time does breakfast start? (1/2 신규)",
+  "dog": "What time does breakfast start? (2/2 복습)",
   "squirrel": "이제는 실무 도구 제작 담당이에요. 다단 펄스 계산기·공정 분석기처럼 현장 계산을 대신하는 도구를 만들고, 만든 도구는 커리어 갭 보드의 AI 실무 무기로 연결합니다.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "커리어 · 기술 갭 보드 관리 중! 매일 밤 9시에 R&D 지식베이스·채용 동향·실무 도구를 보드에 붙여 정리할게요."
@@ -68,12 +68,12 @@
    "nextTopic": "20시 조사에서 결정 (후보: PEG-Cl 공흡착 PDFE vs 밀집-고립 두께차, Re-Co 무니켈 배리어)"
   },
   "dog": {
-   "asOf": "2026-12-13 21:03",
+   "asOf": "2026-12-14 09:03",
    "phrase": "What time does breakfast start?",
    "pron": "왓 타임 더즈 브렉퍼스트 스타트",
    "meaning": "조식은 몇 시에 시작하나요?",
-   "round": "1/2 신규",
-   "dialog": "A: Excuse me, what time does breakfast start? / B: It starts at 6:30 AM on the second floor.",
+   "round": "2/2 복습",
+   "dialog": "A: Good morning! What time does breakfast start? / B: It runs from 6:30 to 10:00 AM.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
