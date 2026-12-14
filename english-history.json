@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-14 13:03 KST",
+  "updated_at": "2026-12-14 15:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 49,
+  "count": 50,
   "sentences": [
+    {
+      "id": "2026-12-14-kids-menu",
+      "date": "2026-12-14",
+      "dateLabel": "12월 14일 (월)",
+      "slots": [
+        {
+          "at": "15:03",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·가족 주문",
+      "phrase": "Do you have a kids' menu?",
+      "pron": "두 유 해브 어 키즈 메뉴",
+      "meaning": "어린이 메뉴 있나요?",
+      "tip": "가족과 해외 식당에 들어갔을 때 바로 꺼내 쓰기 좋은 표현입니다. 'Do you have a ~?' 뒤에 vegetarian menu(채식 메뉴), high chair(아기 의자)를 넣어도 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, do you have a kids' menu?",
+              "ko": "실례지만, 어린이 메뉴 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, here you go. We have pasta and fried rice.",
+              "ko": "네, 여기 있습니다. 파스타와 볶음밥이 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-14-convenience-store-nearby",
       "date": "2026-12-14",
