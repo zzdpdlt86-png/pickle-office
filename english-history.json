@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:03 KST",
+  "updated_at": "2026-12-14 13:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 49,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "11:03",
           "round": "1/2 신규"
+        },
+        {
+          "at": "13:03",
+          "round": "2/2 복습"
         }
       ],
       "theme": "길·주변 시설 찾기",
@@ -31,6 +35,21 @@
               "who": "B",
               "en": "Yes, just around the corner on your right.",
               "ko": "네, 모퉁이 돌면 오른쪽에 바로 있어요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Hi, is there a convenience store nearby? I need some water.",
+              "ko": "안녕하세요, 근처에 편의점 있나요? 물이 좀 필요해서요."
+            },
+            {
+              "who": "B",
+              "en": "Sure, there's a 24-hour one across the street.",
+              "ko": "네, 길 건너편에 24시간 편의점이 하나 있어요."
             }
           ]
         }
