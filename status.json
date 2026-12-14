@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 11:03 KST",
+ "updated_at": "2026-12-14 13:03 KST",
  "kb": {
   "total": 194,
   "fcbga": 48,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "11:03",
-   "state": "완료 (1/2 신규)"
+   "at": "13:03",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "커리어 갭 보드",
@@ -40,7 +40,7 @@
   "owl": "지식베이스 194건 갱신(신규 8건) · 20시 경쟁 블로그 조사 때 PEG-Cl 공흡착(No.190)·AST 유리기판 파일럿(No.193) 참고",
   "fox": "12/12 브리핑 완료 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 & 삼성·SK 패키징 개편 정리!",
   "cat": "임술일 월요일! 해야 할 일이 많아 보여도 중심을 잡고 하나씩 정리하면 거뜬히 넘어갑니다",
-  "dog": "Is there a convenience store nearby? (1/2 신규)",
+  "dog": "Is there a convenience store nearby? (2/2 복습)",
   "squirrel": "이제는 실무 도구 제작 담당이에요. 다단 펄스 계산기·공정 분석기처럼 현장 계산을 대신하는 도구를 만들고, 만든 도구는 커리어 갭 보드의 AI 실무 무기로 연결합니다.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "커리어 · 기술 갭 보드 관리 중! 매일 밤 9시에 R&D 지식베이스·채용 동향·실무 도구를 보드에 붙여 정리할게요."
@@ -68,12 +68,12 @@
    "nextTopic": "20시 조사에서 결정 (후보: PEG-Cl 공흡착 PDFE vs 밀집-고립 두께차, Re-Co 무니켈 배리어)"
   },
   "dog": {
-   "asOf": "2026-12-14 11:03",
+   "asOf": "2026-12-14 13:03",
    "phrase": "Is there a convenience store nearby?",
    "pron": "이즈 데어 어 컨비니언스 스토어 니어바이",
    "meaning": "근처에 편의점 있나요?",
-   "round": "1/2 신규",
-   "dialog": "A: Excuse me, is there a convenience store nearby? / B: Yes, just around the corner on your right.",
+   "round": "2/2 복습",
+   "dialog": "A: Hi, is there a convenience store nearby? I need some water. / B: Sure, there's a 24-hour one across the street.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
