@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-14 09:03 KST",
+  "updated_at": "2026-12-14 11:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 48,
+  "count": 49,
   "sentences": [
+    {
+      "id": "2026-12-14-convenience-store-nearby",
+      "date": "2026-12-14",
+      "dateLabel": "12월 14일 (월)",
+      "slots": [
+        {
+          "at": "11:03",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "길·주변 시설 찾기",
+      "phrase": "Is there a convenience store nearby?",
+      "pron": "이즈 데어 어 컨비니언스 스토어 니어바이",
+      "meaning": "근처에 편의점 있나요?",
+      "tip": "'Is there a ~ nearby?'는 근처에 무엇이 있는지 물을 때 만능으로 쓰는 패턴입니다. convenience store 대신 pharmacy(약국), ATM, cafe를 넣으면 어디서든 바로 통합니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, is there a convenience store nearby?",
+              "ko": "실례지만, 근처에 편의점 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, just around the corner on your right.",
+              "ko": "네, 모퉁이 돌면 오른쪽에 바로 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-13-breakfast-start",
       "date": "2026-12-13",
