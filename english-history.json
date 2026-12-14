@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-14 17:03 KST",
+  "updated_at": "2026-12-14 19:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 50,
+  "count": 51,
   "sentences": [
+    {
+      "id": "2026-12-14-take-this-one",
+      "date": "2026-12-14",
+      "dateLabel": "12월 14일 (월)",
+      "slots": [
+        {
+          "at": "19:03",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "쇼핑·선택",
+      "phrase": "I'll take this one.",
+      "pron": "아일 테이크 디스 원",
+      "meaning": "이걸로 할게요.",
+      "tip": "가게에서 물건을 고르거나 메뉴·옵션을 정했을 때 가장 간단하게 결정 의사를 밝히는 표현입니다. 여러 개를 고를 때는 'I'll take these.'라고 하면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Do you want to try another color?",
+              "ko": "다른 색상도 보실래요?"
+            },
+            {
+              "who": "B",
+              "en": "No, it's okay. I'll take this one.",
+              "ko": "아니요, 괜찮아요. 이걸로 할게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-14-kids-menu",
       "date": "2026-12-14",
