@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 21:03 KST",
+  "updated_at": "2026-12-14 09:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 48,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "21:00",
           "round": "1/2 신규"
+        },
+        {
+          "at": "09:03",
+          "round": "2/2 복습"
         }
       ],
       "theme": "호텔·리조트 조식",
@@ -31,6 +35,21 @@
               "who": "B",
               "en": "It starts at 6:30 AM on the second floor.",
               "ko": "2층에서 오전 6시 30분에 시작합니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Good morning! What time does breakfast start?",
+              "ko": "좋은 아침이에요! 조식은 몇 시에 시작하나요?"
+            },
+            {
+              "who": "B",
+              "en": "It runs from 6:30 to 10:00 AM.",
+              "ko": "오전 6시 30분부터 10시까지 운영합니다."
             }
           ]
         }
