@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-15 11:02 KST",
+  "updated_at": "2026-12-15 13:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 52,
+  "count": 53,
   "sentences": [
+    {
+      "id": "2026-12-15-taxi-stand",
+      "date": "2026-12-15",
+      "dateLabel": "12월 15일 (화)",
+      "slots": [
+        {
+          "at": "13:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "길 묻기·교통",
+      "phrase": "Where is the taxi stand?",
+      "pron": "웨어 이즈 더 택시 스탠드",
+      "meaning": "택시 타는 곳이 어디예요?",
+      "tip": "공항이나 쇼핑몰에서 나온 뒤 택시 승강장을 찾을 때 쓰는 표현입니다. 버스 정류장은 bus stop, 지하철역은 subway station으로 바꿔 말할 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, where is the taxi stand?",
+              "ko": "실례지만, 택시 타는 곳이 어디예요?"
+            },
+            {
+              "who": "B",
+              "en": "Go straight and turn left at the exit.",
+              "ko": "직진하시다가 출구에서 왼쪽으로 도세요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-15-extra-towel",
       "date": "2026-12-15",
