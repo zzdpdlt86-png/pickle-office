@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-14 21:04 KST",
+  "updated_at": "2026-12-15 09:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 51,
+  "count": 52,
   "sentences": [
+    {
+      "id": "2026-12-15-extra-towel",
+      "date": "2026-12-15",
+      "dateLabel": "12월 15일 (화)",
+      "slots": [
+        {
+          "at": "09:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·리조트 요청",
+      "phrase": "Can I get an extra towel?",
+      "pron": "캔 아이 겟 언 엑스트라 타월",
+      "meaning": "수건 하나 더 주실 수 있나요?",
+      "tip": "호텔이나 리조트 수영장에서 수건·베개·어메니티가 더 필요할 때 'an extra + 물건'만 붙이면 바로 통하는 패턴입니다. 베개는 an extra pillow, 칫솔은 an extra toothbrush로 바꿔 쓰면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can I get an extra towel?",
+              "ko": "실례지만, 수건 하나 더 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, I'll bring one to your room right away.",
+              "ko": "네, 객실로 바로 하나 가져다드릴게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-14-take-this-one",
       "date": "2026-12-14",
