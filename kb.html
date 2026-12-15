@@ -12,7 +12,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="description" content="전해구리도금 R&D 지식베이스 — TGV·FCBGA·RDL·공통기술 209건을 폰에서 한눈에 검색·열람">
+<meta name="description" content="전해구리도금 R&D 지식베이스 — TGV·FCBGA·RDL·공통기술 173건을 폰에서 한눈에 검색·열람">
 <style>
   :root{
     --bg:#1d150e; --bar1:#33261a; --bar2:#241a12;
@@ -307,7 +307,9 @@
         + esc(c.label) + '<span class="n">' + n + '</span></button>';
     }
     var rev = all.filter(function (x) { return x.f; }).length;
-    html += '<button class="chip rev' + (state.review ? ' on' : '') + '" data-rev="1">🧹 정리 후보<span class="n">' + rev + '</span></button>';
+    if (rev > 0) {
+      html += '<button class="chip rev' + (state.review ? ' on' : '') + '" data-rev="1">🧹 정리 후보<span class="n">' + rev + '</span></button>';
+    }
     el.chips.innerHTML = html;
   }
 
