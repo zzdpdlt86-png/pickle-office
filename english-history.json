@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-15 15:02 KST",
+  "updated_at": "2026-12-15 17:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 53,
+  "count": 54,
   "sentences": [
+    {
+      "id": "2026-12-15-some-ice",
+      "date": "2026-12-15",
+      "dateLabel": "12월 15일 (화)",
+      "slots": [
+        {
+          "at": "17:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·카페 요청",
+      "phrase": "Can I have some ice, please?",
+      "pron": "캔 아이 해브 썸 아이스, 플리즈",
+      "meaning": "얼음 좀 주실 수 있나요?",
+      "tip": "더운 나라 식당이나 카페에서 얼음이 더 필요할 때 쓰는 말입니다. ice 자리에 napkins(냅킨)이나 forks(포크)를 넣으면 필요한 걸 바로 부탁할 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I have some ice, please?",
+              "ko": "얼음 좀 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course, I'll bring a cup of ice.",
+              "ko": "물론이죠, 얼음 한 컵 가져다드릴게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-15-taxi-stand",
       "date": "2026-12-15",
