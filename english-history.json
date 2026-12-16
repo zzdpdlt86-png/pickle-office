@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-16 17:05 KST",
+  "updated_at": "2026-12-16 19:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 57,
+  "count": 58,
   "sentences": [
+    {
+      "id": "2026-12-16-some-napkins",
+      "date": "2026-12-16",
+      "dateLabel": "12월 16일 (수)",
+      "slots": [
+        {
+          "at": "19:05",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·카페",
+      "phrase": "Can I have some napkins, please?",
+      "pron": "캔 아이 해브 썸 냅킨스 플리즈",
+      "meaning": "냅킨 좀 주실 수 있나요?",
+      "tip": "식당이나 카페에서 냅킨이 부족할 때 가볍게 요청하는 표현입니다. 숟가락은 a spoon, 물티슈는 wet wipes로 바꾸면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can I have some napkins, please?",
+              "ko": "실례지만, 냅킨 좀 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, I'll bring you some right away.",
+              "ko": "네, 바로 가져다드릴게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-16-charge-phone",
       "date": "2026-12-16",
