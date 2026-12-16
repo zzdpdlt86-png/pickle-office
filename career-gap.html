@@ -84,8 +84,8 @@
   button.goal.km{border-left-color:#0e7490}
   .goal .ghead{display:flex;align-items:center;gap:7px;margin-bottom:5px}
   .goal .gico{font-size:19px;line-height:1;flex:0 0 auto}
-  .goal .gtit{font-size:16px;font-weight:800;letter-spacing:-.4px;flex:1 1 auto;min-width:0;line-height:1.3}
-  .goal .gst{flex:0 0 auto;font-size:12.5px;font-weight:800;border-radius:8px;padding:4px 8px;white-space:nowrap}
+  .goal .gtit{font-size:15.5px;font-weight:800;letter-spacing:-.5px;flex:1 1 auto;min-width:0;line-height:1.3}
+  .goal .gst{flex:0 0 auto;font-size:12px;font-weight:800;border-radius:8px;padding:4px 7px;white-space:nowrap}
   .gst.ok{background:var(--ahead-soft);color:var(--ahead-ink)}
   .gst.no{background:#f1f5f9;color:#64748b}
   .goal .gdesc{display:block;font-size:14px;color:var(--muted);line-height:1.4}
@@ -470,6 +470,15 @@
   #toast.show{opacity:1;transform:translate(-50%,0)}
 
   /* ── 반응형 ────────────────────────────── */
+  @media (max-width:559px){
+    .area .ache{display:none}
+    .mbar{flex:0 0 38px}
+    .area .asc{min-width:42px;font-size:14.5px}
+    .area .abadge{font-size:13px;padding:3px 6px;min-width:34px}
+    .area .gplus{font-size:12px;padding:2px 5px}
+    .area .anm{font-size:16px}
+    .goal .gnext{font-size:14px}
+  }
   @media (min-width:560px){
     body{padding:16px 16px 28px}
     header.hbar h1{font-size:22px}
@@ -563,7 +572,7 @@
     <button class="goal" id="goalPaper" type="button" data-open="kb" aria-label="업무역량 — 논문 읽기 열기">
       <span class="ghead">
         <span class="gico" aria-hidden="true">🔬</span>
-        <span class="gtit">업무역량 · 전해구리도금 전문가 목표</span>
+        <span class="gtit">업무역량 · 전해구리도금 전문가</span>
         <span class="gst no" id="goalPaperSt">오늘 미완료</span>
       </span>
       <span class="gdesc">정리된 최신 논문을 클릭해서 읽기</span>
@@ -1643,10 +1652,10 @@
     var gain = totalBonus();
 
     $('#banner1').textContent = done === 2
-      ? '🎉 오늘 실천 완료! ' + done + '/2'
-      : '오늘 실천 ' + done + '/2 — 논문·영어 하나씩';
+      ? '오늘 실천 완료! ' + done + '/2'
+      : '오늘 실천 ' + done + '/2';
     $('#banner2').textContent = '논문 ' + p + '/1 · 영어 ' + e + '/1 · ' +
-      (streak > 0 ? '🔥 ' + streak + '일 연속 실천 중' : '오늘 첫 실천을 시작해 보세요');
+      (streak > 0 ? '🔥 ' + streak + '일 연속 실천 중' : '첫 실천을 시작해 보세요');
     $('#bannerGain').textContent = '+' + gain;
     $('#bannerGain').title = '내가 읽어서 올린 점수 합계';
     var b = $('#banner');
