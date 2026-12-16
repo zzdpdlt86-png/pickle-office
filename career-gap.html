@@ -251,7 +251,9 @@
   .kcount b{color:#0f172a}
   .kcard{border:1px solid var(--line);border-radius:13px;background:#fdfefe;overflow:hidden;margin-bottom:8px}
   .kcard.read{border-color:#a7f3d0;background:#f6fefb}
-  button.khead{width:100%;display:flex;align-items:flex-start;gap:8px;text-align:left;background:none;border:0;padding:12px 13px;min-height:58px}
+  button.khead{width:100%;display:flex;flex-direction:column;align-items:stretch;gap:6px;text-align:left;background:none;border:0;padding:12px 13px;min-height:58px}
+  .kmeta2{display:flex;align-items:center;gap:6px;min-width:0}
+  .kmeta2 .kstate{margin-left:auto}
   .kno{flex:0 0 auto;font-size:12.5px;font-weight:800;color:#64748b;background:#f1f5f9;border-radius:7px;padding:3px 6px;font-variant-numeric:tabular-nums}
   .kcard.read .kno{background:#d1fae5;color:#047857}
   .kcat{flex:0 0 auto;font-size:12px;font-weight:800;border-radius:7px;padding:3px 7px;color:#fff;white-space:nowrap}
@@ -259,8 +261,9 @@
   .kcat.FCBGA{background:#0f766e}
   .kcat.RDL{background:#7c3aed}
   .kcat.공통기술{background:#b45309}
-  .ktit{flex:1 1 auto;min-width:0;font-size:15.5px;font-weight:700;line-height:1.4;letter-spacing:-.2px}
-  .ktit small{display:block;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:3px;line-height:1.35}
+  .ktit{flex:1 1 auto;min-width:0;font-size:15.5px;font-weight:700;line-height:1.44;letter-spacing:-.2px}
+  .ktit small{display:block;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:3px;line-height:1.35;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .kstate{flex:0 0 auto;font-size:15px;color:#cbd5e1;line-height:1.4}
   .kcard.read .kstate{color:var(--ahead)}
   .kbody{padding:0 13px 13px;border-top:1px dashed var(--line)}
@@ -1953,11 +1956,13 @@
 
     return '<div class="kcard' + (isRead ? ' read' : '') + '" data-no="' + it.n + '">' +
       '<button class="khead" type="button" data-act="toggle" data-no="' + it.n + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
-        '<span class="kno">No.' + it.n + '</span>' +
-        '<span class="kcat ' + esc(it.c) + '">' + esc(it.c || '기타') + '</span>' +
+        '<span class="kmeta2">' +
+          '<span class="kno">No.' + it.n + '</span>' +
+          '<span class="kcat ' + esc(it.c) + '">' + esc(it.c || '기타') + '</span>' +
+          '<span class="kstate">' + (isRead ? '✓' : (open ? '▴' : '▾')) + '</span>' +
+        '</span>' +
         '<span class="ktit">' + esc(shortTitle(it)) +
           '<small>' + esc([it.mt, it.y].filter(Boolean).join(' · ')) + '</small></span>' +
-        '<span class="kstate">' + (isRead ? '✓' : (open ? '▴' : '▾')) + '</span>' +
       '</button>' + body + '</div>';
   }
 
@@ -1969,8 +1974,7 @@
       return;
     }
     var unread = KB.items.filter(function (it) { return !readNo(it.n); }).length;
-    $('#kbNote').innerHTML = '정리된 전해구리도금 논문 <b>' + KB.total + '건</b> 중 내가 <b>' + readCount() +
-      '건</b>을 읽었습니다. 카드를 눌러 요약·원리·시사점을 읽고 아래 <b>[읽음 완료 체크]</b>를 누르면 역량 점수가 바로 오릅니다.';
+    $('#kbNote').innerHTML = '전해구리도금 논문 <b>' + KB.total + '건</b> 중 <b>' + readCount() + '건</b> 읽음. 카드를 눌러 요약·원리·시사점을 보고 <b>[읽음 완료 체크]</b>를 누르면 점수가 바로 오릅니다.';
 
     renderKbCats();
 
