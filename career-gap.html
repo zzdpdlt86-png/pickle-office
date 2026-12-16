@@ -1246,10 +1246,10 @@
   function loadSources() {
     if (typeof fetch !== 'function') { kbError(); engError(); return; }
     getJson('./kb-data.json')
-      .then(function (d) { if (!applyKb(d)) throw new Error('empty'); renderKb(); renderGoals(); renderKpis(); })
+      .then(function (d) { if (!applyKb(d)) throw new Error('empty'); renderKb(); renderSummary(); renderMenuState(); })
       .catch(function () { KB.error = true; kbError(); });
     getJson('./english-history.json')
-      .then(function (d) { if (!applyEng(d)) throw new Error('empty'); renderEng(); renderGoals(); })
+      .then(function (d) { if (!applyEng(d)) throw new Error('empty'); renderEng(); renderSummary(); renderMenuState(); })
       .catch(function () { ENG.error = true; engError(); });
   }
 
@@ -2001,6 +2001,7 @@
     if (!KB.ready) return;
     var unread = KB.items.filter(function (it) { return !readNo(it.n); }).length;
     $('#kbCount').innerHTML = '안 읽음 <b>' + unread + '건</b> · 읽음 <b>' + readCount() + '건</b> · 지금 목록 <b>' + kbFiltered().length + '건</b>';
+    $('#kbNote').innerHTML = '전해구리도금 논문 <b>' + KB.total + '건</b> 중 <b>' + readCount() + '건</b> 읽음. 카드를 눌러 요약·원리·시사점을 보고 <b>[읽음 완료 체크]</b>를 누르면 점수가 바로 오릅니다.';
   }
 
   function togglePaper(n) {
