@@ -477,6 +477,7 @@
   /* ── 반응형 ────────────────────────────── */
   @media (max-width:559px){
     .area .ache{display:none}
+    .banner .chev{display:none}
     .mbar{flex:0 0 38px}
     .area .asc{min-width:42px;font-size:14.5px}
     .area .abadge{font-size:13px;padding:3px 6px;min-width:34px}
@@ -1671,7 +1672,7 @@
       ? '오늘 실천 완료! ' + done + '/2'
       : '오늘 실천 ' + done + '/2';
     $('#banner2').textContent = '논문 ' + p + '/1 · 영어 ' + e + '/1 · ' +
-      (streak > 0 ? '🔥 ' + streak + '일 연속 실천 중' : '첫 실천을 시작해 보세요');
+      (streak > 0 ? '🔥 ' + streak + '일 연속' : '첫 실천을 시작해 보세요');
     $('#bannerGain').textContent = '+' + gain;
     $('#bannerGain').title = '내가 읽어서 올린 점수 합계';
     var b = $('#banner');
@@ -1790,7 +1791,7 @@
     baseAvg = Math.round(baseAvg / BASE_COMPS.length);
     growth = baseAvg + totalBonus();
     $('#k4').textContent = growth;
-    $('#k4s').innerHTML = '기본 <b>' + baseAvg + '</b> + 실천 <b>+' + totalBonus() + '</b> · 방어 ' + s.def + '/' + s.total;
+    $('#k4s').innerHTML = '기본 <b>' + baseAvg + '</b> + 실천 <b>+' + totalBonus() + '</b>';
   }
 
   /* ── 6개 역량 ──────────────────────────────────────── */
