@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-16 09:06 KST",
+  "updated_at": "2026-12-16 11:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 55,
+  "count": 56,
   "sentences": [
+    {
+      "id": "2026-12-16-baggage-claim",
+      "date": "2026-12-16",
+      "dateLabel": "12월 16일 (수)",
+      "slots": [
+        {
+          "at": "11:05",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "공항·도착",
+      "phrase": "Where is the baggage claim?",
+      "pron": "웨어 이즈 더 배기지 클레임",
+      "meaning": "수하물 찾는 곳이 어디예요?",
+      "tip": "비행기에서 내려 짐을 찾아야 할 때 꼭 쓰는 표현입니다. 'baggage claim'이 위탁 수하물 수취 구역을 뜻해요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, where is the baggage claim?",
+              "ko": "실례지만, 수하물 찾는 곳이 어디예요?"
+            },
+            {
+              "who": "B",
+              "en": "Follow the signs downstairs to Carousel 3.",
+              "ko": "아래층 표지판을 따라 3번 수하물 벨트로 가시면 됩니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-15-what-gate",
       "date": "2026-12-15",
