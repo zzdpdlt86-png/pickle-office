@@ -92,6 +92,7 @@
   .goal .gnext{display:block;font-size:14.5px;font-weight:700;color:#1f2937;margin-top:8px;line-height:1.45;
     background:var(--soft);border-radius:10px;padding:9px 11px}
   .goal .gnext i{font-style:normal;font-size:12.5px;font-weight:800;color:var(--me);display:block;margin-bottom:2px;letter-spacing:.2px}
+  .goal .gnext .gclamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;display:-webkit-box}
   .goal .grow{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:13px;color:#475569;align-items:baseline}
   .goal .grow b{font-size:18px;font-weight:800;color:#0f172a;font-variant-numeric:tabular-nums;margin-right:1px}
   .goal .gbar{display:block;height:8px;border-radius:4px;background:#e6ebf3;margin-top:9px;overflow:hidden}
@@ -1694,7 +1695,7 @@
 
     var nextP = $('#goalPaperNext');
     if (rec) {
-      nextP.innerHTML = '<i>오늘 읽을 논문 · No.' + rec.n + ' ' + esc(rec.c) + '</i>' + esc(rec.tc || rec.t);
+      nextP.innerHTML = '<i>오늘 읽을 논문 · No.' + rec.n + ' ' + esc(rec.c) + '</i><span class="gclamp">' + esc(rec.tc || rec.t) + '</span>';
     } else if (KB.ready) {
       nextP.innerHTML = '<i>오늘 읽을 논문</i>지식베이스를 모두 읽었습니다 — 대단합니다!';
     } else if (KB.error) {
@@ -1718,7 +1719,7 @@
     var todaySent = ENG.ready ? (ENG.sentences.filter(function (s) { return s.date === t; })[0] || ENG.sentences[0]) : null;
     var nextE = $('#goalEngNext');
     if (todaySent) {
-      nextE.innerHTML = '<i>오늘의 문장 · ' + esc(todaySent.dateLabel) + '</i>' + esc(todaySent.phrase);
+      nextE.innerHTML = '<i>오늘의 문장 · ' + esc(todaySent.dateLabel) + '</i><span class="gclamp">' + esc(todaySent.phrase) + '</span>';
     } else if (ENG.error) {
       nextE.innerHTML = '<i>오늘의 문장</i>문장을 불러오지 못했습니다 — 눌러서 english.html 열기';
     } else {
