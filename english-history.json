@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 21:02 KST",
+  "updated_at": "2026-12-16 09:06 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 55,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "21:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "09:06 (12/16)",
+          "round": "2/2 복습"
         }
       ],
       "theme": "공항·탑승",
@@ -18,6 +22,7 @@
       "pron": "왓 게이트 이즈 잇",
       "meaning": "몇 번 게이트인가요?",
       "tip": "공항에서 탑승 게이트를 물어볼 때 가장 짧고 바로 통하는 표현입니다. 기차 플랫폼은 What platform is it?, 건물 층수는 What floor is it?으로 바꿔 쓰면 됩니다.",
+      "review": "어젯밤 보신 문장 한 번 더 입에 붙이기! 탑승권이나 전광판이 헷갈릴 때 바로 쓰기 좋아요.",
       "dialogs": [
         {
           "label": "짧은 대화",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "It's Gate 12, down the hall on the right.",
               "ko": "12번 게이트예요, 복도 끝 오른쪽에 있습니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "The board changed. What gate is it now?",
+              "ko": "전광판이 바뀌었네요. 지금 몇 번 게이트인가요?"
+            },
+            {
+              "who": "B",
+              "en": "They moved it to Gate 24.",
+              "ko": "24번 게이트로 옮겨졌어요."
             }
           ]
         }
