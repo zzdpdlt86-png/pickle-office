@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 15:05 KST",
+  "updated_at": "2026-12-16 17:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 57,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "15:05",
           "round": "1/2 신규"
+        },
+        {
+          "at": "17:05",
+          "round": "2/2 복습"
         }
       ],
       "theme": "카페·공항",
@@ -18,6 +22,7 @@
       "pron": "캔 아이 차지 마이 폰 히어",
       "meaning": "여기서 휴대폰 충전해도 될까요?",
       "tip": "카페·공항·식당에서 콘센트를 써도 되는지 물어볼 때 딱 맞는 문장입니다. 'charge'는 충전하다라는 뜻이에요.",
+      "review": "퇴근 무렵 한 번 더 복습! 노트북이면 my laptop, 보조배터리면 my power bank로 바꿔 말하면 됩니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Sure, there's an outlet right under the table.",
               "ko": "네, 테이블 바로 아래에 콘센트가 있어요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "My battery is at 5%. Can I charge my phone here?",
+              "ko": "배터리가 5% 남았어요. 여기서 휴대폰 충전해도 될까요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course, go right ahead.",
+              "ko": "물론이죠, 편하게 충전하세요."
             }
           ]
         }
