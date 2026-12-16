@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:05 KST",
+  "updated_at": "2026-12-16 13:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 56,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "11:05",
           "round": "1/2 신규"
+        },
+        {
+          "at": "13:05",
+          "round": "2/2 복습"
         }
       ],
       "theme": "공항·도착",
@@ -18,6 +22,7 @@
       "pron": "웨어 이즈 더 배기지 클레임",
       "meaning": "수하물 찾는 곳이 어디예요?",
       "tip": "비행기에서 내려 짐을 찾아야 할 때 꼭 쓰는 표현입니다. 'baggage claim'이 위탁 수하물 수취 구역을 뜻해요.",
+      "review": "점심시간 복습! 공항 도착 후 표지판이 안 보일 때 입에서 바로 나오도록 한 번 더 익혀 둡시다.",
       "dialogs": [
         {
           "label": "짧은 대화",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Follow the signs downstairs to Carousel 3.",
               "ko": "아래층 표지판을 따라 3번 수하물 벨트로 가시면 됩니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Where is the baggage claim for Flight 682?",
+              "ko": "682편 수하물 찾는 곳이 어디예요?"
+            },
+            {
+              "who": "B",
+              "en": "It's at Belt 5, right next to the exit.",
+              "ko": "출구 바로 옆 5번 벨트에 있어요."
             }
           ]
         }
