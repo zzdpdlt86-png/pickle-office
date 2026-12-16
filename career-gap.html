@@ -1340,6 +1340,13 @@
   var ENG_SENT_PER_POINT = 5;
 
   function paperItems() { return KB.items; }
+  function shortTitle(it) {
+    var base = String(it.tc || it.t || '');
+    var i = base.indexOf(' (');
+    if (i >= 12 && base.length - i > 30) base = base.slice(0, i);
+    if (base.length > 150) base = base.slice(0, 147) + '…';
+    return base;
+  }
   function paperByNo(n) {
     for (var i = 0; i < KB.items.length; i++) { if (KB.items[i].n === n) return KB.items[i]; }
     return null;
@@ -1704,7 +1711,7 @@
 
     var nextP = $('#goalPaperNext');
     if (rec) {
-      nextP.innerHTML = '<i>오늘 읽을 논문 · No.' + rec.n + ' ' + esc(rec.c) + '</i><span class="gclamp">' + esc(rec.tc || rec.t) + '</span>';
+      nextP.innerHTML = '<i>오늘 읽을 논문 · No.' + rec.n + ' ' + esc(rec.c) + '</i><span class="gclamp">' + esc(shortTitle(rec)) + '</span>';
     } else if (KB.ready) {
       nextP.innerHTML = '<i>오늘 읽을 논문</i>지식베이스를 모두 읽었습니다 — 대단합니다!';
     } else if (KB.error) {
@@ -1948,7 +1955,7 @@
       '<button class="khead" type="button" data-act="toggle" data-no="' + it.n + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
         '<span class="kno">No.' + it.n + '</span>' +
         '<span class="kcat ' + esc(it.c) + '">' + esc(it.c || '기타') + '</span>' +
-        '<span class="ktit">' + esc(it.tc || it.t) +
+        '<span class="ktit">' + esc(shortTitle(it)) +
           '<small>' + esc([it.mt, it.y].filter(Boolean).join(' · ')) + '</small></span>' +
         '<span class="kstate">' + (isRead ? '✓' : (open ? '▴' : '▾')) + '</span>' +
       '</button>' + body + '</div>';
