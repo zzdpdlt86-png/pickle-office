@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-16 13:05 KST",
+  "updated_at": "2026-12-16 15:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 56,
+  "count": 57,
   "sentences": [
+    {
+      "id": "2026-12-16-charge-phone",
+      "date": "2026-12-16",
+      "dateLabel": "12월 16일 (수)",
+      "slots": [
+        {
+          "at": "15:05",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "카페·공항",
+      "phrase": "Can I charge my phone here?",
+      "pron": "캔 아이 차지 마이 폰 히어",
+      "meaning": "여기서 휴대폰 충전해도 될까요?",
+      "tip": "카페·공항·식당에서 콘센트를 써도 되는지 물어볼 때 딱 맞는 문장입니다. 'charge'는 충전하다라는 뜻이에요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can I charge my phone here?",
+              "ko": "실례지만, 여기서 휴대폰 충전해도 될까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, there's an outlet right under the table.",
+              "ko": "네, 테이블 바로 아래에 콘센트가 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-16-baggage-claim",
       "date": "2026-12-16",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 13:05 KST",
+ "updated_at": "2026-12-16 15:05 KST",
  "kb": {
   "total": 181,
   "fcbga": 46,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "13:05",
-   "state": "완료 (2/2 복습)"
+   "at": "15:05",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "커리어 갭 보드",
@@ -40,7 +40,7 @@
   "owl": "지식베이스 181건 · 오늘 주제 후보는 레벨러 ML 스크리닝(BB12, No.176)과 Lam 알칼리 패시베이션 펄스 특허(No.179)",
   "fox": "12/12 브리핑 완료 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 & 삼성·SK 패키징 개편 정리!",
   "cat": "갑자일 수요일! 새 순환이 열리는 날—머리에 맴돌던 안건을 딱 한 줄로 정리해 밀면 길이 열려요",
-  "dog": "Where is the baggage claim? (2/2 복습)",
+  "dog": "Can I charge my phone here? (1/2 신규)",
   "squirrel": "이제는 실무 도구 제작 담당이에요. 다단 펄스 계산기·공정 분석기처럼 현장 계산을 대신하는 도구를 만들고, 만든 도구는 커리어 갭 보드의 AI 실무 무기로 연결합니다.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "커리어 · 기술 갭 보드 181건 반영 완료! 새로 들어온 BB12 레벨러(No.176)·IRDE(No.177)·Ni-W-Cu 구배 CTE(No.175)를 4개 기술 테마에 연결했어요."
@@ -72,12 +72,12 @@
    "nextTopic": "다음 주제 후보: 레벨러 ML 스크리닝 실무 적용, 방향족 스페이서 레벨러 vs JGB, TGV 올웨트 시드·배리어, 단일억제제 유동 창"
   },
   "dog": {
-   "asOf": "2026-12-16 13:05",
-   "phrase": "Where is the baggage claim?",
-   "pron": "웨어 이즈 더 배기지 클레임",
-   "meaning": "수하물 찾는 곳이 어디예요?",
-   "round": "2/2 복습",
-   "dialog": "A: Where is the baggage claim for Flight 682? / B: It's at Belt 5, right next to the exit.",
+   "asOf": "2026-12-16 15:05",
+   "phrase": "Can I charge my phone here?",
+   "pron": "캔 아이 차지 마이 폰 히어",
+   "meaning": "여기서 휴대폰 충전해도 될까요?",
+   "round": "1/2 신규",
+   "dialog": "A: Excuse me, can I charge my phone here? / B: Sure, there's an outlet right under the table.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
