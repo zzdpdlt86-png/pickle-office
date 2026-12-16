@@ -1865,10 +1865,14 @@
       var k = days[i];
       var pc = paperCountOn(k);
       var en = !!state.readEnglishDates[k];
+      var marks = '';
+      if (pc > 0) marks += '<b>논문 ' + pc + '</b>';
+      if (en) marks += '<b>영어 ✓</b>';
+      else if (pc > 0) marks += '영어 –';
       html += '<div class="pday' + ((pc > 0 || en) ? ' on' : '') + '" title="' + esc(k) + '">' +
         '<div class="wd">' + wdOf(k) + '</div>' +
         '<div class="dd">' + mdOf(k) + '</div>' +
-        '<div class="mm">' + (pc > 0 ? '<b>논문 ' + pc + '</b>' : '<b>–</b>') + (en ? '영어 ✓' : '영어 –') + '</div>' +
+        '<div class="mm">' + (marks || '<b>–</b>') + '</div>' +
       '</div>';
     }
     $('#prWeek').innerHTML = html;
@@ -2124,6 +2128,8 @@
       toast('오늘 영어 읽기 체크를 취소했습니다');
     } else {
       state.readEnglishDates[t] = true;
+      var s = todaySentence();
+      if (s && !state.readEnglishIds[s.id]) state.readEnglishIds[s.id] = t;
       toast('오늘 영어 읽기 완료! 🔥 ' + engStreak() + '일 연속');
     }
     save(true);
