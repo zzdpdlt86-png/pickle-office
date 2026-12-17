@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 11:05 KST",
+ "updated_at": "2026-12-17 13:05 KST",
  "kb": {
   "total": 191,
   "fcbga": 47,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "11:05",
-   "state": "완료 (2/2 복습)"
+   "at": "13:05",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 191건 · 오늘 주제 후보는 억제제 단일계 TSV 상향충진(No.184)과 Cu pillar 레벨러 농도-TIR 3구간(No.187)",
   "fox": "12/12 브리핑 완료 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 & 삼성·SK 패키징 개편 정리!",
   "cat": "을축일 목요일! 생각과 근거가 차분히 정리되는 날—말만 한 박자 부드럽게 건네면 흐름이 편해져요",
-  "dog": "Can I check in early? (2/2 복습)",
+  "dog": "Where can I find a pharmacy? (1/2 신규)",
   "squirrel": "매일 밤 8시 AI 트렌드 & 1인기업 운영 사례 조사 담당! 오늘 저녁 첫 리포트부터 채워 둘게요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "커리어 · 기술 갭 보드 191건 반영 완료! 새로 들어온 단일억제제 TSV(No.184)·Cu pillar TIR(No.187)·시드 산화 개구부 유지(No.188)를 기술 테마에 연결했어요."
@@ -77,12 +77,12 @@
    "nextTopic": "다음 주제 후보: 단일억제제 bath 전환 리스크, 바이폴라 펄스 역전하 배분 실무, Cu pillar TIR vs 레벨러 농도, 시드 개질(산화·배향·젖음성) 3법"
   },
   "dog": {
-   "asOf": "2026-12-17 11:05",
-   "phrase": "Can I check in early?",
-   "pron": "캔 아이 첵 인 얼리",
-   "meaning": "일찍 체크인할 수 있나요?",
-   "round": "2/2 복습",
-   "dialog": "A: Excuse me, can I check in early today? / B: Sure, give me a moment to look up your booking.",
+   "asOf": "2026-12-17 13:05",
+   "phrase": "Where can I find a pharmacy?",
+   "pron": "웨어 캔 아이 파인드 어 파머시",
+   "meaning": "약국은 어디에 있나요?",
+   "round": "1/2 신규",
+   "dialog": "A: Excuse me, where can I find a pharmacy? / B: There's one right across the street.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
