@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:05 KST",
+  "updated_at": "2026-12-17 11:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 59,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "09:05",
           "round": "1/2 신규"
+        },
+        {
+          "at": "11:05",
+          "round": "2/2 복습"
         }
       ],
       "theme": "호텔·숙소",
@@ -18,6 +22,7 @@
       "pron": "캔 아이 첵 인 얼리",
       "meaning": "일찍 체크인할 수 있나요?",
       "tip": "호텔에 체크인 시간보다 일찍 도착했을 때 방이 준비됐는지 가볍게 물어보는 표현입니다. 반대로 늦은 체크아웃은 Can I check out late?라고 하면 됩니다.",
+      "review": "오늘의 복습! 앞뒤에 Hi나 Excuse me만 붙여도 호텔 프런트에서 훨씬 자연스럽게 들립니다.",
       "dialogs": [
         {
           "label": "짧은 대화",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Let me check. Yes, your room is ready!",
               "ko": "확인해 볼게요. 네, 방이 준비되어 있어요!"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can I check in early today?",
+              "ko": "실례지만, 오늘 일찍 체크인할 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, give me a moment to look up your booking.",
+              "ko": "물론이죠, 예약 내역 잠시만 확인해 드릴게요."
             }
           ]
         }
