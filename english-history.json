@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-17 19:05 KST",
+  "updated_at": "2026-12-17 21:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 61,
+  "count": 62,
   "sentences": [
+    {
+      "id": "2026-12-17-recommend-restaurant",
+      "date": "2026-12-17",
+      "dateLabel": "12월 17일 (목)",
+      "slots": [
+        {
+          "at": "21:05",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·추천",
+      "phrase": "Can you recommend a good restaurant?",
+      "pron": "캔 유 레커멘드 어 굿 레스토랑",
+      "meaning": "좋은 식당 하나 추천해 주실 수 있나요?",
+      "tip": "호텔 프런트나 현지인에게 맛집을 물어볼 때 쓰는 가장 기본적인 문장입니다. 뒤에 near here(이 근처에)을 붙이면 더 자연스럽습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can you recommend a good restaurant near here?",
+              "ko": "이 근처에 좋은 식당 하나 추천해 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure! There's a great local place just two minutes away.",
+              "ko": "물론이죠! 걸어서 2분 거리에 괜찮은 현지 식당이 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-17-pay-separately",
       "date": "2026-12-17",
