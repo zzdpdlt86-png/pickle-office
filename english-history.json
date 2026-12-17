@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 17:05 KST",
+  "updated_at": "2026-12-17 19:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 61,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "17:05",
           "round": "1/2 신규"
+        },
+        {
+          "at": "19:05",
+          "round": "2/2 복습"
         }
       ],
       "theme": "계산·결제",
@@ -18,6 +22,7 @@
       "pron": "캔 위 페이 세퍼럿리",
       "meaning": "따로 계산해도 될까요?",
       "tip": "동료나 친구와 식사·커피 계산할 때 더치페이를 요청하는 가장 깔끔한 표현입니다. 한 번에 같이 계산할 때는 Can we pay together?라고 하면 됩니다.",
+      "review": "오늘의 복습! 식당에서 점원이 'Together or separately?'(같이 내실래요, 따로 내실래요?)라고 먼저 물어보는 경우도 많으니 꼭 귀에 익혀 두세요.",
       "dialogs": [
         {
           "label": "짧은 대화",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Of course! Who had the Americano?",
               "ko": "물론이죠! 아메리카노 드신 분이 누구신가요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "We're ready for the check. Can we pay separately?",
+              "ko": "계산하려고요. 따로 계산해도 될까요?"
+            },
+            {
+              "who": "B",
+              "en": "No problem, I'll split the bill for you.",
+              "ko": "네, 영수증 나눠서 결제해 드릴게요."
             }
           ]
         }
