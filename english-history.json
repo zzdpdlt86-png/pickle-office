@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-16 21:05 KST",
+  "updated_at": "2026-12-17 09:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 58,
+  "count": 59,
   "sentences": [
+    {
+      "id": "2026-12-17-check-in-early",
+      "date": "2026-12-17",
+      "dateLabel": "12월 17일 (목)",
+      "slots": [
+        {
+          "at": "09:05",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·숙소",
+      "phrase": "Can I check in early?",
+      "pron": "캔 아이 첵 인 얼리",
+      "meaning": "일찍 체크인할 수 있나요?",
+      "tip": "호텔에 체크인 시간보다 일찍 도착했을 때 방이 준비됐는지 가볍게 물어보는 표현입니다. 반대로 늦은 체크아웃은 Can I check out late?라고 하면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Hi, I'm a bit early. Can I check in early?",
+              "ko": "안녕하세요, 조금 일찍 왔는데 일찍 체크인할 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Let me check. Yes, your room is ready!",
+              "ko": "확인해 볼게요. 네, 방이 준비되어 있어요!"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-16-some-napkins",
       "date": "2026-12-16",
