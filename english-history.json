@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-17 11:05 KST",
+  "updated_at": "2026-12-17 13:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 59,
+  "count": 60,
   "sentences": [
+    {
+      "id": "2026-12-17-find-pharmacy",
+      "date": "2026-12-17",
+      "dateLabel": "12월 17일 (목)",
+      "slots": [
+        {
+          "at": "13:05",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "길찾기·편의",
+      "phrase": "Where can I find a pharmacy?",
+      "pron": "웨어 캔 아이 파인드 어 파머시",
+      "meaning": "약국은 어디에 있나요?",
+      "tip": "해외에서 갑자기 약이 필요할 때 가장 먼저 쓰기 좋은 문장입니다. pharmacy 대신 convenience store나 ATM을 넣어도 바로 통합니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, where can I find a pharmacy?",
+              "ko": "실례지만, 약국은 어디에 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "There's one right across the street.",
+              "ko": "길 건너편에 바로 하나 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-17-check-in-early",
       "date": "2026-12-17",
