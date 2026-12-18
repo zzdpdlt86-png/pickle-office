@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 15:02 KST",
+  "updated_at": "2026-12-18 17:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 64,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "15:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "17:02",
+          "round": "2/2 복습"
         }
       ],
       "theme": "이동·교통",
@@ -31,6 +35,21 @@
               "who": "B",
               "en": "Of course. Where are you heading?",
               "ko": "물론이죠. 어디로 가시나요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Could you call a taxi for me? I need to go to the airport.",
+              "ko": "택시 좀 불러 주시겠어요? 공항에 가야 해서요."
+            },
+            {
+              "who": "B",
+              "en": "Sure, it'll be here in about five minutes.",
+              "ko": "네, 5분 정도 뒤에 도착할 거예요."
             }
           ]
         }
