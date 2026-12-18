@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-18 09:02 KST",
+  "updated_at": "2026-12-18 11:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 62,
+  "count": 63,
   "sentences": [
+    {
+      "id": "2026-12-18-check-out",
+      "date": "2026-12-18",
+      "dateLabel": "12월 18일 (금)",
+      "slots": [
+        {
+          "at": "11:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·숙소",
+      "phrase": "I'd like to check out.",
+      "pron": "아이드 라이크 투 체크 아웃",
+      "meaning": "체크아웃하고 싶습니다.",
+      "tip": "호텔 프런트에서 객실 키를 반납하며 체크아웃할 때 쓰는 가장 깔끔한 표현입니다. 'We'd like to check out.'(저희 체크아웃하려고요)로도 쓸 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Good morning. I'd like to check out, please.",
+              "ko": "좋은 아침입니다. 체크아웃하고 싶습니다."
+            },
+            {
+              "who": "B",
+              "en": "Certainly. May I have your room number and key?",
+              "ko": "네, 알겠습니다. 객실 번호와 키를 주시겠어요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-17-recommend-restaurant",
       "date": "2026-12-17",
