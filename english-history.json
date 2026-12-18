@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-18 13:02 KST",
+  "updated_at": "2026-12-18 15:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 63,
+  "count": 64,
   "sentences": [
+    {
+      "id": "2026-12-18-call-a-taxi",
+      "date": "2026-12-18",
+      "dateLabel": "12월 18일 (금)",
+      "slots": [
+        {
+          "at": "15:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "이동·교통",
+      "phrase": "Could you call a taxi for me?",
+      "pron": "쿠쥬 콜 어 택시 포 미",
+      "meaning": "택시 좀 불러 주시겠어요?",
+      "tip": "호텔 프런트나 식당 직원에게 택시를 요청할 때 쓰는 표현입니다. 'for us'(저희를 위해)로 바꾸면 가족이나 일행과 함께 탈 때 자연스럽게 쓸 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me. Could you call a taxi for me?",
+              "ko": "실례합니다. 택시 좀 불러 주시겠어요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course. Where are you heading?",
+              "ko": "물론이죠. 어디로 가시나요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-18-check-out",
       "date": "2026-12-18",
