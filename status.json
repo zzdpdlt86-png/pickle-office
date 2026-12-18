@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 21:02 KST",
+ "updated_at": "2026-12-18 21:03 KST",
  "kb": {
   "total": 203,
   "fcbga": 47,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "19:02",
-   "state": "완료 (1/2 신규)"
+   "at": "21:03",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 203건 · 오늘 주제 후보는 촉진-레벨러 전위창을 분리한 변형 펄스로 AR 10:1 TGV를 3시간에 채운 사례(No.199)와 양극 독립 순환으로 촉진제 산화를 끊는 설비(No.197)",
   "fox": "12/12 브리핑 완료 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 & 삼성·SK 패키징 개편 정리!",
   "cat": "병인일 금요일! 추진력과 아이디어가 또렷하게 살아나는 날—오늘 하나만 깔끔히 마무리해도 한 주가 든든해져요",
-  "dog": "Where is the elevator? (1/2 신규)",
+  "dog": "Where is the elevator? (2/2 복습)",
   "squirrel": "오늘 리포트 완료! 바이브코딩 앱 검증 매출 중앙값은 월 $1,872로 현실은 냉정하지만, 삼성전자 엔지니어 출신 창업자처럼 '재료·초안은 AI, 판단·본문은 내 손' 선을 긋고 운영 시간을 하루 10분~1시간으로 줄이는 방식이 눈에 띄어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "커리어 · 기술 갭 보드 203건 반영 완료! 오늘 들어온 전위창 분리 펄스 TGV 3시간 충진(No.199)·양극 독립 순환(No.197)·BPA-21 억제제(No.198)를 기술 테마에 연결했어요."
@@ -77,12 +77,12 @@
    "nextTopic": "다음 주제 후보: 촉진-레벨러 전위창 분리 폭 측정법, 양극 순환 도입 시 전압 손실, 폴리에테르 억제제 TP vs 과도금 비용, Cu-Sn 잔류 Sn과 EM 신뢰성"
   },
   "dog": {
-   "asOf": "2026-12-18 19:02",
+   "asOf": "2026-12-18 21:03",
    "phrase": "Where is the elevator?",
    "pron": "웨어 이즈 디 엘리베이터",
    "meaning": "엘리베이터가 어디에 있나요?",
-   "round": "1/2 신규",
-   "dialog": "A: Excuse me. Where is the elevator? / B: Go straight and turn left. It's next to the front desk.",
+   "round": "2/2 복습",
+   "dialog": "A: Excuse me, where is the elevator? I have a stroller. / B: It's right behind the escalator on your left.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
