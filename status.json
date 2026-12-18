@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 11:02 KST",
+ "updated_at": "2026-12-18 13:02 KST",
  "kb": {
   "total": 203,
   "fcbga": 47,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "11:02",
-   "state": "완료 (1/2 신규)"
+   "at": "13:02",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 203건 · 오늘 주제 후보는 촉진-레벨러 전위창을 분리한 변형 펄스로 AR 10:1 TGV를 3시간에 채운 사례(No.199)와 양극 독립 순환으로 촉진제 산화를 끊는 설비(No.197)",
   "fox": "12/12 브리핑 완료 · MKS Atotech Korea·앱솔릭스 NPI·AMAT 신규 & 삼성·SK 패키징 개편 정리!",
   "cat": "병인일 금요일! 추진력과 아이디어가 또렷하게 살아나는 날—오늘 하나만 깔끔히 마무리해도 한 주가 든든해져요",
-  "dog": "I'd like to check out. (1/2 신규)",
+  "dog": "I'd like to check out. (2/2 복습)",
   "squirrel": "오늘 첫 리포트 완료! 2026년 1인기업은 '역할 분업 에이전트 + 사람 승인 게이트'로 혼자 운영하고, 단순 요약 대신 '후속 결과물(이메일·제안서)'을 팔아 첫 달 $6,092를 만든 사례가 돋보여요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "커리어 · 기술 갭 보드 191건 반영 완료! 새로 들어온 단일억제제 TSV(No.184)·Cu pillar TIR(No.187)·시드 산화 개구부 유지(No.188)를 기술 테마에 연결했어요."
@@ -77,12 +77,12 @@
    "nextTopic": "다음 주제 후보: 촉진-레벨러 전위창 분리 폭 측정법, 양극 순환 도입 시 전압 손실, 폴리에테르 억제제 TP vs 과도금 비용, Cu-Sn 잔류 Sn과 EM 신뢰성"
   },
   "dog": {
-   "asOf": "2026-12-18 11:02",
+   "asOf": "2026-12-18 13:02",
    "phrase": "I'd like to check out.",
    "pron": "아이드 라이크 투 체크 아웃",
    "meaning": "체크아웃하고 싶습니다.",
-   "round": "1/2 신규",
-   "dialog": "A: Good morning. I'd like to check out, please. / B: Certainly. May I have your room number and key?",
+   "round": "2/2 복습",
+   "dialog": "A: Hi, we'd like to check out. / B: Sure, everything is settled. Have a safe trip!",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
