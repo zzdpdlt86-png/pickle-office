@@ -92,7 +92,7 @@
   .chip .dot{width:10px; height:10px; border-radius:50%; background:#8fae7a; box-shadow:0 0 0 1.5px #00000022 inset}
   /* 업무 지시: 상태 바 버튼 + 모달 */
   .taskBtn{
-    flex:0 0 auto; display:inline-flex; align-items:center; gap:6px; height:42px; padding:0 14px;
+    flex:0 0 auto; display:inline-flex; align-items:center; gap:6px; height:44px; padding:0 14px;
     border-radius:12px; background:var(--sky); color:#0f2c3a; font-size:16.5px; font-weight:800; letter-spacing:-.03em;
     white-space:nowrap; box-shadow:0 1px 0 #4b8dae, inset 0 1px 0 #ffffff55;
   }
@@ -742,10 +742,15 @@ function createApp(opts) {
 
     // 벽면 소품
     const wk = 0.55 + 0.45 * U;
-    L.window = { x: 58, y: Math.round(wallY * 0.12), w: Math.round((portrait ? 300 : 260) * wk), h: Math.round(wallY * 0.62) };
-    L.board = { x: Math.round(portrait ? 432 : 380), y: Math.round(wallY * 0.10), w: Math.round((portrait ? 384 : 300) * (portrait ? 1 : 0.86)), h: Math.round(wallY * 0.68) };
-    L.clock = { x: 898, y: Math.round(wallY * 0.30), r: Math.round(wallY * 0.105) };
-    L.shelf = { x: 838, y: Math.round(wallY * 0.56), w: 128, h: Math.round(wallY * 0.26) };
+    L.window = { x: 58, y: Math.round(wallY * 0.12), w: Math.round((portrait ? 250 : 260) * wk), h: Math.round(wallY * 0.62) };
+    // 화이트보드(현황판): 폰에서 글자가 읽히도록 보드·자리를 키우고 창/시계/책장을 옆으로 비켰다
+    L.board = portrait
+      ? { x: 348, y: Math.round(wallY * 0.075), w: 524, h: Math.round(wallY * 0.80) }
+      : { x: 380, y: Math.round(wallY * 0.07), w: Math.round(300 * 0.86), h: Math.round(wallY * 0.80) };
+    L.clock = { x: portrait ? 932 : 898, y: Math.round(wallY * 0.30), r: Math.round(wallY * (portrait ? 0.10 : 0.105)) };
+    L.shelf = portrait
+      ? { x: 880, y: Math.round(wallY * 0.56), w: 112, h: Math.round(wallY * 0.26) }
+      : { x: 838, y: Math.round(wallY * 0.56), w: 128, h: Math.round(wallY * 0.26) };
 
     // 커피 코너
     if (portrait) {
@@ -1564,81 +1569,89 @@ function createApp(opts) {
     circ(g, px, py - 32 * U, 8 * U); g.fill();
   }
 
+  /* 화이트보드(현황판) 기준: 보드 폭 520 설계단위 → 폰 390px 에서 글자 15~19 CSS px.
+     화면 비율에 따라 full(세로 폰) / compact(데스크톱·태블릿) / mini(가로 폰) 3단계로 행을 구성한다. */
+  function boardMetrics(b) {
+    const s = b.w / 520;
+    const dh = b.h / s;
+    const tier = dh >= 280 ? 'full' : dh >= 190 ? 'compact' : 'mini';
+    const titleY = b.y + b.h * (tier === 'full' ? 0.11 : tier === 'compact' ? 0.17 : 0.26);
+    return { s: s, dh: dh, tier: tier, titleY: titleY };
+  }
+
   function drawWhiteboard(g) {
     const L = app.L, b = L.board, U = L.U;
     g.fillStyle = '#cfd8dc';
     rr(g, b.x - 8 * U, b.y - 8 * U, b.w + 16 * U, b.h + 16 * U, 10 * U); g.fill();
     g.fillStyle = '#fdfcf7';
     rr(g, b.x, b.y, b.w, b.h, 6 * U); g.fill();
-    // 글자는 기존 대비 1.5배. 넘칠 수 있는 요소는 실제 폭을 재서 배치한다.
-    const s = b.w / 384;
+
+    const m = boardMetrics(b), s = m.s;
     const F = 'system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
     const mw = (t, size, weight) => { g.font = weight + ' ' + size + 'px ' + F; return g.measureText(t).width; };
-    // 상단 제목
-    txt(g, 'PICKLE LAB · 주간 안건', b.x + b.w * 0.5, b.y + b.h * 0.16, 30 * U * s, '#7a6a55', 'center', 800);
-    // 기술 칩: 글자 폭에 맞춰 칩을 넓히고 왼쪽부터 차곡차곡(오른쪽 포스트잇 열을 피한다)
-    const chips = [['FCBGA', '#e07a5f'], ['TGV', '#4f9bb5'], ['RDL', '#8fb08a'], ['AI', '#b48bd0']];
-    let cfs = 21.75 * U * s;
-    const cwPad = 14 * U * s, cGap = 8 * U * s, chh = 39 * U * s;
-    const cwArr = () => chips.map(([label]) => mw(label, cfs, 800) + cwPad);
-    let cws = cwArr();
-    let cTotal = cws.reduce((a, v) => a + v, 0) + cGap * (chips.length - 1);
-    if (cTotal > b.w * 0.66) {
-      cfs *= (b.w * 0.66) / cTotal;
-      cws = cwArr();
-      cTotal = cws.reduce((a, v) => a + v, 0) + cGap * (chips.length - 1);
-    }
-    let cx = b.x + b.w * 0.07;
-    const cy = b.y + b.h * 0.34;
-    chips.forEach(([label, col], i) => {
-      const cw = cws[i];
-      g.fillStyle = col; g.globalAlpha = 0.18;
-      rr(g, cx, cy - chh / 2, cw, chh, 8 * U * s); g.fill();
-      g.globalAlpha = 1;
-      g.strokeStyle = col; g.lineWidth = 2.4 * U * s;
-      rr(g, cx, cy - chh / 2, cw, chh, 8 * U * s); g.stroke();
-      txt(g, label, cx + cw / 2, cy + 1.5 * U * s, cfs, shade(col, -0.28), 'center', 800);
-      cx += cw + cGap;
-    });
-    // 도표: 상자 폭도 글자에 맞춘다(오른쪽 포스트잇 열을 비워 둔다)
-    const by = b.y + b.h * 0.62;
-    const boxes = ['via fill', '첨가제', '수율 ↑'];
-    const bfs = 19.5 * U * s, bh = 45 * U * s, bGap = 14 * U * s, bPad = 18 * U * s;
-    const bws = boxes.map((t) => mw(t, bfs, 700) + bPad);
-    const bTotal = bws.reduce((a, v) => a + v, 0) + bGap * 2;
-    let bx = b.x + b.w * 0.08;
-    for (let i = 0; i < 3; i++) {
-      const bw = bws[i];
-      g.fillStyle = i === 2 ? '#e9f2e4' : '#f1eee6';
-      rr(g, bx, by - bh / 2, bw, bh, 7 * U * s); g.fill();
-      g.strokeStyle = '#c7bda8'; g.lineWidth = 2 * U * s;
-      rr(g, bx, by - bh / 2, bw, bh, 7 * U * s); g.stroke();
-      txt(g, boxes[i], bx + bw / 2, by + 1.5 * U * s, bfs, '#6b5c47', 'center', 700);
-      if (i < 2) {
-        g.strokeStyle = '#a89a80'; g.lineWidth = 2.2 * U * s;
-        g.beginPath();
-        g.moveTo(bx + bw + 3 * U * s, by); g.lineTo(bx + bw + 15 * U * s, by); g.stroke();
-        g.beginPath();
-        g.moveTo(bx + bw + 15 * U * s, by); g.lineTo(bx + bw + 9 * U * s, by - 5 * U * s); g.stroke();
+    const cx = b.x + b.w * 0.5;
+    const k = LIVE.kb;
+
+    // 1) 제목 (오른쪽 끝 상태 배지는 paintActors 가 같은 높이에 그린다)
+    txt(g, 'PICKLE LAB', b.x + 28 * s, m.titleY, 42 * s, '#5d4d3a', 'start', 800);
+
+    // 2) 지식베이스 총 건수 (status.json 값)
+    const kbY = b.y + b.h * (m.tier === 'full' ? 0.315 : m.tier === 'compact' ? 0.44 : 0.70);
+    txt(g, kbLine(), cx, kbY, 46 * s, '#372d21', 'center', 800);
+
+    if (m.tier === 'full') {
+      // 3) 카테고리별 건수 칩 2×2
+      const chipRows = [
+        [['FCBGA ' + k.fcbga, '#e07a5f'], ['TGV ' + k.tgv, '#4f9bb5']],
+        [['RDL ' + k.rdl, '#8fb08a'], ['공통 ' + k.common, '#b48bd0']],
+      ];
+      const cfs = 38 * s, chh = 50 * s, cpad = 14 * s, cgap = 10 * s;
+      chipRows.forEach((row, ri) => {
+        const ws = row.map((r) => mw(r[0], cfs, 800) + cpad * 2);
+        const total = ws.reduce((a, v) => a + v, 0) + cgap * (row.length - 1);
+        let x = cx - total / 2;
+        const cy = b.y + b.h * (ri === 0 ? 0.525 : 0.71);
+        row.forEach((r, i) => {
+          const w = ws[i], col = r[1];
+          g.fillStyle = col; g.globalAlpha = 0.20;
+          rr(g, x, cy - chh / 2, w, chh, 12 * s); g.fill();
+          g.globalAlpha = 1;
+          g.strokeStyle = col; g.lineWidth = 2.6 * s;
+          rr(g, x, cy - chh / 2, w, chh, 12 * s); g.stroke();
+          txt(g, r[0], x + w / 2, cy + 1.5 * s, cfs, shade(col, -0.42), 'center', 800);
+          x += w + cgap;
+        });
+      });
+      // 4) 공정 흐름: via fill → 첨가제 → 수율 ↑
+      const by = b.y + b.h * 0.90;
+      const boxes = ['via fill', '첨가제', '수율 ↑'];
+      const bfs = 38 * s, bh = 46 * s, bGap = 26 * s, bPad = 18 * s;
+      const bws = boxes.map((t) => mw(t, bfs, 700) + bPad);
+      const bTotal = bws.reduce((a, v) => a + v, 0) + bGap * 2;
+      let bx = cx - bTotal / 2;
+      for (let i = 0; i < 3; i++) {
+        const bw = bws[i];
+        g.fillStyle = i === 2 ? '#e9f2e4' : '#f1eee6';
+        rr(g, bx, by - bh / 2, bw, bh, 10 * s); g.fill();
+        g.strokeStyle = '#c7bda8'; g.lineWidth = 2 * s;
+        rr(g, bx, by - bh / 2, bw, bh, 10 * s); g.stroke();
+        txt(g, boxes[i], bx + bw / 2, by + 1.5 * s, bfs, '#5a4d3a', 'center', 700);
+        if (i < 2) {
+          const ax = bx + bw + bGap * 0.2, ae = bx + bw + bGap * 0.8;
+          g.strokeStyle = '#a89a80'; g.lineWidth = 2.6 * s;
+          g.beginPath(); g.moveTo(ax, by); g.lineTo(ae, by); g.stroke();
+          g.beginPath(); g.moveTo(ae, by); g.lineTo(ae - 7 * s, by - 6 * s); g.stroke();
+          g.beginPath(); g.moveTo(ae, by); g.lineTo(ae - 7 * s, by + 6 * s); g.stroke();
+        }
+        bx += bw + bGap;
       }
-      bx += bw + bGap;
+    } else if (m.tier === 'compact') {
+      // 높이가 좁을 때(데스크톱·태블릿): 카테고리 건수 두 줄
+      const fs = 34 * s;
+      txt(g, 'FCBGA ' + k.fcbga + ' · TGV ' + k.tgv, cx, b.y + b.h * 0.66, fs, '#4a3f31', 'center', 800);
+      txt(g, 'RDL ' + k.rdl + ' · 공통 ' + k.common, cx, b.y + b.h * 0.86, fs, '#4a3f31', 'center', 800);
     }
-    // 포스트잇 (오른쪽 세로 열)
-    const notes = [['Cu', '#ffe89a'], ['파형', '#ffc9c9'], ['수율', '#c8e6c9']];
-    notes.forEach(([label, col], i) => {
-      const nw = 46 * U * s, nh = 40 * U * s;
-      const nx = b.x + b.w * 0.88, ny = b.y + b.h * (0.42 + i * 0.195);
-      g.save(); g.translate(nx, ny); g.rotate((i - 1) * 0.05);
-      g.fillStyle = col; rr(g, -nw / 2, -nh / 2, nw, nh, 3 * U * s); g.fill();
-      g.fillStyle = 'rgba(0,0,0,0.06)'; g.fillRect(-nw / 2, -nh / 2, nw, 4 * U * s);
-      txt(g, label, 0, 2.5 * U * s, 17.25 * U * s, '#6b5c47', 'center', 700);
-      g.restore();
-    });
-    // 지식베이스 카운터 (status.json 값)
-    if (b.w > 330) {
-      txt(g, kbLine(), b.x + b.w * 0.10, b.y + b.h * 0.855, 18 * U * s, '#9a8b74', 'start', 700);
-      txt(g, kbBits(), b.x + b.w * 0.10, b.y + b.h * 0.945, 14.7 * U * s, '#b3a48b', 'start', 700);
-    }
+
     // 마커 트레이
     g.fillStyle = '#b6c0c4';
     rr(g, b.x + b.w * 0.06, b.y + b.h + 2 * U, b.w * 0.22, 8 * U, 4 * U); g.fill();
@@ -1938,11 +1951,14 @@ function createApp(opts) {
       for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(-18 * U, -6 * U + i * 6 * U); g.lineTo(16 * U, -6 * U + i * 6 * U); g.stroke(); }
       g.restore();
     } else if (kind === 'name') {
+      // 이름표: 폰에서도 읽히게 글자와 판을 함께 키운다
+      const wp = W / Math.max(200, app.cssW);
       const y2 = d.y + d.h * 0.52;
-      g.fillStyle = '#b98a5e'; rr(g, x - 40 * U, y2 - 13 * U, 80 * U, 26 * U, 4 * U); g.fill();
-      g.fillStyle = '#e8cba2'; rr(g, x - 36 * U, y2 - 10 * U, 72 * U, 20 * U, 3 * U); g.fill();
-      txt(g, '류형섭', x - 6 * U, y2 + 1.5 * U, 15 * U, '#6b4a26', 'center', 800);
-      txt(g, 'ㅎ', x + 28 * U, y2 + 1.5 * U, 12 * U, '#2f7f8f', 'center', 800);
+      const nfs = Math.max(15 * U, 13 * wp);
+      const pw = nfs * 4.0, ph = nfs * 1.45;
+      g.fillStyle = '#b98a5e'; rr(g, x - pw / 2 - 4 * U, y2 - ph / 2 - 3 * U, pw + 8 * U, ph + 6 * U, 4 * U); g.fill();
+      g.fillStyle = '#e8cba2'; rr(g, x - pw / 2, y2 - ph / 2, pw, ph, 3 * U); g.fill();
+      txt(g, '류형섭', x, y2 + 0.5 * U, nfs, '#5b3f20', 'center', 800);
     }
   }
 
@@ -1986,9 +2002,10 @@ function createApp(opts) {
     rr(g, c.x + c.w * 0.80, my - 32 * U, 20 * U, 32 * U, 6 * U); g.fill();
     g.fillStyle = '#c98b5e';
     rr(g, c.x + c.w * 0.81, my - 20 * U, 18 * U, 18 * U, 5 * U); g.fill();
-    // 사인
-    txt(g, 'COFFEE', c.x + c.w * 0.5, c.y + c.h * 0.62, 20 * U, '#7a5a38', 'center', 800);
-    txt(g, '형섭님 ☕', c.x + c.w * 0.5, c.y + c.h * 0.81, 14 * U, '#8c6f4c', 'center', 700);
+    // 사인 (폰에서도 읽히게 CSS 픽셀 기준 최소 크기를 보장)
+    const wpC = W / Math.max(200, app.cssW);
+    txt(g, 'COFFEE', c.x + c.w * 0.5, c.y + c.h * 0.56, Math.max(20 * U, 15 * wpC), '#6b4d2e', 'center', 800);
+    txt(g, '형섭님 ☕', c.x + c.w * 0.5, c.y + c.h * 0.84, Math.max(14 * U, 13.5 * wpC), '#7a5c3b', 'center', 700);
     // 머그 몇 개
     g.fillStyle = '#fffaf0'; rr(g, c.x + c.w * 0.14, my - 26 * U, 14 * U, 15 * U, 3 * U); g.fill();
     g.fillStyle = '#8fb08a'; rr(g, c.x + c.w * 0.20, my - 26 * U, 14 * U, 15 * U, 3 * U); g.fill();
@@ -2642,15 +2659,16 @@ function createApp(opts) {
   function paintActors(g) {
     const L = app.L;
 
-    // 화이트보드 상태 배지
+    // 화이트보드 상태 배지 (제목 줄 오른쪽 끝 · 글자 폭에 맞춘 크기)
     const b = L.board;
+    const bm = boardMetrics(b);
+    const bs = bm.s;
     const badge = app.mode === 'meeting' ? ['회의 중', '#d9534f'] : app.mode === 'tea' ? ['티타임', '#d99a4e'] : ['자유 업무', '#5f9e6a'];
-    const bs = b.w / 384;
-    const bw = 92 * bs, bh = 26 * bs;
-    const bx = b.x + b.w - bw - 10, by = b.y + 2;
-    g.fillStyle = '#fffdf6'; rr(g, bx, by, bw, bh, 4 * bs); g.fill();
-    g.fillStyle = badge[1]; rr(g, bx + 4 * bs, by + 4 * bs, bw - 8 * bs, bh - 8 * bs, 3 * bs); g.fill();
-    g.font = '800 ' + (18.75 * bs) + 'px system-ui,sans-serif';
+    g.font = '800 ' + (38 * bs) + 'px system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+    const bw = g.measureText(badge[0]).width + 30 * bs, bh = 46 * bs;
+    const bx = b.x + b.w - bw - 16 * bs, by = bm.titleY - bh / 2;
+    g.fillStyle = '#fffdf6'; rr(g, bx - 2 * bs, by - 2 * bs, bw + 4 * bs, bh + 4 * bs, 9 * bs); g.fill();
+    g.fillStyle = badge[1]; rr(g, bx, by, bw, bh, 8 * bs); g.fill();
     g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
     g.fillText(badge[0], bx + bw / 2, by + bh / 2 + 0.5);
 
@@ -2820,7 +2838,7 @@ function createApp(opts) {
     if (inRect(wx, wy, L.board, 10)) {
       const owl = byId(app.chars, 'owl');
       app.selected = owl;
-      say(owl, pick(['화이트보드: FCBGA · TGV · RDL · AI 정리했어요!', '이번 주 안건은 여기 모아 뒀습니다.', '포스트잇은 형섭님 아이디어예요 ㅎ']), 4);
+      say(owl, pick(['화이트보드: 지식베이스 ' + LIVE.kb.total + '건, FCBGA · TGV · RDL · 공통 정리했어요!', '이번 주 현황판은 여기 모아 뒀습니다.', '보드 숫자는 status.json 최신값이에요 ㅎ']), 4);
       burst(L.board.x + L.board.w / 2, L.board.y + L.board.h / 2, 'spark');
       if (app.ui) updateUI(true);
       return 'board';
@@ -3561,8 +3579,11 @@ function initDetailModal(api, taskApi) {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && modal.classList.contains('show')) close();
   });
-  /* status.json 을 새로 읽으면 열려 있는 카드도 바로 갱신한다 */
-  LIVE.onUpdate = function () { if (cur) render(); };
+  /* status.json 을 새로 읽으면 열려 있는 카드와 화이트보드(현황판)도 바로 갱신한다 */
+  LIVE.onUpdate = function () {
+    if (cur) render();
+    try { if (api && api.rebuildBG) api.rebuildBG(); } catch (e) { reportError('status-bg', e); }
+  };
 
   return { open: open, close: close, isOpen: function () { return modal.classList.contains('show'); } };
 }
