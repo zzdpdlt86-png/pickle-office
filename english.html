@@ -25,7 +25,7 @@
     background:linear-gradient(180deg,var(--bg1) 0%, #221810 38%, var(--bg2) 100%) fixed;
     color:var(--cream);
     font-family:Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",system-ui,sans-serif;
-    letter-spacing:-.01em;
+    letter-spacing:-.01em; font-size:17.5px;
     overscroll-behavior-y:contain;
   }
   a{color:inherit}
@@ -47,11 +47,11 @@
   }
   .back:active{transform:translateY(1px) scale(.97)}
   .ttlWrap{min-width:0; flex:1 1 auto}
-  .ttl{display:flex; align-items:center; gap:7px; font-size:21px; font-weight:800; color:var(--cream); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-  .sub{display:block; margin-top:2px; font-size:14px; font-weight:700; color:#c0a583; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .ttl{display:flex; align-items:center; gap:7px; font-size:22px; font-weight:800; color:var(--cream); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .sub{display:block; margin-top:2px; font-size:15.5px; font-weight:700; color:#c0a583; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .cnt{
     flex:0 0 auto; padding:7px 12px; border-radius:999px; background:#4a3626; color:var(--gold-l);
-    font-size:15px; font-weight:800; font-variant-numeric:tabular-nums;
+    font-size:16px; font-weight:800; font-variant-numeric:tabular-nums;
   }
 
   /* ---------- 도구 (검색 · 뜻 토글) ---------- */
@@ -64,24 +64,24 @@
     font:inherit; font-size:17.5px; font-weight:650;
   }
   .search input::placeholder{color:#9c8770; font-weight:600}
-  .clearB{flex:0 0 auto; width:34px; height:34px; border-radius:50%; background:#4a3626; color:#ffd9ae; font-size:17px; line-height:1; display:none}
+  .clearB{flex:0 0 auto; width:40px; height:40px; border-radius:50%; background:#4a3626; color:#ffd9ae; font-size:18px; line-height:1; display:none}
   .clearB.on{display:block}
   .toolRow{display:flex; align-items:center; gap:8px; margin-top:9px}
   .tbtn{
     flex:1 1 auto; display:inline-flex; align-items:center; justify-content:center; gap:7px;
     min-height:48px; padding:0 12px; border-radius:14px; border:0; cursor:pointer;
-    background:#4a3626; color:var(--cream); font:inherit; font-size:16.5px; font-weight:800;
+    background:#4a3626; color:var(--cream); font:inherit; font-size:17.5px; font-weight:800;
     box-shadow:0 2px 0 #00000055, inset 0 1px 0 #ffffff14;
   }
   .tbtn:active{transform:translateY(1px) scale(.99)}
   .tbtn.on{background:var(--gold); color:#3a2510; box-shadow:0 2px 0 #a97a3a, inset 0 1px 0 #ffffff66}
-  .matchCnt{flex:0 0 auto; font-size:15px; font-weight:800; color:#bda588; font-variant-numeric:tabular-nums; padding:0 4px}
+  .matchCnt{flex:0 0 auto; font-size:15.5px; font-weight:800; color:#bda588; font-variant-numeric:tabular-nums; padding:0 4px}
 
   /* ---------- 목록 ---------- */
   main{padding:4px 14px 24px; max-width:640px; margin:0 auto}
   .dayHead{
     display:flex; align-items:center; gap:10px;
-    margin:20px 2px 11px; font-size:17px; font-weight:800; color:var(--gold-l);
+    margin:20px 2px 11px; font-size:19px; font-weight:800; color:var(--gold-l);
   }
   .dayHead .divider{flex:1 1 auto; height:1px; background:linear-gradient(90deg,#ffffff26,#ffffff05)}
   .dayHead:first-child{margin-top:6px}
@@ -99,21 +99,21 @@
   }
   .card.hide{display:none}
   .cardTop{display:flex; align-items:center; gap:7px; flex-wrap:wrap; margin-bottom:9px}
-  .num{font-size:13.5px; font-weight:800; color:#8a6f45; letter-spacing:.02em}
-  .tag{padding:4px 10px; border-radius:999px; background:#f0e2c8; color:#7a5b32; font-size:13px; font-weight:800}
-  .slot{display:inline-flex; align-items:center; gap:4px; margin-left:auto; font-size:12.5px; font-weight:800; color:#8a6f45; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .num{font-size:15px; font-weight:800; color:#8a6f45; letter-spacing:.02em}
+  .tag{padding:4px 10px; border-radius:999px; background:#f0e2c8; color:#7a5b32; font-size:14.5px; font-weight:800}
+  .slot{display:inline-flex; align-items:center; gap:4px; margin-left:auto; font-size:14.5px; font-weight:800; color:#8a6f45; font-variant-numeric:tabular-nums; white-space:nowrap}
   .phrase{
     margin:0; font-size:26px; line-height:1.28; font-weight:800; color:#2b2118;
     letter-spacing:-.025em; word-break:break-word;
   }
-  .pron{margin:6px 0 0; font-size:15px; font-weight:750; color:#93764c}
+  .pron{margin:6px 0 0; font-size:17px; font-weight:750; color:#93764c}
   .pron::before{content:"["} .pron::after{content:"]"}
 
   .meanBox{margin-top:11px; padding:11px 13px; border-radius:14px; background:#f6ead4; border:1px solid #ead8b6}
   .ko{margin:0; font-size:20px; font-weight:800; color:#3a2510; line-height:1.35; word-break:break-word}
   .revealBtn{
-    display:none; width:100%; min-height:46px; margin-top:11px; border:1px dashed #cbb38a; border-radius:14px;
-    background:#f6ead4; color:#7a5b32; font:inherit; font-size:16px; font-weight:800; cursor:pointer;
+    display:none; width:100%; min-height:48px; margin-top:11px; border:1px dashed #cbb38a; border-radius:14px;
+    background:#f6ead4; color:#7a5b32; font:inherit; font-size:17.5px; font-weight:800; cursor:pointer;
   }
   .revealBtn:active{transform:scale(.99)}
 
@@ -124,37 +124,37 @@
 
   .block{margin-top:14px}
   .block h3{
-    margin:0 0 6px; font-size:13.5px; font-weight:800; color:#9a7a45; letter-spacing:.02em;
+    margin:0 0 6px; font-size:15.5px; font-weight:800; color:#9a7a45; letter-spacing:.02em;
   }
-  .block p{margin:0; font-size:16.5px; line-height:1.55; font-weight:650; color:#4a3a28; word-break:break-word}
+  .block p{margin:0; font-size:18px; line-height:1.6; font-weight:650; color:#4a3a28; word-break:break-word}
   .block.rev{background:#eef3ea; border:1px solid #d8e3d2; border-radius:13px; padding:11px 12px}
   .block.rev h3{color:#5e7a52}
   .block.rev p{color:#41523a}
 
   .dlg{margin-top:2px}
-  .dlgLabel{display:inline-block; margin:12px 0 6px; font-size:12.5px; font-weight:800; color:#9a7a45}
+  .dlgLabel{display:inline-block; margin:12px 0 6px; font-size:15px; font-weight:800; color:#9a7a45}
   .line{display:flex; gap:9px; padding:9px 11px; border-radius:12px; background:#fbf1dd; border:1px solid #efe0c4}
   .line + .line{margin-top:6px}
   .who{
-    flex:0 0 auto; width:24px; height:24px; border-radius:50%; background:#4a3626; color:#ffd9ae;
-    display:inline-flex; align-items:center; justify-content:center; font-size:13px; font-weight:800;
+    flex:0 0 auto; width:28px; height:28px; border-radius:50%; background:#4a3626; color:#ffd9ae;
+    display:inline-flex; align-items:center; justify-content:center; font-size:14.5px; font-weight:800;
   }
   .say{flex:1 1 auto; min-width:0}
-  .en{margin:0; font-size:17px; font-weight:800; color:#2b2118; line-height:1.4; word-break:break-word}
-  .say .ko{margin:3px 0 0; font-size:14.5px; font-weight:700; color:#8a7458; line-height:1.45}
+  .en{margin:0; font-size:18.5px; font-weight:800; color:#2b2118; line-height:1.4; word-break:break-word}
+  .say .ko{margin:3px 0 0; font-size:16.5px; font-weight:700; color:#826c50; line-height:1.5}
 
   .cardFoot{display:flex; gap:8px; margin-top:14px}
   .copyBtn{
     flex:1 1 auto; min-height:48px; border:0; border-radius:13px; cursor:pointer;
-    background:#4a3626; color:#ffe6c4; font:inherit; font-size:16.5px; font-weight:800;
+    background:#4a3626; color:#ffe6c4; font:inherit; font-size:17.5px; font-weight:800;
     box-shadow:0 2px 0 #00000040, inset 0 1px 0 #ffffff14;
   }
   .copyBtn:active{transform:translateY(1px) scale(.99)}
 
   .state{margin:32px 6px; padding:26px 18px; border-radius:18px; background:#2b2118cc; border:1px dashed #ffffff22; text-align:center}
   .state .em{font-size:34px; line-height:1}
-  .state p{margin:10px 0 0; font-size:16.5px; font-weight:700; color:#d8c3a3; line-height:1.5}
-  .state .hint{margin-top:6px; font-size:14.5px; color:#a3907a; font-weight:650}
+  .state p{margin:10px 0 0; font-size:18px; font-weight:700; color:#d8c3a3; line-height:1.5}
+  .state .hint{margin-top:6px; font-size:15.5px; color:#a3907a; font-weight:650}
 
   /* ---------- 하단 고정 버튼 ---------- */
   .bottom{
@@ -172,7 +172,7 @@
   #toast{
     position:fixed; left:50%; bottom:calc(96px + env(safe-area-inset-bottom)); transform:translate(-50%,10px);
     z-index:30; max-width:88%; padding:12px 16px; border-radius:14px; background:#2b2118f5; color:#ffe9c9;
-    font-size:16.5px; font-weight:800; text-align:center; line-height:1.4; box-shadow:0 8px 22px #00000066;
+    font-size:17.5px; font-weight:800; text-align:center; line-height:1.4; box-shadow:0 8px 22px #00000066;
     opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease;
   }
   #toast.show{opacity:1; transform:translate(-50%,0)}
