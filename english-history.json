@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-18 17:02 KST",
+  "updated_at": "2026-12-18 19:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 64,
+  "count": 65,
   "sentences": [
+    {
+      "id": "2026-12-18-where-is-elevator",
+      "date": "2026-12-18",
+      "dateLabel": "12월 18일 (금)",
+      "slots": [
+        {
+          "at": "19:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·길찾기",
+      "phrase": "Where is the elevator?",
+      "pron": "웨어 이즈 디 엘리베이터",
+      "meaning": "엘리베이터가 어디에 있나요?",
+      "tip": "호텔 로비나 백화점, 공항에서 엘리베이터 위치를 물을 때 씁니다. 'the'가 모음(e) 앞에 오므로 '더' 대신 '디'로 발음하면 더 자연스러워요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me. Where is the elevator?",
+              "ko": "실례합니다. 엘리베이터가 어디에 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Go straight and turn left. It's next to the front desk.",
+              "ko": "직진해서 왼쪽으로 도세요. 프런트 데스크 옆에 있습니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-18-call-a-taxi",
       "date": "2026-12-18",
