@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 21:06 KST",
+ "updated_at": "2026-12-19 21:08 KST",
  "kb": {
   "total": 215,
   "fcbga": 47,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "19:06",
-   "state": "완료 (2/2 복습)"
+   "at": "21:08",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 215건 · 오늘 주제 후보는 염소 농축 Cu/시드 계면으로 전기이주를 막는 TSMC 특허(No.207)와 TGV 15:1 100% 무공충진·저응력 전해액(No.210)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "정묘일 토요일! 차분한 정리력과 따뜻한 소통이 잘 어울리는 주말이에요—한 박자 여유를 두면 하루가 한결 부드러워져요",
-  "dog": "What time does it open? (2/2 복습)",
+  "dog": "Is there a shuttle to the airport? (1/2 신규)",
   "squirrel": "12/19 리포트 완료! TrustMRR 6,353개 프로젝트 분석 결과 팔로워 수와 매출 상관은 0.25에 불과했고, 국내 HN푸드는 거창한 자동화 서버를 접고 '단순 바이브코딩 미니툴'로 매출 +6.4%·재구매율 15%를 냈어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "커리어 · 기술 갭 보드 215건 + 12/19 채용 반영 완료! MPS-Cu(I)-Cl 가속 기전(No.205)·DFT·MD 레벨러(No.206)·TSMC Cl 계면(No.207)을 테마에 연결하고, MKS Atotech Korea Lead(수원 10년+)·KCC글라스 12/20 연장 정보를 업데이트했어요."
@@ -77,12 +77,12 @@
    "nextTopic": "다음 주제 후보: Cu(I)-Cl 중간체와 CVS 활성의 관계, 레벨러 체류시간 계산 검증, Cl 계면층의 패키징 기판 적용 가능성, TGV 전해액 조성 원문 확인, 양극 분사 세정의 전압 안정성"
   },
   "dog": {
-   "asOf": "2026-12-19 19:06",
-   "phrase": "What time does it open?",
-   "pron": "왓 타임 더즈 잇 오픈",
-   "meaning": "몇 시에 문을 여나요?",
-   "round": "2/2 복습",
-   "dialog": "A: What time does the pool open? / B: It opens at seven a.m. every day.",
+   "asOf": "2026-12-19 21:08",
+   "phrase": "Is there a shuttle to the airport?",
+   "pron": "이즈 데어 러 셔틀 투 디 에어포트",
+   "meaning": "공항으로 가는 셔틀이 있나요?",
+   "round": "1/2 신규",
+   "dialog": "A: Is there a shuttle to the airport? / B: Yes, it leaves every hour from the lobby.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"

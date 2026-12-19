@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-19 19:06 KST",
+  "updated_at": "2026-12-19 21:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 68,
+  "count": 69,
   "sentences": [
+    {
+      "id": "2026-12-19-shuttle-airport",
+      "date": "2026-12-19",
+      "dateLabel": "12월 19일 (토)",
+      "slots": [
+        {
+          "at": "21:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·공항 이동",
+      "phrase": "Is there a shuttle to the airport?",
+      "pron": "이즈 데어 러 셔틀 투 디 에어포트",
+      "meaning": "공항으로 가는 셔틀이 있나요?",
+      "tip": "리조트나 호텔에서 공항·시내로 가는 셔틀버스가 있는지 물어볼 때 쓰는 아주 유용한 문장이에요. 'Is there a'를 이어서 '이즈데어러'처럼 가볍게 연결하고, 모음 앞의 'the'는 '디(에어포트)'로 발음하면 자연스럽습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Is there a shuttle to the airport?",
+              "ko": "공항으로 가는 셔틀이 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, it leaves every hour from the lobby.",
+              "ko": "네, 로비에서 매시간 출발해요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-19-what-time-open",
       "date": "2026-12-19",
