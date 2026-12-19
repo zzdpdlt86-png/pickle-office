@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 14:10 KST",
+ "updated_at": "2026-12-19 15:06 KST",
  "kb": {
   "total": 215,
   "fcbga": 47,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "13:06",
-   "state": "완료 (1/2 신규)"
+   "at": "15:06",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 215건 · 오늘 주제 후보는 염소 농축 Cu/시드 계면으로 전기이주를 막는 TSMC 특허(No.207)와 TGV 15:1 100% 무공충진·저응력 전해액(No.210)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "정묘일 토요일! 차분한 정리력과 따뜻한 소통이 잘 어울리는 주말이에요—한 박자 여유를 두면 하루가 한결 부드러워져요",
-  "dog": "How much is the entrance fee? (1/2 신규)",
+  "dog": "How much is the entrance fee? (2/2 복습)",
   "squirrel": "오늘 리포트 완료! 바이브코딩 앱 검증 매출 중앙값은 월 $1,872로 현실은 냉정하지만, 삼성전자 엔지니어 출신 창업자처럼 '재료·초안은 AI, 판단·본문은 내 손' 선을 긋고 운영 시간을 하루 10분~1시간으로 줄이는 방식이 눈에 띄어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "커리어 · 기술 갭 보드 215건 반영 완료! 오늘 들어온 전위창 분리 펄스 TGV 3시간 충진(No.198)·양극 독립 순환(No.196)·BPA-21 억제제(No.197)를 기술 테마에 연결했어요."
@@ -77,12 +77,12 @@
    "nextTopic": "다음 주제 후보: Cu(I)-Cl 중간체와 CVS 활성의 관계, 레벨러 체류시간 계산 검증, Cl 계면층의 패키징 기판 적용 가능성, TGV 전해액 조성 원문 확인, 양극 분사 세정의 전압 안정성"
   },
   "dog": {
-   "asOf": "2026-12-19 13:06",
+   "asOf": "2026-12-19 15:06",
    "phrase": "How much is the entrance fee?",
    "pron": "하우 머치 이즈 디 엔트런스 피",
    "meaning": "입장료가 얼마인가요?",
-   "round": "1/2 신규",
-   "dialog": "A: Excuse me, how much is the entrance fee? / B: It's 10 dollars for adults and 5 dollars for children.",
+   "round": "2/2 복습",
+   "dialog": "A: How much is the entrance fee for three people? / B: Two adults and one child? That's 25 dollars in total.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
