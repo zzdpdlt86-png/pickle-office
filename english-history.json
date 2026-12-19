@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:06 KST",
+  "updated_at": "2026-12-19 11:05 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 66,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "09:06",
           "round": "1/2 신규"
+        },
+        {
+          "at": "11:05",
+          "round": "2/2 복습"
         }
       ],
       "theme": "식당·호텔 예약",
@@ -31,6 +35,21 @@
               "who": "B",
               "en": "Sure! For how many people, and what time?",
               "ko": "네! 몇 분이시고, 몇 시로 해 드릴까요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "I'd like to make a reservation for tomorrow morning.",
+              "ko": "내일 아침으로 예약하고 싶습니다."
+            },
+            {
+              "who": "B",
+              "en": "No problem! May I have your name, please?",
+              "ko": "문제없습니다! 성함이 어떻게 되실까요?"
             }
           ]
         }
