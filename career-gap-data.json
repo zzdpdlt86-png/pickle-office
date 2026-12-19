@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 00:23 KST",
+ "updated_at": "2026-12-19 21:06 KST",
  "kb_total": 215,
  "blog_count": 12,
  "ai_tools": 3,
@@ -61,7 +61,7 @@
    "color": "#1d4ed8",
    "blogs": 3,
    "blogList": "#1 · #11 · #12",
-   "evid": "KB No.32 · 142 · 153 · 170 · 198",
+   "evid": "KB No.32 · 142 · 153 · 170 · 198 · 210 · 215",
    "line": "홀 가운데부터 잇는 2단계·브릿지 메커니즘과 도금시간 단축 수치",
    "comps": [
     "tgv"
@@ -73,7 +73,7 @@
    "color": "#0f766e",
    "blogs": 5,
    "blogList": "#2 · #3 · #5 · #6 · #10",
-   "evid": "KB No.45 · 58 · 86 · 94 · 134 · 167 · 196 · 197",
+   "evid": "KB No.45 · 58 · 86 · 94 · 134 · 167 · 196 · 197 · 205 · 206 · 208",
    "line": "가속제·억제제 거동, 임계 농도, 불용성 양극 열화",
    "comps": [
     "chem",
@@ -86,7 +86,7 @@
    "color": "#7c3aed",
    "blogs": 2,
    "blogList": "#4 · #7 (+#12)",
-   "evid": "KB No.66 · 143 · 48 · 168",
+   "evid": "KB No.66 · 143 · 48 · 168 · 207 · 212",
    "line": "유리-Cu 접착 2~10배, 스퍼터가 못 닿는 중앙 시드 연결",
    "comps": [
     "nextgen",
@@ -202,14 +202,14 @@
  "targets": [
   {
    "co": "MKS Atotech Korea",
-   "role": "Sr. Semiconductor System Engineer (Regional BU) · 한국 R&D TechCenter",
+   "role": "Semiconductor Process Engineering Lead (Regional BU) · 수원 (10년+, 12/17)",
    "req": {
     "chem": 90,
     "tgv": 85,
-    "eng": 70,
-    "nextgen": 70
+    "eng": 75,
+    "nextgen": 75
    },
-   "note": "약품사+기판사 이력이 그대로 무기. 영문 기술 커뮤니케이션이 관건."
+   "note": "약품사+기판사 15년 경력이 그대로 맞는 리드 포지션. 영문 기술 커뮤니케이션이 관건."
   },
   {
    "co": "SKC 앱솔릭스",
@@ -235,13 +235,13 @@
   },
   {
    "co": "KCC글라스",
-   "role": "유리기판 TGV 도금 공정 경력 7년+ · 용인",
+   "role": "유리기판 TGV 도금 공정 경력 7년+ · 용인 (12/20 마감 연장)",
    "req": {
     "tgv": 90,
     "chem": 80,
     "eng": 40
    },
-   "note": "국내 근무라 영어 부담이 낮음. 최근 공고는 마감."
+   "note": "국내 근무라 영어 부담이 낮음. 12월 수시채용으로 12/20까지 연장."
   },
   {
    "co": "Corning",
