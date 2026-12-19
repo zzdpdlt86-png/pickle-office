@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-18 21:03 KST",
+  "updated_at": "2026-12-19 09:06 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 65,
+  "count": 66,
   "sentences": [
+    {
+      "id": "2026-12-19-make-a-reservation",
+      "date": "2026-12-19",
+      "dateLabel": "12월 19일 (토)",
+      "slots": [
+        {
+          "at": "09:06",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·호텔 예약",
+      "phrase": "I'd like to make a reservation.",
+      "pron": "아이드 라이크 투 메이크 어 레저베이션",
+      "meaning": "예약하고 싶습니다.",
+      "tip": "I'd like to ~는 '~하고 싶어요'라는 정중한 표현이고, make a reservation은 식당·호텔·셔틀 등을 예약할 때 가장 많이 쓰는 덩어리 표현이에요. make a를 이어서 '메이커'처럼 자연스럽게 연결해 보세요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Hello, I'd like to make a reservation for dinner.",
+              "ko": "안녕하세요, 저녁 식사 예약을 하고 싶습니다."
+            },
+            {
+              "who": "B",
+              "en": "Sure! For how many people, and what time?",
+              "ko": "네! 몇 분이시고, 몇 시로 해 드릴까요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-18-where-is-elevator",
       "date": "2026-12-18",
