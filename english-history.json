@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-19 15:06 KST",
+  "updated_at": "2026-12-19 17:06 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 67,
+  "count": 68,
   "sentences": [
+    {
+      "id": "2026-12-19-what-time-open",
+      "date": "2026-12-19",
+      "dateLabel": "12월 19일 (토)",
+      "slots": [
+        {
+          "at": "17:06",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "관광·영업시간",
+      "phrase": "What time does it open?",
+      "pron": "왓 타임 더즈 잇 오픈",
+      "meaning": "몇 시에 문을 여나요?",
+      "tip": "식당, 카페, 박물관, 테마파크 등의 오픈 시간을 물을 때 쓰는 기본 문장이에요. 'does it'을 이어서 '더짓'처럼 가볍게 연결해 말하면 훨씬 자연스럽게 들립니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, what time does it open tomorrow?",
+              "ko": "실례합니다, 내일 몇 시에 문을 여나요?"
+            },
+            {
+              "who": "B",
+              "en": "We open at nine in the morning.",
+              "ko": "오전 9시에 엽니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-19-entrance-fee",
       "date": "2026-12-19",
