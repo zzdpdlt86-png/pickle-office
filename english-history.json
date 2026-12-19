@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-19 11:05 KST",
+  "updated_at": "2026-12-19 13:06 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 66,
+  "count": 67,
   "sentences": [
+    {
+      "id": "2026-12-19-entrance-fee",
+      "date": "2026-12-19",
+      "dateLabel": "12월 19일 (토)",
+      "slots": [
+        {
+          "at": "13:06",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "관광·티켓",
+      "phrase": "How much is the entrance fee?",
+      "pron": "하우 머치 이즈 디 엔트런스 피",
+      "meaning": "입장료가 얼마인가요?",
+      "tip": "박물관·수목원·전망대·테마파크 등에서 입장료를 물을 때 가장 자연스러운 표현이에요. 'entrance'가 모음(e)으로 시작해서 앞의 'the'를 '디'로 발음하고, 'fee'는 윗니로 아랫입술을 살짝 물며 내는 f 소리로 발음하면 깔끔합니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, how much is the entrance fee?",
+              "ko": "실례합니다, 입장료가 얼마인가요?"
+            },
+            {
+              "who": "B",
+              "en": "It's 10 dollars for adults and 5 dollars for children.",
+              "ko": "어른은 10달러, 어린이는 5달러입니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-19-make-a-reservation",
       "date": "2026-12-19",
