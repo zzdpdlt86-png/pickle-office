@@ -280,6 +280,93 @@
   .kmore{width:100%;min-height:50px;border-radius:12px;border:1px dashed #c9d8ef;background:#f8fbff;color:var(--me);
     font-size:16.5px;font-weight:800;margin:4px 0 10px}
 
+  /* ── 상단 구역 탭 ─────────────────────── */
+  .topnav{display:flex;gap:4px;margin-bottom:10px;background:#dfe5ee;padding:4px;border-radius:14px}
+  button.tabbtn{flex:0 1 auto;min-width:0;min-height:46px;border:0;border-radius:11px;background:transparent;
+    font-size:15.5px;font-weight:800;color:#475569;letter-spacing:-.3px;line-height:1.2;
+    padding:8px 10px;white-space:nowrap}
+  button.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 2px 6px rgba(15,23,42,.25)}
+  button.tabbtn[data-tab="rd"]{flex:1 1 auto}
+  @media (max-width:380px){
+    button.tabbtn{font-size:14.5px;padding:8px 5px}
+  }
+
+  /* ── R&D 맞춤 정리함 ───────────────────── */
+  .rdhero{background:var(--card);border-radius:15px;box-shadow:var(--shadow);padding:12px 13px;margin-bottom:9px}
+  .rdhero-top{display:flex;align-items:center;gap:9px}
+  .rdhero-ico{font-size:26px;line-height:1;flex:0 0 auto}
+  .rdhero-t{font-size:18.5px;font-weight:800;letter-spacing:-.4px;line-height:1.25}
+  .rdhero-s{font-size:14.5px;color:var(--muted);font-weight:700;margin-top:2px;line-height:1.35}
+  .rdbar{height:9px;border-radius:5px;background:#e6ebf3;margin-top:10px;overflow:hidden}
+  .rdbar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#059669,#0891b2);transition:width .4s ease}
+  .rdhero-meta{font-size:15px;color:#334155;font-weight:700;margin-top:7px;line-height:1.35}
+  .rdhero-meta b{color:#0f172a;font-weight:800}
+  .rdhero-note{font-size:14.5px;color:var(--muted);line-height:1.45;margin-top:5px}
+  .rdhero-note b{color:#047857}
+
+  .rdsearch{position:relative;margin-bottom:8px}
+  .rdsearch-ico{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:17px;pointer-events:none;line-height:1}
+  #rdQ{width:100%;height:50px;border:1px solid var(--line);border-radius:13px;background:#fff;padding:0 48px 0 38px;
+    font-size:16.5px;font-weight:600;color:var(--ink);outline:none;-webkit-appearance:none;appearance:none}
+  #rdQ:focus{border-color:var(--me);box-shadow:0 0 0 3px var(--me-soft)}
+  #rdQ::placeholder{color:#94a3b8;font-weight:600}
+  #rdQ::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}
+  button.rdclear{position:absolute;right:3px;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;
+    border-radius:11px;background:#f1f5f9;color:#475569;font-size:17px;font-weight:800;line-height:1}
+  .rdchips{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+  button.rdchip{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:5px 10px;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:#334155;font-size:14.5px;font-weight:800;letter-spacing:-.3px;line-height:1.2}
+  button.rdchip .n{font-size:14px;font-weight:800;color:#64748b;font-variant-numeric:tabular-nums}
+  button.rdchip.on{background:var(--me);border-color:var(--me);color:#fff}
+  button.rdchip.on .n{color:#dbeafe}
+  button.rdchip.unread{border-style:dashed;color:#475569}
+  button.rdchip.unread.on{background:#0f172a;border-color:#0f172a;border-style:solid;color:#fff}
+  button.rdchip.unread.on .n{color:#cbd5e1}
+  .rdcount{font-size:15px;color:var(--muted);margin-bottom:8px;line-height:1.45}
+  .rdcount b{color:#0f172a}
+
+  .rdcard{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;margin-bottom:10px;min-width:0}
+  .rdcard.read{border-color:#a7f3d0;background:#f6fefb}
+  .rdcard.open{border-color:#bfd1f5;box-shadow:0 6px 18px -12px rgba(29,78,216,.45)}
+  .rdtop{display:flex;align-items:center;gap:5px;flex-wrap:wrap;padding:11px 13px 0}
+  .rdno{flex:0 0 auto;font-size:14.5px;font-weight:800;color:#64748b;background:#f1f5f9;border-radius:7px;padding:3px 7px;font-variant-numeric:tabular-nums}
+  .rdcard.read .rdno{background:#d1fae5;color:#047857}
+  .rdtag{flex:0 0 auto;font-size:14px;font-weight:800;border-radius:7px;padding:3px 8px;background:#eef4ff;color:#1e40af;white-space:nowrap}
+  .rdtag.t-pulse{background:#fff4db;color:#92400e}
+  .rdtag.t-additive{background:#e6f7f2;color:#0f766e}
+  .rdtag.t-anneal{background:#f1eefe;color:#5b21b6}
+  .rdtag.t-equip{background:#eef2f6;color:#334155}
+  .rdtag.more{background:#f1f5f9;color:#64748b}
+  .rddate{margin-left:auto;flex:0 0 auto;font-size:14.5px;font-weight:700;color:#94a3b8;font-variant-numeric:tabular-nums}
+
+  button.rdhead{display:block;width:100%;text-align:left;background:none;border:0;padding:8px 13px 10px}
+  .rdtit{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+    font-size:17.5px;font-weight:800;letter-spacing:-.25px;line-height:1.4;color:#0f172a}
+  .rdcard.open .rdtit{-webkit-line-clamp:unset;display:block;overflow:visible}
+  .rdsum{display:block;margin-top:8px}
+  .rdap{display:block;margin-top:8px;background:var(--soft);border-radius:11px;padding:8px 10px}
+  .rdlab{display:block;font-size:14px;font-weight:800;color:var(--me);letter-spacing:.1px;line-height:1.3}
+  .rdap .rdlab{color:#0f766e}
+  .rdtxt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+    font-size:16.5px;line-height:1.55;color:#1f2937;margin-top:3px}
+  .rdtxt2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    font-size:16px;line-height:1.5;color:#1f2937;margin-top:3px}
+  .rdcard.open .rdtxt, .rdcard.open .rdtxt2{-webkit-line-clamp:unset;display:block;overflow:visible}
+  .rdtoggle{display:block;font-size:14.5px;font-weight:800;color:var(--me);margin-top:7px;text-align:right;line-height:1.3}
+  .rdbody{padding:2px 13px 4px;border-top:1px dashed var(--line);margin-top:2px}
+  .rdtags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+  .rdbody .kmeta{margin-top:10px}
+  .rdfoot{display:flex;gap:7px;padding:10px 13px 12px;border-top:1px solid var(--line)}
+  .rdcard.open .rdfoot{border-top:1px dashed var(--line)}
+  a.rdlink, span.rdlink{flex:1.05 1 0;min-width:0;min-height:46px;display:inline-flex;align-items:center;justify-content:center;
+    border:1px solid #dbe4f0;border-radius:11px;background:#fff;color:var(--me);font-size:15.5px;font-weight:800;
+    text-decoration:none;padding:6px 8px;line-height:1.25;text-align:center}
+  a.rdlink:active{background:var(--me-soft)}
+  span.rdlink.off{color:#94a3b8;border-style:dashed;font-weight:700}
+  button.rdread{flex:1 1 0;min-width:0;min-height:46px;border:0;border-radius:11px;background:#0f172a;color:#fff;
+    font-size:15.5px;font-weight:800;padding:6px 8px;line-height:1.25}
+  button.rdread.on{background:var(--ahead)}
+
   /* ── 영어 읽기(패널) ───────────────────── */
   .engnow{border:1px solid #dbe4f0;background:linear-gradient(180deg,#f6faff,#fff);border-radius:15px;padding:14px}
   .engnow .edate{display:flex;align-items:center;gap:7px;font-size:15px;font-weight:800;color:var(--me)}
@@ -562,6 +649,14 @@
     <button class="menubtn" id="btnMenu" type="button" data-open="menu" aria-label="메뉴 — 백업·초기화·도움말">⋯</button>
   </header>
 
+  <!-- 상단 구역 탭 -->
+  <nav class="topnav" id="topNav" role="tablist" aria-label="보드 구역 전환">
+    <button class="tabbtn on" type="button" role="tab" data-tab="home" aria-selected="true">내 실천·역량</button>
+    <button class="tabbtn" type="button" role="tab" data-tab="rd" aria-selected="false">R&amp;D 맞춤 정리함</button>
+    <button class="tabbtn" type="button" role="tab" data-tab="targets" aria-selected="false">채용 타깃</button>
+  </nav>
+
+  <div class="tabview" id="viewHome">
   <!-- 실천 · 성장 배너 -->
   <button class="banner" id="banner" type="button" data-open="practice" aria-label="오늘 실천 현황 — 눌러서 실천 요약 보기">
     <span class="bflame" id="bannerFlame" aria-hidden="true">🔥</span>
@@ -575,7 +670,7 @@
 
   <!-- 2대 목표 실천 카드 -->
   <div class="goals">
-    <button class="goal" id="goalPaper" type="button" data-open="kb" aria-label="업무역량 — 논문 읽기 열기">
+    <button class="goal" id="goalPaper" type="button" data-gotab="rd" aria-label="업무역량 — R&D 맞춤 정리함 열기">
       <span class="ghead">
         <span class="gico" aria-hidden="true">🔬</span>
         <span class="gtit">업무역량 · 전해구리도금 전문가</span>
@@ -611,7 +706,7 @@
       <span class="kval"><span id="k1">0</span><em>/</em><small style="font-size:22px;color:#0f172a;font-weight:800" id="k1t">2</small></span>
       <span class="ksub" id="k1s"></span>
     </button>
-    <button class="kpi" type="button" data-open="kb" aria-label="내가 읽은 논문 상세">
+    <button class="kpi" type="button" data-gotab="rd" aria-label="내가 읽은 논문 — R&D 맞춤 정리함 열기">
       <span class="klabel">📖 내가 읽은 논문</span>
       <span class="kval"><span id="k2">0</span><small>건</small></span>
       <span class="ksub" id="k2s"></span>
@@ -656,6 +751,45 @@
   </div>
 
   <p class="footmini">내 실천 기록은 이 기기에만 저장 · 백업/초기화는 ⋯ 메뉴 · 공개용 비식별 버전</p>
+  </div>
+
+  <!-- 🐰 R&D 맞춤 정리함 -->
+  <section class="tabview" id="viewRd" hidden aria-label="R&D 맞춤 정리함">
+    <div class="rdhero">
+      <div class="rdhero-top">
+        <span class="rdhero-ico" aria-hidden="true">🐰</span>
+        <div>
+          <h2 class="rdhero-t">토끼의 R&amp;D 맞춤 정리함</h2>
+          <p class="rdhero-s" id="rdHeroSub">지식베이스 불러오는 중…</p>
+        </div>
+      </div>
+      <div class="rdbar" aria-hidden="true"><i id="rdReadBar" style="width:0%"></i></div>
+      <p class="rdhero-meta" id="rdHeroMeta">읽음 0건 · 안 읽음 0건</p>
+      <p class="rdhero-note">논문·특허를 과제별로 자동 분류했어요. 카드를 펼쳐 읽고 <b>✅ 읽음 완료</b>를 누르면 점수에 반영됩니다.</p>
+    </div>
+
+    <div class="rdsearch">
+      <span class="rdsearch-ico" aria-hidden="true">🔍</span>
+      <input id="rdQ" type="search" inputmode="search" autocomplete="off" placeholder="키워드 검색 (예: 레벨러, CMP)" aria-label="R&D 논문 키워드 검색">
+      <button class="rdclear" id="rdClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+
+    <div class="rdchips" id="rdChips" role="group" aria-label="과제별 필터"></div>
+    <p class="rdcount" id="rdCount" aria-live="polite"></p>
+    <div id="rdList"></div>
+    <a class="fullbtn" href="./kb.html" style="display:block;text-align:center;text-decoration:none;line-height:1.3;padding-top:16px">📚 부엉이 지식베이스 원본 보기 (kb.html)</a>
+  </section>
+
+  <!-- 🎯 채용 타깃 -->
+  <section class="tabview" id="viewTargets" hidden aria-label="채용 타깃">
+    <p class="pnote" id="tgNoteMain">주간 채용 동향의 공고입니다. 요구 수준은 공고 키워드로 매긴 추정값이고, 갭 상세에서 슬라이더를 움직이면 실시간으로 다시 계산됩니다.</p>
+    <div class="targets" id="targetListMain"></div>
+    <h3 class="ph3">더 보기</h3>
+    <button class="fullbtn2" type="button" data-open="weapons">🏅 경력 무기 기록장 열기</button>
+    <button class="fullbtn2" type="button" data-open="themes">📚 기술 테마 열기</button>
+    <button class="fullbtn2" type="button" data-open="week">🎯 이번 주 격차 메우기 열기</button>
+    <button class="fullbtn2" type="button" data-open="gap">📊 6개 역량 갭 상세 열기</button>
+  </section>
 </div>
 
 <!-- ══ 모달 ══ -->
@@ -680,23 +814,11 @@
         <h3 class="ph3">이번 주 한 걸음</h3>
         <button class="fullbtn2" type="button" data-open="week">🎯 이번 주 격차 메우기 열기</button>
         <h3 class="ph3">더 하기</h3>
-        <button class="fullbtn2" type="button" data-open="kb">🔬 논문 읽으러 가기</button>
+        <button class="fullbtn2" type="button" data-gotab="rd">🔬 논문 읽으러 가기 (R&amp;D 맞춤 정리함)</button>
         <button class="fullbtn2" type="button" data-open="eng">🇺🇸 영어 읽으러 가기</button>
       </section>
 
-      <!-- 논문 읽기 -->
-      <section class="panel" data-panel="kb" hidden>
-        <p class="pnote" id="kbNote">지식베이스를 불러오는 중…</p>
-        <div class="kfilters" id="kbFilters">
-          <button class="minibtn on" type="button" data-kf="unread">안 읽은 최신</button>
-          <button class="minibtn" type="button" data-kf="all">전체</button>
-          <button class="minibtn" type="button" data-kf="read">읽은 논문</button>
-        </div>
-        <div class="kcats" id="kbCats"></div>
-        <p class="kcount" id="kbCount"></p>
-        <div id="kbList"></div>
-        <a class="fullbtn" href="./kb.html" style="display:block;text-align:center;text-decoration:none;line-height:1.3;padding-top:16px">📚 지식베이스 전체 보기 (kb.html)</a>
-      </section>
+      <!-- 논문 읽기(패널)는 상단 'R&D 맞춤 정리함' 탭으로 이동했습니다 -->
 
       <!-- 영어 읽기 -->
       <section class="panel" data-panel="eng" hidden>
@@ -835,8 +957,13 @@
         <div class="helptxt">
           <h4>이 보드는 '내가 하고 있는 것'을 보여줍니다</h4>
           <ul>
-            <li>위에서부터 <b>오늘 실천 배너 → 2대 목표(논문·영어) → KPI → 6개 역량</b> 순서로, 내가 읽고 실천한 만큼 숫자가 올라갑니다.</li>
-            <li>논문은 <b>🔬 업무역량 카드</b>에서 펼쳐 읽고 <b>[읽음 완료 체크]</b>, 영어는 <b>🇺🇸 영어역량 카드</b>에서 오늘 문장을 읽고 <b>[오늘 영어 읽기 완료]</b>를 누르면 됩니다.</li>
+            <li>상단 탭에서 <b>내 실천·역량</b> · <b>R&amp;D 맞춤 정리함</b> · <b>채용 타깃</b>을 오갑니다. 첫 탭은 위에서부터 <b>오늘 실천 배너 → 2대 목표(논문·영어) → KPI → 6개 역량</b> 순서로, 내가 읽고 실천한 만큼 숫자가 올라갑니다.</li>
+            <li>논문은 <b>R&amp;D 맞춤 정리함</b>에서 과제별 칩·검색으로 찾고, 카드를 눌러 펼쳐 읽은 뒤 <b>[✅ 읽음 완료]</b>를 누르면 됩니다. 영어는 <b>🇺🇸 영어역량 카드</b>에서 오늘 문장을 읽고 <b>[오늘 영어 읽기 완료]</b>를 누릅니다.</li>
+          </ul>
+          <h4>R&amp;D 맞춤 정리함 사용법</h4>
+          <ul>
+            <li>부엉이가 자정마다 새로 추가한 논문·특허를 제목·요약·카테고리 키워드로 <b>과제별 자동 분류</b>합니다. <b>🔥 최신 등록</b>, <b>🎯 TGV Bottom-up</b>, <b>⚡ 펄스·충진 파형</b>, <b>🧪 첨가제·CVS 분석</b>, <b>🛡️ 어닐링·CMP·밀착</b>, <b>⚙️ 설비·유동·장비</b> 칩을 누르면 그 과제의 논문만 최신순으로 보입니다.</li>
+            <li><b>📌 미읽음만</b>을 켜면 아직 안 읽은 논문만 남고, 검색창에 키워드(예: 레벨러, Bottom-up, CMP)를 넣으면 현재 칩 안에서 찾습니다.</li>
           </ul>
           <h4>실천이 점수가 되는 방식</h4>
           <ul>
@@ -850,7 +977,7 @@
           </ul>
           <h4>데이터</h4>
           <ul>
-            <li>논문은 서버의 <b>kb-data.json</b>, 영어 문장은 <b>english-history.json</b>, 기본 점수·테마·타깃은 <b>career-gap-data.json</b>에서 매번 새로 읽어 옵니다.</li>
+            <li>논문은 서버의 <b>kb-data.json</b>(부엉이 지식베이스 원본 보기: kb.html), 영어 문장은 <b>english-history.json</b>, 기본 점수·테마·타깃은 <b>career-gap-data.json</b>에서 매번 새로 읽어 옵니다.</li>
           </ul>
           <p class="mstate" id="hState"></p>
         </div>
@@ -1207,6 +1334,8 @@
     KB.total = Number(d.total) || items.length;
     KB.updated = String(d.updated || '');
     KB.counts = (d.counts && typeof d.counts === 'object') ? d.counts : {};
+    KB.tagCounts = null;
+    KB.latestDt = '';
     KB.ready = items.length > 0;
     if (KB.total > 0) DATA_KB = KB.total;
     return KB.ready;
@@ -1253,7 +1382,7 @@
   function loadSources() {
     if (typeof fetch !== 'function') { kbError(); engError(); return; }
     getJson('./kb-data.json')
-      .then(function (d) { if (!applyKb(d)) throw new Error('empty'); renderKb(); renderSummary(); renderMenuState(); })
+      .then(function (d) { if (!applyKb(d)) throw new Error('empty'); rdPrepare(); renderRd(); renderSummary(); renderMenuState(); })
       .catch(function () { KB.error = true; kbError(); });
     getJson('./english-history.json')
       .then(function (d) { if (!applyEng(d)) throw new Error('empty'); renderEng(); renderSummary(); renderMenuState(); })
@@ -1262,10 +1391,11 @@
 
   function kbError() {
     KB.error = true;
-    var list = $('#kbList');
+    var list = $('#rdList');
     if (list && !KB.ready) {
       list.innerHTML = '<p class="empty">지식베이스(kb-data.json)를 불러오지 못했습니다. 아래 링크에서 바로 볼 수 있습니다.</p>';
-      $('#kbNote').innerHTML = '논문 목록을 불러오지 못했습니다 — 새로고침하거나 kb.html에서 확인하세요.';
+      var cnt = $('#rdCount');
+      if (cnt) cnt.textContent = '지식베이스를 불러오지 못했습니다 — 새로고침하거나 kb.html에서 확인하세요.';
     }
     renderGoals();
     renderKpis();
@@ -1300,10 +1430,12 @@
   var gapFocus = '';
   var lastFocus = null;
   var sheetTimer = null;
-  var kbFilter = 'unread';
-  var kbCat = '전체';
-  var kbLimit = 40;
-  var kbOpen = {};
+  var topTab = 'home';
+  var rdTag = 'latest';
+  var rdUnread = false;
+  var rdQ = '';
+  var rdLimit = 20;
+  var rdOpen = {};
   var engOpen = {};
   var engLimit = 12;
   var prevBonus = {};
@@ -1859,7 +1991,7 @@
       '오늘은 <b>' + (p + e) + '/2</b>, 연속 <b>' + practiceStreak() + '일</b>, 성장 <b>+' + totalBonus() + '점</b>입니다.';
 
     $('#prToday').innerHTML =
-      '<button class="prc' + (p ? ' done' : '') + '" type="button" data-open="kb">' +
+      '<button class="prc' + (p ? ' done' : '') + '" type="button" data-gotab="rd">' +
         '<span class="t">🔬 오늘 논문</span><span class="v">' + p + '/1</span>' +
         '<span class="s">누적 ' + readCount() + '건 · 최근 7일 ' + readInLastDays(7) + '건</span></button>' +
       '<button class="prc' + (e ? ' done' : '') + '" type="button" data-open="eng">' +
@@ -1911,108 +2043,219 @@
       (s.worst && s.worst.diff < 0 ? ' — 가장 급한 곳 <b>' + esc(s.worst.short) + '</b> ' + Math.abs(s.worst.diff) + '점 부족' : '');
   }
 
-  /* ── 논문 읽기 ─────────────────────────────────────── */
-  var KB_CATS = ['전체', 'TGV', 'FCBGA', 'RDL', '공통기술'];
+  /* ── R&D 맞춤 정리함 ───────────────────────────────── */
+  var RD_TAGS = [
+    { id: 'all',      label: '전체',                 card: '',               cls: '' },
+    { id: 'latest',   label: '🔥 최신 등록',          card: '',               cls: '' },
+    { id: 'bottomup', label: '🎯 TGV Bottom-up',      card: '🎯 Bottom-up',   cls: 't-bottomup', rx: /bottom[\s\-]?up|바텀[\s\-]?업|동박\s*(?:을|기저|시드)|캐리어\s*시드|비아\s*바닥|바닥\s*(?:성장|시드|부터|노출)|홀\s*바닥|시드리스|seedless|무시드|상향\s*충진|one[\s\-]?dimensional\s+bottom/i },
+    { id: 'pulse',    label: '⚡ 펄스·충진 파형',     card: '⚡ 펄스·충진',   cls: 't-pulse',    rx: /pulse|펄스|ppr|prp|\bpr\b|역펄스|양방향|브릿지|bridge|핀치[\s\-]?오프|pinch|딤플|dimple|보이드|\bvoids?\b|파형|waveform|듀티|duty|dwell|two[\s\-]?step|2단계(?!\s*증설)|주기적|bipolar|바이폴라|비대칭\s*펄스/i },
+    { id: 'additive', label: '🧪 첨가제·CVS 분석',    card: '🧪 첨가제·CVS',  cls: 't-additive', a: '첨가제·열화·분석', rx: /\bsps\b|\bmps\b|\bpeg\b|레벨러|level+er|레벨링|leveling|levelling|억제제|suppress|가속제|accelerat|촉진제|brightener|브라이트너|평탄제|\bcvs\b|\beis\b|열화|decompos|breakdown|분해|첨가제|additive|wetter|웨터|유기\s*첨가|부산물|by[\s\-]?product|농도\s*(?:측정|분석|검출)|정량|분석\s*법|모니터링|monitor|sers/i },
+    { id: 'anneal',   label: '🛡️ 어닐링·CMP·밀착',   card: '🛡️ 어닐링·CMP',  cls: 't-anneal',   rx: /anneal|어닐링|어닐|잔류\s*응력|residual\s*stress|돌출(?!부)|protrusion|\bcmp\b|디싱|dishing|평탄화|planariz|밀착|adhesion|접착|\bseed\b|시드|\bpda\b/i },
+    { id: 'equip',    label: '⚙️ 설비·유동·장비',     card: '⚙️ 설비·유동',   cls: 't-equip',    a: '파형·설비', rx: /양극|anode|유동|\bflow\b|노즐|nozzle|설비|장비|equipment|apparatus|plating\s*tool|\btool\b|zp300|mks|atotech|ebara|acm\s*research|lam\s*research|schmid|uyemura|대류|convection|hydrodynamic|물질\s*전달|mass\s*transfer|유속|유량|펌프|pump|순환(?!전압)|circulat|manifold|매니폴드|도금기|도금\s*장치/i }
+  ];
 
-  function renderKbCats() {
-    var html = '';
-    for (var i = 0; i < KB_CATS.length; i++) {
-      var c = KB_CATS[i];
-      html += '<button class="tagbtn' + (c === kbCat ? ' on' : '') + '" type="button" data-kc="' + esc(c) + '">' +
-        esc(c) + (c === '전체' ? '' : ' ' + (KB.counts[c] || '')) + '</button>';
-    }
-    $('#kbCats').innerHTML = html;
+  function rdDef(id) {
+    for (var i = 0; i < RD_TAGS.length; i++) if (RD_TAGS[i].id === id) return RD_TAGS[i];
+    return null;
   }
 
-  function kbFiltered() {
+  function rdHay(it) {
+    return (it.tc + ' ' + it.t + ' ' + it.s).toLowerCase();
+  }
+
+  /* 227건을 제목·요약·카테고리 키워드로 과제별 자동 태깅 */
+  function rdPrepare() {
+    var mx = '', i, t;
+    for (i = 0; i < KB.items.length; i++) {
+      if (KB.items[i].dt && KB.items[i].dt > mx) mx = KB.items[i].dt;
+    }
+    KB.latestDt = mx;
+    var counts = { all: KB.items.length, latest: 0, bottomup: 0, pulse: 0, additive: 0, anneal: 0, equip: 0 };
+    for (i = 0; i < KB.items.length; i++) {
+      var x = KB.items[i];
+      x.rdTags = [];
+      var hay = rdHay(x);
+      for (t = 2; t < RD_TAGS.length; t++) {
+        var d = RD_TAGS[t];
+        var hit = d.rx ? d.rx.test(hay) : false;
+        if (!hit && d.a && x.a === d.a) hit = true;
+        if (hit) { x.rdTags.push(d.id); counts[d.id]++; }
+      }
+      if (mx && x.dt === mx) counts.latest++;
+    }
+    KB.tagCounts = counts;
+    return counts;
+  }
+
+  function rdCountOf(id) {
+    if (!KB.tagCounts) rdPrepare();
+    return (KB.tagCounts && KB.tagCounts[id]) || 0;
+  }
+
+  function rdIsTag(it, id) {
+    if (id === 'all') return true;
+    if (id === 'latest') return !!it.dt && it.dt === KB.latestDt;
+    return (it.rdTags || []).indexOf(id) !== -1;
+  }
+
+  function rdQueryParts() {
+    var q = String(rdQ || '').trim().toLowerCase();
+    if (!q) return [];
+    return q.split(/\s+/).filter(function (x) { return !!x; });
+  }
+
+  function rdFiltered() {
+    var parts = rdQueryParts();
     var list = KB.items.filter(function (it) {
-      if (kbCat !== '전체' && it.c !== kbCat) return false;
-      if (kbFilter === 'unread') return !readNo(it.n);
-      if (kbFilter === 'read') return readNo(it.n);
+      if (!rdIsTag(it, rdTag)) return false;
+      if (rdUnread && readNo(it.n)) return false;
+      if (parts.length) {
+        var hay = (it.tc + ' ' + it.t + ' ' + it.s + ' ' + it.p + ' ' + it.d + ' ' + it.ap + ' ' + it.mt + ' ' + it.a + ' ' + it.ev + ' No.' + it.n + ' no.' + it.n).toLowerCase();
+        for (var i = 0; i < parts.length; i++) if (hay.indexOf(parts[i]) < 0) return false;
+      }
       return true;
     });
-    if (kbFilter === 'read') {
-      list.sort(function (a, b) { return (state.readPapers[String(b.n)] || '').localeCompare(state.readPapers[String(a.n)] || '') || b.n - a.n; });
-    } else {
-      list.sort(function (a, b) { return b.n - a.n; });
-    }
+    list.sort(function (a, b) {
+      var da = String(a.dt || ''), db = String(b.dt || '');
+      if (da !== db) return db.localeCompare(da);
+      return b.n - a.n;
+    });
     return list;
   }
 
-  function kbCardHtml(it) {
-    var isRead = readNo(it.n);
-    var open = !!kbOpen[it.n];
-    var links = '';
-    if (it.u) {
-      var parts = it.u.split(',');
-      for (var i = 0; i < parts.length && i < 2; i++) {
-        var url = parts[i].trim();
-        if (!/^https?:\/\//.test(url)) continue;
-        links += '<a class="ksrc" href="' + esc(url) + '" target="_blank" rel="noopener">🔗 출처 열기' +
-          (parts.length > 1 ? ' ' + (i + 1) : '') + ' ↗</a>';
-      }
+  function rdCountsNow() {
+    var total = KB.items.length, readN = 0;
+    for (var i = 0; i < KB.items.length; i++) if (readNo(KB.items[i].n)) readN++;
+    return { total: total, read: readN, unread: total - readN };
+  }
+
+  function rdChipsHtml() {
+    var c = rdCountsNow();
+    var html = '';
+    for (var i = 0; i < RD_TAGS.length; i++) {
+      var d = RD_TAGS[i];
+      var on = rdTag === d.id;
+      html += '<button class="rdchip' + (on ? ' on' : '') + '" type="button" data-rtag="' + d.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+        esc(d.label) + '<span class="n">' + rdCountOf(d.id) + '</span></button>';
     }
+    html += '<button class="rdchip unread' + (rdUnread ? ' on' : '') + '" type="button" data-runread="1" aria-pressed="' + (rdUnread ? 'true' : 'false') + '">📌 미읽음만<span class="n">' + c.unread + '</span></button>';
+    return html;
+  }
+
+  function rdCardHtml(it) {
+    var isRead = readNo(it.n);
+    var open = !!rdOpen[it.n];
+    var tags = it.rdTags || [];
+    var top = '', i;
+    for (i = 0; i < tags.length && i < 2; i++) {
+      var d = rdDef(tags[i]);
+      if (!d) continue;
+      top += '<span class="rdtag ' + d.cls + '">' + esc(d.card || d.label) + '</span>';
+    }
+    if (tags.length > 2) top += '<span class="rdtag more">+' + (tags.length - 2) + '</span>';
+    var dtxt = it.dt ? '등록 ' + it.dt.slice(5) : '';
+
+    var urls = [], parts = it.u ? it.u.split(',') : [];
+    for (i = 0; i < parts.length; i++) {
+      var url = parts[i].trim();
+      if (/^https?:\/\//.test(url)) urls.push(url);
+    }
+    var detailLinks = '';
+    for (i = 1; i < urls.length; i++) {
+      detailLinks += '<a class="ksrc" href="' + esc(urls[i]) + '" target="_blank" rel="noopener">🔗 원문 출처 ' + (i + 1) + ' ↗</a>';
+    }
+    var footLink = urls.length
+      ? '<a class="rdlink" href="' + esc(urls[0]) + '" target="_blank" rel="noopener">🔗 원문 열기 ↗</a>'
+      : '<span class="rdlink off">원문 링크 없음</span>';
+
+    var readLabel = isRead
+      ? ('✅ 읽음 · ' + esc(String(state.readPapers[String(it.n)] || '').slice(5)))
+      : '✅ 읽음 완료';
+    var metaBits = [it.c, it.y, it.mt, it.ev, it.a].filter(Boolean).join(' · ');
+    var allTags = '';
+    if (tags.length > 2) {
+      allTags = '<span class="klab">이 논문의 과제 태그</span><div class="rdtags">';
+      for (i = 0; i < tags.length; i++) {
+        var td = rdDef(tags[i]);
+        if (td) allTags += '<span class="rdtag ' + td.cls + '">' + esc(td.card || td.label) + '</span>';
+      }
+      allTags += '</div>';
+    }
+
     var body =
-      '<div class="kbody' + (open ? '' : ' hidden') + '">' +
-        (it.s ? '<span class="klab">핵심 요약</span><p class="ktx">' + esc(it.s) + '</p>' : '') +
-        (it.p ? '<span class="klab">핵심 원리</span><p class="ktx">' + esc(it.p) + '</p>' : '') +
-        (it.ap ? '<span class="klab">적용 시사점</span><p class="ktx">' + esc(it.ap) + '</p>' : '') +
-        links +
-        '<p class="kmeta">' + esc([it.y, it.mt, it.dt ? '등록 ' + it.dt : ''].filter(Boolean).join(' · ')) + '</p>' +
-        '<button class="kdone' + (isRead ? ' on' : '') + '" type="button" data-act="read" data-no="' + it.n + '">' +
-          (isRead ? '✅ 읽음 완료 (' + esc(state.readPapers[String(it.n)] || '') + ') — 다시 누르면 취소'
-                  : '✅ 읽음 완료 체크') +
-        '</button>' +
+      '<div class="rdbody' + (open ? '' : ' hidden') + '">' +
+        (it.p ? '<span class="klab">핵심 원리 · 메커니즘</span><p class="ktx">' + esc(it.p) + '</p>' : '') +
+        (it.d ? '<span class="klab">패턴밀집도 · 균일도 연계</span><p class="ktx">' + esc(it.d) + '</p>' : '') +
+        allTags +
+        (detailLinks ? '<span class="klab">원문 출처</span><div class="rdlinks">' + detailLinks + '</div>' : '') +
+        (metaBits ? '<p class="kmeta">' + esc(metaBits) + '</p>' : '') +
       '</div>';
 
-    return '<div class="kcard' + (isRead ? ' read' : '') + '" data-no="' + it.n + '">' +
-      '<button class="khead" type="button" data-act="toggle" data-no="' + it.n + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
-        '<span class="kmeta2">' +
-          '<span class="kno">No.' + it.n + '</span>' +
-          '<span class="kcat ' + esc(it.c) + '">' + esc(it.c || '기타') + '</span>' +
-          '<span class="kstate">' + (isRead ? '✓' : (open ? '▴' : '▾')) + '</span>' +
-        '</span>' +
-        '<span class="ktit">' + esc(shortTitle(it)) +
-          '<small>' + esc([it.mt, it.y].filter(Boolean).join(' · ')) + '</small></span>' +
-      '</button>' + body + '</div>';
+    return '<article class="rdcard' + (isRead ? ' read' : '') + (open ? ' open' : '') + '" data-no="' + it.n + '">' +
+      '<div class="rdtop">' +
+        '<span class="rdno">No.' + it.n + '</span>' + top +
+        (dtxt ? '<span class="rddate">' + esc(dtxt) + '</span>' : '') +
+      '</div>' +
+      '<button class="rdhead" type="button" data-ract="toggle" data-no="' + it.n + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+        '<span class="rdtit">' + esc(shortTitle(it)) + '</span>' +
+        (it.s ? '<span class="rdsum"><span class="rdlab">핵심 요약</span><span class="rdtxt">' + esc(it.s) + '</span></span>' : '') +
+        (it.ap ? '<span class="rdap"><span class="rdlab">적용 포인트</span><span class="rdtxt2">' + esc(it.ap) + '</span></span>' : '') +
+        '<span class="rdtoggle">' + (open ? '접기 ▴' : '자세히 보기 ▾') + '</span>' +
+      '</button>' +
+      body +
+      '<div class="rdfoot">' + footLink +
+        '<button class="rdread' + (isRead ? ' on' : '') + '" type="button" data-ract="read" data-no="' + it.n + '">' + readLabel + '</button>' +
+      '</div>' +
+    '</article>';
   }
 
-  function renderKb() {
+  function renderRd() {
+    var countEl = $('#rdCount');
+    if (!countEl) return;
     if (!KB.ready) {
       if (KB.error) return;
-      $('#kbNote').textContent = '지식베이스를 불러오는 중…';
-      $('#kbList').innerHTML = '';
+      var hs = $('#rdHeroSub');
+      if (hs) hs.textContent = '지식베이스 불러오는 중…';
+      $('#rdList').innerHTML = '';
+      countEl.textContent = '';
       return;
     }
-    var unread = KB.items.filter(function (it) { return !readNo(it.n); }).length;
-    $('#kbNote').innerHTML = '전해구리도금 논문 <b>' + KB.total + '건</b> 중 <b>' + readCount() + '건</b> 읽음. 카드를 눌러 요약·원리·시사점을 보고 <b>[읽음 완료 체크]</b>를 누르면 점수가 바로 오릅니다.';
+    if (!KB.tagCounts) rdPrepare();
+    var c = rdCountsNow();
+    var totalAll = KB.total || c.total;
+    $('#rdHeroSub').textContent = '지식베이스 ' + totalAll + '건 · 갱신 ' + (KB.updated || '–');
+    $('#rdHeroMeta').innerHTML = '읽음 <b>' + c.read + '</b>건 · 안 읽음 <b>' + c.unread + '</b>건';
+    var pct = c.total ? Math.max(c.read > 0 ? 2 : 0, Math.min(100, c.read / c.total * 100)) : 0;
+    $('#rdReadBar').style.width = pct.toFixed(1) + '%';
 
-    renderKbCats();
+    $('#rdChips').innerHTML = rdChipsHtml();
+    $('#rdClear').hidden = !rdQ;
 
-    var list = kbFiltered();
-    $('#kbCount').innerHTML = '안 읽음 <b>' + unread + '건</b> · 읽음 <b>' + readCount() + '건</b> · 지금 목록 <b>' + list.length + '건</b>';
+    var list = rdFiltered();
+    var def = rdDef(rdTag) || RD_TAGS[0];
+    var q = String(rdQ || '').trim();
+    var label = rdTag === 'latest'
+      ? ('🔥 최신 등록' + (KB.latestDt ? ' (' + KB.latestDt + ')' : ''))
+      : (rdTag === 'all' ? '전체' : def.label);
+    countEl.innerHTML = '<b>' + esc(label) + '</b> — 지금 목록 <b>' + list.length + '건</b>' +
+      (rdUnread ? ' · 📌 미읽음만' : '') + ' · 최신순' + (q ? ' · "' + esc(q) + '" 검색' : '');
 
+    var listEl = $('#rdList');
     if (!list.length) {
-      $('#kbList').innerHTML = '<p class="empty">' +
-        (kbFilter === 'read' ? '아직 읽음 체크한 논문이 없습니다. 카드를 펼쳐 첫 논문을 읽어 보세요.'
-                             : '이 조건에 남은 논문이 없습니다. 다른 필터를 눌러 보세요.') + '</p>';
+      listEl.innerHTML = '<p class="empty">' +
+        (q ? '"' + esc(q) + '"에 맞는 논문이 없습니다. 다른 검색어를 넣거나 전체에서 찾아보세요.'
+           : (rdUnread ? '이 조건에 남은 안 읽은 논문이 없습니다.' : '이 조건에 맞는 논문이 없습니다.')) + '</p>' +
+        ((rdTag !== 'all' || rdUnread || q) ? '<button class="kmore" type="button" data-ract="reset">전체 보기로 돌아가기</button>' : '');
       return;
     }
 
-    var show = list.slice(0, kbLimit);
+    var show = list.slice(0, rdLimit);
     var html = '';
-    for (var i = 0; i < show.length; i++) html += kbCardHtml(show[i]);
+    for (var i = 0; i < show.length; i++) html += rdCardHtml(show[i]);
     if (list.length > show.length) {
-      html += '<button class="kmore" type="button" data-act="more">' + (list.length - show.length) + '건 더 보기 ▾</button>';
+      html += '<button class="kmore" type="button" data-ract="more">' + (list.length - show.length) + '건 더 보기 ▾</button>';
     }
-    $('#kbList').innerHTML = html;
-  }
-
-  function updateKbCount() {
-    if (!KB.ready) return;
-    var unread = KB.items.filter(function (it) { return !readNo(it.n); }).length;
-    $('#kbCount').innerHTML = '안 읽음 <b>' + unread + '건</b> · 읽음 <b>' + readCount() + '건</b> · 지금 목록 <b>' + kbFiltered().length + '건</b>';
-    $('#kbNote').innerHTML = '전해구리도금 논문 <b>' + KB.total + '건</b> 중 <b>' + readCount() + '건</b> 읽음. 카드를 눌러 요약·원리·시사점을 보고 <b>[읽음 완료 체크]</b>를 누르면 점수가 바로 오릅니다.';
+    listEl.innerHTML = html;
   }
 
   function togglePaper(n) {
@@ -2030,7 +2273,7 @@
     }
     save(true);
     renderBanner(); renderGoals(); renderKpis(); renderAreas(); renderQuick(); renderPractice();
-    updateKbCount();
+    renderRd();
   }
 
   /* ── 영어 읽기 ─────────────────────────────────────── */
@@ -2518,7 +2761,12 @@
         '</p>' +
       '</div>';
     }
-    $('#targetList').innerHTML = html;
+    var tl = $('#targetList');
+    if (tl) tl.innerHTML = html;
+    var tlm = $('#targetListMain');
+    if (tlm) tlm.innerHTML = html;
+    var tn = $('#tgNoteMain');
+    if (tn) tn.innerHTML = '주간 채용 동향 공고 <b>' + TARGETS.length + '건</b>. 요구 수준은 공고 키워드로 매긴 추정값이고, 갭 상세에서 슬라이더를 움직이면 실시간으로 다시 계산됩니다.';
   }
 
   /* ── 이번 주 ───────────────────────────────────────── */
@@ -2550,7 +2798,6 @@
   /* ── 모달 제어 ─────────────────────────────────────── */
   var TITLES = {
     practice: '오늘의 실천 · 성장 기록',
-    kb: '🔬 논문 읽기 — 전해구리도금 전문가',
     eng: '🇺🇸 오늘의 영어 한 문장',
     gap: '내 수준 vs 시장 요구',
     themes: '누적 자료 · 기술 테마',
@@ -2563,7 +2810,6 @@
 
   function renderPanel(name) {
     if (name === 'practice') renderPractice();
-    else if (name === 'kb') renderKb();
     else if (name === 'eng') renderEng();
     else if (name === 'gap') renderGap();
     else if (name === 'themes') renderThemes();
@@ -2614,6 +2860,21 @@
   }
 
   document.addEventListener('click', function (e) {
+    var tabBtn = e.target.closest ? e.target.closest('#topNav [data-tab]') : null;
+    if (tabBtn) {
+      e.preventDefault();
+      setTab(tabBtn.getAttribute('data-tab'));
+      return;
+    }
+    var go = e.target.closest ? e.target.closest('[data-gotab]') : null;
+    if (go) {
+      e.preventDefault();
+      var tgt = go.getAttribute('data-gotab');
+      if (go.hasAttribute('data-rdtag')) { rdTag = go.getAttribute('data-rdtag'); rdLimit = 20; }
+      if (openName) closeSheet();
+      setTab(tgt);
+      return;
+    }
     var opener = e.target.closest ? e.target.closest('[data-open]') : null;
     if (!opener) return;
     e.preventDefault();
@@ -2628,60 +2889,79 @@
     if ((e.key === 'Escape' || e.key === 'Esc') && openName) closeSheet();
   });
 
-  /* ── 논문 읽기 이벤트 ──────────────────────────────── */
-  $('#kbFilters').addEventListener('click', function (e) {
-    var b = e.target.closest ? e.target.closest('[data-kf]') : null;
+  /* ── 상단 탭 전환 ──────────────────────────────────── */
+  function setTab(name) {
+    if (name !== 'rd' && name !== 'targets') name = 'home';
+    topTab = name;
+    var btns = $$('#topNav .tabbtn');
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute('data-tab') === name;
+      btns[i].classList.toggle('on', on);
+      btns[i].setAttribute('aria-selected', on ? 'true' : 'false');
+    }
+    $('#viewHome').hidden = name !== 'home';
+    $('#viewRd').hidden = name !== 'rd';
+    $('#viewTargets').hidden = name !== 'targets';
+    if (name === 'rd') renderRd();
+    else if (name === 'targets') renderTargets();
+    try { window.scrollTo(0, 0); } catch (e) {}
+  }
+
+  /* ── R&D 맞춤 정리함 이벤트 ──────────────────────────── */
+  $('#rdChips').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-rtag],[data-runread]') : null;
     if (!b) return;
-    kbFilter = b.getAttribute('data-kf');
-    kbLimit = 40;
-    $$('#kbFilters .minibtn').forEach(function (x) {
-      x.className = 'minibtn' + (x.getAttribute('data-kf') === kbFilter ? ' on' : '');
-    });
-    renderKb();
+    if (b.hasAttribute('data-runread')) rdUnread = !rdUnread;
+    else rdTag = b.getAttribute('data-rtag') || 'all';
+    rdLimit = 20;
+    renderRd();
   });
-  $('#kbCats').addEventListener('click', function (e) {
-    var b = e.target.closest ? e.target.closest('[data-kc]') : null;
-    if (!b) return;
-    kbCat = b.getAttribute('data-kc');
-    kbLimit = 40;
-    renderKb();
+  $('#rdQ').addEventListener('input', function () {
+    rdQ = this.value || '';
+    rdLimit = 20;
+    renderRd();
   });
-  $('#kbList').addEventListener('click', function (e) {
-    var b = e.target.closest ? e.target.closest('[data-act]') : null;
+  $('#rdClear').addEventListener('click', function () {
+    var q = $('#rdQ');
+    q.value = '';
+    rdQ = '';
+    rdLimit = 20;
+    renderRd();
+    try { q.focus(); } catch (e) {}
+  });
+  $('#rdList').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-ract]') : null;
     if (!b) return;
-    var act = b.getAttribute('data-act');
+    var act = b.getAttribute('data-ract');
     if (act === 'more') {
-      kbLimit += 40;
-      renderKb();
+      rdLimit += 20;
+      renderRd();
+      return;
+    }
+    if (act === 'reset') {
+      rdTag = 'all'; rdUnread = false; rdQ = '';
+      var q0 = $('#rdQ');
+      if (q0) q0.value = '';
+      rdLimit = 20;
+      renderRd();
       return;
     }
     var n = Number(b.getAttribute('data-no'));
     if (!n) return;
     if (act === 'toggle') {
-      kbOpen[n] = !kbOpen[n];
-      var card = b.closest('.kcard');
+      rdOpen[n] = !rdOpen[n];
+      var card = b.closest('.rdcard');
       if (!card) return;
-      var body = card.querySelector('.kbody');
-      if (body) body.classList.toggle('hidden', !kbOpen[n]);
-      var stt = card.querySelector('.kstate');
-      if (stt) stt.textContent = readNo(n) ? '✓' : (kbOpen[n] ? '▴' : '▾');
-      b.setAttribute('aria-expanded', kbOpen[n] ? 'true' : 'false');
+      card.classList.toggle('open', !!rdOpen[n]);
+      var body = card.querySelector('.rdbody');
+      if (body) body.classList.toggle('hidden', !rdOpen[n]);
+      b.setAttribute('aria-expanded', rdOpen[n] ? 'true' : 'false');
+      var tg = b.querySelector('.rdtoggle');
+      if (tg) tg.textContent = rdOpen[n] ? '접기 ▴' : '자세히 보기 ▾';
       return;
     }
     if (act === 'read') {
       togglePaper(n);
-      var card2 = b.closest('.kcard');
-      if (!card2) return;
-      var isRead = readNo(n);
-      card2.classList.toggle('read', isRead);
-      var noEl = card2.querySelector('.kno');
-      if (noEl) noEl.textContent = 'No.' + n;
-      b.classList.toggle('on', isRead);
-      b.textContent = isRead ? '✅ 읽음 완료 (' + (state.readPapers[String(n)] || '') + ') — 다시 누르면 취소' : '✅ 읽음 완료 체크';
-      var stt2 = card2.querySelector('.kstate');
-      if (stt2) stt2.textContent = isRead ? '✓' : (kbOpen[n] ? '▴' : '▾');
-      var head = card2.querySelector('.khead');
-      if (head) head.setAttribute('aria-expanded', kbOpen[n] ? 'true' : 'false');
       return;
     }
   });
@@ -2961,6 +3241,7 @@
       renderSummary();
       renderPanel(openName || 'menu');
       renderMenuState();
+      if (topTab === 'rd') renderRd();
       toast('불러왔습니다 — 무기 ' + state.weapons.length + '건 · 논문 ' + readCount() + '건');
     };
     reader.onerror = function () { toast('파일을 읽는 중 문제가 생겼습니다'); };
@@ -2975,13 +3256,14 @@
     sortMode = 'default';
     filterTag = '전체';
     editingId = null;
-    kbOpen = {};
+    rdOpen = {};
     engOpen = {};
     prevBonus = {};
     $('#weaponForm').classList.add('hidden');
     renderSummary();
     renderPanel(openName || 'menu');
     renderMenuState();
+    if (topTab === 'rd') renderRd();
     toast('처음 상태로 돌렸습니다');
   });
 
@@ -3009,6 +3291,8 @@
   function renderAll() {
     renderSummary();
     renderMenuState();
+    if (topTab === 'rd') renderRd();
+    else if (topTab === 'targets') renderTargets();
     if (!openName) return;
     var ae = document.activeElement;
     if (ae && ae.closest && ae.closest('.panel') && (ae.tagName === 'TEXTAREA' || ae.classList.contains('ctl-range'))) return;
