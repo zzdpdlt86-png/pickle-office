@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 13:06 KST",
+  "updated_at": "2026-12-19 15:06 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 67,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "13:06",
           "round": "1/2 신규"
+        },
+        {
+          "at": "15:06",
+          "round": "2/2 복습"
         }
       ],
       "theme": "관광·티켓",
@@ -31,6 +35,21 @@
               "who": "B",
               "en": "It's 10 dollars for adults and 5 dollars for children.",
               "ko": "어른은 10달러, 어린이는 5달러입니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "How much is the entrance fee for three people?",
+              "ko": "세 명 입장료가 얼마인가요?"
+            },
+            {
+              "who": "B",
+              "en": "Two adults and one child? That's 25 dollars in total.",
+              "ko": "성인 두 분에 어린이 한 명이면 총 25달러입니다."
             }
           ]
         }
