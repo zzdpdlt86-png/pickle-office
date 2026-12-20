@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 19:02 KST",
+  "updated_at": "2026-12-20 21:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 72,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "19:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "21:03",
+          "round": "2/2 복습"
         }
       ],
+      "review": "2026-12-20 21:03",
       "theme": "식당·이동",
       "phrase": "Could you turn down the AC?",
       "pron": "쿠쥬 턴 다운 디 에이씨",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Sure, I'll adjust it right away.",
               "ko": "네, 바로 조절해 드릴게요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "It's freezing in this bus. Could you turn down the AC?",
+              "ko": "버스 안이 너무 추워요. 에어컨 좀 줄여 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Oh, sorry about that! I'll lower it now.",
+              "ko": "아, 죄송해요! 지금 바로 낮출게요."
             }
           ]
         }
