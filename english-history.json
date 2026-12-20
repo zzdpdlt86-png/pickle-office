@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 11:03 KST",
+  "updated_at": "2026-12-20 13:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 70,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "11:03",
           "round": "1/2 신규"
+        },
+        {
+          "at": "13:02",
+          "round": "2/2 복습"
         }
       ],
+      "review": "2026-12-20 13:02",
       "theme": "관광·일상",
       "phrase": "Can I take a photo here?",
       "pron": "캔 아이 테이커 포토 히어",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Yes, of course. Just no flash, please.",
               "ko": "네, 물론이죠. 플래시만 꺼 주세요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I take a photo here? The view is amazing!",
+              "ko": "여기서 사진 찍어도 되나요? 풍경이 정말 멋지네요!"
+            },
+            {
+              "who": "B",
+              "en": "Sure, go ahead. I can take one for you if you want.",
+              "ko": "네, 찍으세요. 원하시면 제가 찍어 드릴게요."
             }
           ]
         }
