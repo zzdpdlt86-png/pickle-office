@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-20 09:03 KST",
+  "updated_at": "2026-12-20 11:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 69,
+  "count": 70,
   "sentences": [
+    {
+      "id": "2026-12-20-take-photo-here",
+      "date": "2026-12-20",
+      "dateLabel": "12월 20일 (일)",
+      "slots": [
+        {
+          "at": "11:03",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "관광·일상",
+      "phrase": "Can I take a photo here?",
+      "pron": "캔 아이 테이커 포토 히어",
+      "meaning": "여기서 사진 찍어도 되나요?",
+      "tip": "전시관, 카페, 사원 등 사진 촬영이 가능한지 정중히 물어볼 때 바로 쓸 수 있는 문장이에요. 'take a'를 자연스럽게 이어서 '테이커'처럼 발음하면 훨씬 부드럽습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can I take a photo here?",
+              "ko": "실례합니다, 여기서 사진 찍어도 되나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, of course. Just no flash, please.",
+              "ko": "네, 물론이죠. 플래시만 꺼 주세요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-19-shuttle-airport",
       "date": "2026-12-19",
