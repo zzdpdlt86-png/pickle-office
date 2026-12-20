@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 21:08 KST",
+  "updated_at": "2026-12-20 09:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 69,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "21:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "09:03",
+          "round": "2/2 복습"
         }
       ],
+      "review": "2026-12-20 09:03",
       "theme": "호텔·공항 이동",
       "phrase": "Is there a shuttle to the airport?",
       "pron": "이즈 데어 러 셔틀 투 디 에어포트",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Yes, it leaves every hour from the lobby.",
               "ko": "네, 로비에서 매시간 출발해요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, is there a shuttle to the airport tomorrow morning?",
+              "ko": "실례합니다, 내일 아침에 공항으로 가는 셔틀이 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, we have one at 8 a.m. Would you like me to reserve seats for you?",
+              "ko": "네, 오전 8시에 한 대 있어요. 좌석 예약해 드릴까요?"
             }
           ]
         }
