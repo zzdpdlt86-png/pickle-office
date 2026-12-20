@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 15:02 KST",
+  "updated_at": "2026-12-20 17:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 71,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "15:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "17:02",
+          "round": "2/2 복습"
         }
       ],
+      "review": "2026-12-20 17:02",
       "theme": "쇼핑·예약",
       "phrase": "Can I get a refund?",
       "pron": "캔 아이 게러 리펀드",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Sure, do you have the receipt with you?",
               "ko": "네, 영수증 가지고 계신가요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "We have to leave early. Can I get a refund on our tickets?",
+              "ko": "일찍 출발해야 해서요. 표 환불받을 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, you can get a full refund if you cancel before 6 p.m.",
+              "ko": "네, 오후 6시 전에 취소하시면 전액 환불됩니다."
             }
           ]
         }
