@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 17:02 KST",
+ "updated_at": "2026-12-20 19:02 KST",
  "kb": {
   "total": 227,
   "fcbga": 49,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "17:02",
-   "state": "완료 (2/2 복습)"
+   "at": "19:02",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 227건 · 오늘 주제 후보는 동박을 시드로 바텀업 TGV+TMV를 한 번에 채우는 특허(No.220)와 화웨이·푸단의 폴리피리딘계 레벨러(No.216)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "무진일 일요일! 머릿속에 쌓여 있던 것들을 한 번 시원하게 정리하고 물꼬를 트기 좋은 날이에요—가볍게 비우면 다음 주가 훨씬 가벼워져요",
-  "dog": "Can I get a refund? (2/2 복습)",
+  "dog": "Could you turn down the AC? (1/2 신규)",
   "squirrel": "12/19 리포트 완료! TrustMRR 6,353개 프로젝트 분석 결과 팔로워 수와 매출 상관은 0.25에 불과했고, 국내 HN푸드는 거창한 자동화 서버를 접고 '단순 바이브코딩 미니툴'로 매출 +6.4%·재구매율 15%를 냈어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 커리어 보드에 'R&D 맞춤 정리함'을 열었어요! 지식베이스 227건을 최신·TGV Bottom-up·펄스·첨가제·어닐링·설비 과제별로 정리해 최신순으로 찾아보고 바로 읽음 체크!"
@@ -77,12 +77,12 @@
    "nextTopic": "다음 주제 후보: 동박 시드 bottom-up의 측벽 비접착 신뢰성, 바닥 시드 노출 TGV의 전류분포, 보호막+습식 에칭의 CMP 대체 가능성, 벤조트리아졸-4급암모늄 레벨러의 TGV 실증, 폴리피리딘 레벨러의 농도 창"
   },
   "dog": {
-   "asOf": "2026-12-20 17:02",
-   "phrase": "Can I get a refund?",
-   "pron": "캔 아이 게러 리펀드",
-   "meaning": "환불받을 수 있나요?",
-   "round": "2/2 복습",
-   "dialog": "A: We have to leave early. Can I get a refund on our tickets? / B: Yes, you can get a full refund if you cancel before 6 p.m.",
+   "asOf": "2026-12-20 19:02",
+   "phrase": "Could you turn down the AC?",
+   "pron": "쿠쥬 턴 다운 디 에이씨",
+   "meaning": "에어컨 좀 줄여 주실 수 있나요?",
+   "round": "1/2 신규",
+   "dialog": "A: Excuse me, it's a bit cold here. Could you turn down the AC? / B: Sure, I'll adjust it right away.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
