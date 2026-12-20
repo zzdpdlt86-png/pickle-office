@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-20 17:02 KST",
+  "updated_at": "2026-12-20 19:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 71,
+  "count": 72,
   "sentences": [
+    {
+      "id": "2026-12-20-turn-down-ac",
+      "date": "2026-12-20",
+      "dateLabel": "12월 20일 (일)",
+      "slots": [
+        {
+          "at": "19:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·이동",
+      "phrase": "Could you turn down the AC?",
+      "pron": "쿠쥬 턴 다운 디 에이씨",
+      "meaning": "에어컨 좀 줄여 주실 수 있나요?",
+      "tip": "동남아 식당이나 버스, 호텔에서 실내가 너무 추울 때 꼭 필요한 표현이에요. 'air conditioning'을 줄여서 'AC(에이씨)'라고 말하면 훨씬 간단하고 자연스럽습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, it's a bit cold here. Could you turn down the AC?",
+              "ko": "실례합니다, 여기가 좀 추운데 에어컨 좀 줄여 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, I'll adjust it right away.",
+              "ko": "네, 바로 조절해 드릴게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-20-get-refund",
       "date": "2026-12-20",
