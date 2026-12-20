@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-20 13:02 KST",
+  "updated_at": "2026-12-20 15:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 70,
+  "count": 71,
   "sentences": [
+    {
+      "id": "2026-12-20-get-refund",
+      "date": "2026-12-20",
+      "dateLabel": "12월 20일 (일)",
+      "slots": [
+        {
+          "at": "15:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "쇼핑·예약",
+      "phrase": "Can I get a refund?",
+      "pron": "캔 아이 게러 리펀드",
+      "meaning": "환불받을 수 있나요?",
+      "tip": "사이즈가 안 맞거나 일정이 바뀌어 물건·티켓을 환불할 때 쓰는 기본 문장이에요. 'get a'를 자연스럽게 이어 '게러'처럼 발음하면 훨씬 편하게 들립니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can I get a refund for this?",
+              "ko": "실례합니다, 이거 환불받을 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, do you have the receipt with you?",
+              "ko": "네, 영수증 가지고 계신가요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-20-take-photo-here",
       "date": "2026-12-20",
