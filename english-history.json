@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 09:02 KST",
+  "updated_at": "2026-12-21 11:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 73,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "09:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "11:02",
+          "round": "2/2 복습"
         }
       ],
-      "review": null,
+      "review": "2026-12-21 11:02",
       "theme": "길찾기·이동",
       "phrase": "Is it walkable from here?",
       "pron": "이즈 잇 워커블 프럼 히어",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Yes, it's about a ten-minute walk straight down this street.",
               "ko": "네, 이 길로 쭉 직진하시면 걸어서 10분 정도 걸려요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Is the museum walkable from our hotel?",
+              "ko": "박물관은 우리 호텔에서 걸어갈 만한 거리인가요?"
+            },
+            {
+              "who": "B",
+              "en": "No, it's a bit too far to walk. Let's take a taxi.",
+              "ko": "아니요, 걸어가기엔 좀 멀어요. 택시를 타요."
             }
           ]
         }

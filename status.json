@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 09:02 KST",
+ "updated_at": "2026-12-21 11:02 KST",
  "kb": {
   "total": 234,
   "fcbga": 49,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "09:02",
-   "state": "완료 (1/2 신규)"
+   "at": "11:02",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 234건 · 오늘 주제 후보는 양면 펄스로 관통홀 중앙에 다리 놓고 DC로 채우는 복합 파형 특허(No.230)와 고AR 50:1을 위한 PPR 통합 칼럼(No.231)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "기사일 월요일! 눈썰미와 추진력이 함께 붙는 날이에요—오전에 핵심 과제부터 먼저 손에 잡으면 하루가 술술 풀립니다",
-  "dog": "Is it walkable from here? (1/2 신규)",
+  "dog": "Is it walkable from here? (2/2 복습)",
   "squirrel": "12/20 리포트 완료! 본업 유지하며 퇴근 후·주말로 월 MRR $4,500 만든 엔지니어(Underpriced AI)와 AI 외주 100건·연 5,000만 원 달성한 40대 비개발자 직장인(불혹코딩), 그리고 낮에 초안·밤에 정산 후 폰으로 승인만 누르는 MCP 예약 에이전트 운영법을 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 12/20 점검 완료! 지식베이스 227건의 오늘 신규(No.216~227)를 TGV 바텀업·레벨러·CMP 대체 테마 근거에 연결했어요. 오늘 마감이던 KCC글라스 수시채용도 체크해 두었습니다."
@@ -77,12 +77,12 @@
    "nextTopic": "다음 주제 후보: 위상차/동기 양면 펄스의 브리지 형성 조건, 고AR PTH·TGV에서 PPR 파형과 약액의 상호작용, EBSD 미세조직과 Cu pumping 상관, 고속 전단 유동의 비아 입구 물질전달 효과, TGV 파운드리 모델의 충진 수율"
   },
   "dog": {
-   "asOf": "2026-12-21 09:02",
+   "asOf": "2026-12-21 11:02",
    "phrase": "Is it walkable from here?",
    "pron": "이즈 잇 워커블 프럼 히어",
    "meaning": "여기서 걸어갈 만한 거리인가요?",
-   "round": "1/2 신규",
-   "dialog": "A: Excuse me, where is Ben Thanh Market? Is it walkable from here? / B: Yes, it's about a ten-minute walk straight down this street.",
+   "round": "2/2 복습",
+   "dialog": "A: Is the museum walkable from our hotel? / B: No, it's a bit too far to walk. Let's take a taxi.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
