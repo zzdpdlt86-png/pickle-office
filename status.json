@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-21 21:05 KST",
+ "updated_at": "2026-12-22 00:07 KST",
  "kb": {
-  "total": 234,
-  "fcbga": 49,
-  "tgv": 80,
+  "total": 243,
+  "fcbga": 50,
+  "tgv": 85,
   "rdl": 19,
-  "common": 86,
-  "latest": "No.230 MacDermid Enthone 복합 파형(양면 펄스 브리지+DC) JP 특허(JP7966591B2) · No.231 I-Connect007 12월호 고AR 50:1 PTH·PPR 통합 칼럼 · No.232 芯慧联 SVita H300 웨이퍼레벨 ECD 장비 · No.233 YURAY TECH TGV Cu EBSD 미세조직 데이터 · No.234 川寶科技 TGV 원스톱 Pure Foundry"
+  "common": 89,
+  "latest": "No.237 MacDermid Enthone 복합 파형 PCT(양면 비동기·관통홀 컨포멀, WO2026256749A1) · No.238 厦门大学 관통홀 중간 브리징 장치·확산확률모델·자동제어(CN123311164A) · No.239 成都奕成 TGV 단면 전기도금 자가-바텀업(CN123283506A) · No.240 江苏广昇 활성 보조층 TGV 구리 충진 수율(CN123260830A) · No.241 ACM Shanghai 확산판 밀봉 균일 도금 장치(CN123311163A) · No.242 Rumien Wire Core 삽입형 TGV · No.243 BOE·Applied NEXX ECD 설비 개조 질의"
  },
  "routines": [
   {
@@ -41,8 +41,8 @@
   }
  ],
  "quotes": {
-  "tiger": "지식베이스 234건 누적 완료 · 신규 5건(No.230~234) — MacDermid 복합 파형 JP특허(양면 펄스 브리지+DC), I-Connect007 고AR 50:1 PTH·PPR 칼럼, 芯慧联 SVita H300 장비, YURAY TGV-Cu EBSD 미세조직, 川寶 TGV 파운드리 (TGV 80·FCBGA 49·RDL 19·공통 86)",
-  "owl": "지식베이스 234건 · 오늘 주제 후보는 양면 펄스로 관통홀 중앙에 다리 놓고 DC로 채우는 복합 파형 특허(No.230)와 고AR 50:1을 위한 PPR 통합 칼럼(No.231)",
+  "tiger": "지식베이스 243건 누적 완료 · 신규 7건(No.237~243) — MacDermid Enthone 복합 파형 PCT(양면 비동기·관통홀 컨포멀), 厦门大学 중간 브리징 자동제어, 成都奕成 TGV 단면 bottom-up, 江苏广昇 활성 보조층, ACM 균일 도금 장치, Rumien Wire Core TGV, BOE·Applied NEXX ECD (TGV 85·FCBGA 50·RDL 19·공통 89)",
+  "owl": "지식베이스 243건 · 오늘 주제 후보는 관통홀 양면 비동기 복합 PPR 파형 특허(No.237)와 관통홀 중간 브리징을 확산확률모델로 예측·제어하는 특허(No.238)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "기사일 월요일! 눈썰미와 추진력이 함께 붙는 날이에요—오전에 핵심 과제부터 먼저 손에 잡으면 하루가 술술 풀립니다",
   "dog": "Do you have a hair dryer? (1/2 신규)",
@@ -52,29 +52,31 @@
  },
  "details": {
   "tiger": {
-   "asOf": "2026-12-21 00:07",
-   "headline": "지식베이스 234건 · 관통홀 복합 파형 특허와 고AR PPR, TGV Cu 미세조직·설비 동향",
+   "asOf": "2026-12-22 00:07",
+   "headline": "지식베이스 243건 · 양면 비동기 복합 PPR 파형 PCT와 관통홀 브리징 자동제어, TGV 충진·삽입형 대체기술",
    "recent": [
-    "No.230 MacDermid Enthone JP7966591B2 — 양면 펄스(순방향–역방향–순방향–휴지)로 관통홀 중앙에 구리를 브리지해 마주보는 두 블라인드 비아를 만들고 이어 DC로 채우는 복합 파형. 한쪽 면의 펄스 휴지가 반대쪽 순방향 펄스와 겹치는 구성을 포함(등록공고 2026-12-16)",
-    "No.231 I-Connect007 Magazine 2026-12 — AI 서버 보드가 약 6 mm에서 8~10 mm·AR 50:1로 두꺼워지며 throwing power(TP=t_center/t_surface) 확보가 DC 한계를 넘어 PPR로 넘어가야 한다는 MacDermid Alpha(Tyler Banker) 칼럼. 파형·설비(펄스 정류기·복수 양극·유동/회전 음극)·약품을 통합 시스템으로 봐야 한다고 제시",
-    "No.233 YURAY TECH TGV Cu EBSD — 비아 상·중·하 HAGB 99.16·99.37·99.44%, LAGB <0.85%, 수(數)기준 결정립경 1.25·1.09·1.13 μm, MUD 1.49·1.66·1.95(모두 <2.0)의 약한 집합조직 등축 다결정. 깊이 방향 미세조직 균일도로 Cu pumping·측벽 미크로크랙 리스크를 낮췄다고 주장",
-    "No.232·234 설비·공급망 — 芯慧联 SVita H300(웨이퍼레벨 ECD, RDL 5/5 μm·TSV AR 20:1·고속 전단 유동, 고객 제품 시험 단계), 川寶科技 TGV 원스톱 Pure Foundry(510×515 mm, 월 500편, 설비 70% 자체 제작·무전해/전해 도금 포함)"
+    "No.237 MacDermid Enthone WO2026256749A1 — 관통홀 컨포멀 도금용 복합 PPR 파형 PCT. 9스텝 약 1초 반복(순방향 4·역방향 3·휴지) 위에 '역-순-역' 미세시퀀스를 제1면은 긴 순방향 펄스 25~75% 지점, 제2면은 펄스 휴지 직전에 배치해 양면 비동기화. 실시예 4.6 mm 패널·0.3 mm(AR 15.3:1)·0.15 mm(AR 30.7:1) TH·BGA/비BGA·30 μm 목표",
+    "No.238 厦门大学 CN123311164A — 관통홀 중간 브리징 형상 제어 장치·예측모델. 격자형 확산판(개구율·회전) + 다분할 양극판(독립 급전)으로 국부 전계·유동을 조절하고 확산확률모델 + 베이즈 최적화로 형상 예측·폐루프 제어",
+    "No.239 成都奕成 CN123283506A — TGV 글라스 코어의 단면 전기도금 자가-바텀업 충진(홀 입구 조기 봉합 방지) 후 양면 연마·CMP 제거량 최소화",
+    "No.240 江苏广昇 CN123260830A — 활성 보조층·계단형 홀·국부 개구로 시드층 밀착·커버리지를 확보하는 TGV 구리 충진 수율 향상법",
+    "No.241 ACM Research Shanghai CN123311163A — 확산판 환형 홈·탈착형 차폐편 밀봉으로 엣지→2차 엣지 두께 피크(누설) 억제하는 균일 도금 장치",
+    "No.242·243 동향 — Rumien(Wire Core 삽입형 TGV: 전해 충진 16 h·100모듈 중 5개 불량 → 약 2 h 주장, CES 2027), BOE(Applied NEXX ECD 설비 개조 낙찰 관련 투자자 질의에 비공개·기술 검증 단계 답변)"
    ],
-   "note": "12/21 자정 업데이트로 신규 5건(No.230~234)을 더해 234건이 됐어요(TGV 80·FCBGA 49·RDL 19·공통 86). 이번 회차는 고종횡비 관통홀 파형이 중심입니다 — MacDermid Enthone의 양면 펄스 브리지+DC 복합 파형 JP 등록특허(JP7966591B2), I-Connect007 12월호에 실린 MacDermid Alpha의 고AR PTH·PPR 통합 칼럼(8~10 mm·AR 50:1 전망), 그리고 설비·공급망 쪽으로 芯慧联 SVita H300 웨이퍼레벨 ECD 장비와 대만 川寶科技의 TGV 원스톱 파운드리 소식이 들어왔습니다. TGV 도금막 품질 쪽에서는 YURAY TECH가 비아 상·중·하 EBSD 데이터(HAGB 99%대·결정립경 1.1~1.3 μm·MUD <2.0)를 공개했습니다. 시트는 실측 229건(No.1~229)에서 시작해 신규 5건을 누적했고, kb-data.json을 234건으로 동기화했습니다. ChatGPT 후보 3건은 모두 기등재였고, Gemini 후보 중에는 YURAY 1건만 채택했습니다. 보류·제외 검토 6건(Octylphosphonium 레벨러 JEAC 120806 초록 미확보, ACS Appl Nano Mater 무전해 Pd 촉매·Research Square 이온주입/Cu 스퍼터 시드 범위 외, Absolics US20260409104 구조, MKS·semiengineering 시장/컨퍼런스 기사)."
+   "note": "12/22 자정 업데이트로 신규 7건(No.237~243)을 더해 243건이 됐어요(TGV 85·FCBGA 50·RDL 19·공통 89). 이번 회차는 파형·브리징 설비 특허가 중심입니다 — MacDermid Enthone의 관통홀 컨포멀 도금용 양면 비동기 복합 PPR 파형 PCT(WO2026256749A1), 厦门大学의 격자 확산판·다분할 양극 + 확산확률모델·베이즈 최적화 기반 관통홀 중간 브리징 제어(CN123311164A), ACM Research의 엣지 차폐 누설 방지 균일 도금 장치(CN123311163A). TGV 쪽은 단면 전기도금 자가-바텀업(成都奕成 CN123283506A)과 활성 보조층 기반 충진 수율 향상법(江苏广昇 CN123260830A), Rumien의 삽입형 'Wire Core' TGV(전해 충진 대비 16시간→2시간 주장), BOE의 Applied NEXX ECD 설비 개조 관련 투자자 질의(회사는 비공개·기술 검증 단계 답변)가 들어왔습니다. 시트는 실측 236건(No.1~236, 12-21 2차 실행의 No.235~236 포함)에서 시작해 신규 7건을 누적했고, kb-data.json을 243건으로 동기화했습니다. ChatGPT·Gemini 후보는 모두 기등재 또는 범위 외였고, 신규 7건은 자체 웹·특허·초록 대조로 확인했습니다. 보류 2건: JCU·Okuno MES2025(초록 유료 잠김)."
   },
   "owl": {
-   "asOf": "2026-12-21 00:07",
-   "headline": "지식베이스 234건 — 관통홀 복합 파형 특허와 고AR 50:1 PPR, TGV Cu EBSD",
+   "asOf": "2026-12-22 00:07",
+   "headline": "지식베이스 243건 — 양면 비동기 복합 PPR 파형 PCT, 관통홀 브리징 자동제어, TGV 충진·삽입형 대체기술",
    "link": {
     "label": "📚 지식베이스 전체 보기",
     "url": "./kb.html"
    },
    "blogs": [
-    "No.230 양면에서 펄스로 다리를 놓고 DC로 채운다 — MacDermid Enthone 복합 파형 관통홀 충진 특허(JP7966591B2)",
-    "No.231 보드가 10 mm·AR 50:1로 두꺼워질 때 — throwing power를 지키는 PPR 통합 칼럼(I-Connect007 2026-12)",
-    "No.233 TGV 구리도금이 균일한지 EBSD로 본다 — HAGB 99%·MUD 2.0 미만의 약한 집합조직(YURAY TECH)"
+    "No.237 양면의 역-순-역 미세시퀀스를 어긋나게 — MacDermid Enthone 관통홀 컨포멀 도금 복합 파형 특허(WO2026256749A1)",
+    "No.238 관통홀 중간 브리징을 확산확률모델로 미리 보고 맞춘다 — 격자 확산판·다분할 양극 + 베이즈 최적화(厦门大学 CN123311164A)",
+    "No.242 전해 충진 16시간·100개 중 5개 불량을 2시간으로? — Rumien 'Wire Core' 삽입형 TGV(CES 2027)"
    ],
-   "nextTopic": "다음 주제 후보: 위상차/동기 양면 펄스의 브리지 형성 조건, 고AR PTH·TGV에서 PPR 파형과 약액의 상호작용, EBSD 미세조직과 Cu pumping 상관, 고속 전단 유동의 비아 입구 물질전달 효과, TGV 파운드리 모델의 충진 수율"
+   "nextTopic": "다음 주제 후보: 관통홀 양면 비동기 PPR의 TPi·TP2 실측 비교, 브리징 형상 예측모델의 실제 예측 정확도와 적용 조건, 단면 전기도금 TGV의 반대면 시드 접속·CMP 부하, 활성 보조층 물질·시드 커버리지, 차폐판 밀봉 구조의 패널 적용, Wire Core 삽입 도체의 접합 신뢰성"
   },
   "dog": {
    "asOf": "2026-12-21 21:02",
