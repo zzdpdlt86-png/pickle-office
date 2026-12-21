@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:02 KST",
+  "updated_at": "2026-12-21 19:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 75,
   "sentences": [
@@ -11,9 +11,17 @@
         {
           "at": "17:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "19:02",
+          "round": "2/2 복습"
         }
       ],
-      "review": null,
+      "review": {
+        "at": "19:02",
+        "en": "Actually, can I pay in cash?",
+        "ko": "아뇨, 현금으로 계산해도 되나요?"
+      },
       "theme": "쇼핑·결제",
       "phrase": "Can I pay in cash?",
       "pron": "캔 아이 페이 인 캐시",
@@ -32,6 +40,21 @@
               "who": "B",
               "en": "Of course! Cash is always welcome.",
               "ko": "물론이죠! 현금은 언제든 환영이에요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Total is ten dollars. Do you want to pay by card?",
+              "ko": "총 10달러입니다. 카드로 결제하시겠어요?"
+            },
+            {
+              "who": "B",
+              "en": "Actually, can I pay in cash?",
+              "ko": "아뇨, 현금으로 계산해도 되나요?"
             }
           ]
         }
