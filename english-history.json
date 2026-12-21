@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-21 19:02 KST",
+  "updated_at": "2026-12-21 21:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 75,
+  "count": 76,
   "sentences": [
+    {
+      "id": "2026-12-21-hair-dryer",
+      "date": "2026-12-21",
+      "dateLabel": "12월 21일 (월)",
+      "slots": [
+        {
+          "at": "21:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "숙소·호텔",
+      "phrase": "Do you have a hair dryer?",
+      "pron": "두 유 해브 어 헤어 드라이어",
+      "meaning": "헤어드라이어 있나요?",
+      "tip": "'Do you have a ~?'는 호텔 프런트나 식당에서 필요한 물건을 물을 때 가장 만능인 패턴이에요. 'hair dryer' 대신 'adapter(어댑터)'나 'toothbrush(칫솔)'만 바꿔 넣으면 바로 응용됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, do you have a hair dryer?",
+              "ko": "실례지만, 헤어드라이어 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, there's one in the bathroom drawer.",
+              "ko": "네, 욕실 서랍 안에 하나 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-21-pay-in-cash",
       "date": "2026-12-21",
