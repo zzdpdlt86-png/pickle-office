@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-21 11:02 KST",
+  "updated_at": "2026-12-21 13:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 73,
+  "count": 74,
   "sentences": [
+    {
+      "id": "2026-12-21-not-too-spicy",
+      "date": "2026-12-21",
+      "dateLabel": "12월 21일 (월)",
+      "slots": [
+        {
+          "at": "13:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": null,
+      "theme": "식당·주문",
+      "phrase": "Not too spicy, please.",
+      "pron": "낫 투 스파이시 플리즈",
+      "meaning": "너무 맵지 않게 해 주세요.",
+      "tip": "'No spicy'보다 'Not too spicy'가 훨씬 자연스러운 표현이에요. 아이와 함께 식사하거나 현지 음식을 주문할 때 뒤에 'please'만 붙이면 딱 적당하게 부탁할 수 있습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "I'd like the stir-fried noodles. Not too spicy, please.",
+              "ko": "볶음면으로 주세요. 너무 맵지 않게 해 주세요."
+            },
+            {
+              "who": "B",
+              "en": "Got it. I'll ask the kitchen to make it mild.",
+              "ko": "알겠습니다. 주방에 순하게 만들어 달라고 할게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-21-walkable-from-here",
       "date": "2026-12-21",
