@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-20 21:03 KST",
+  "updated_at": "2026-12-21 09:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 72,
+  "count": 73,
   "sentences": [
+    {
+      "id": "2026-12-21-walkable-from-here",
+      "date": "2026-12-21",
+      "dateLabel": "12월 21일 (월)",
+      "slots": [
+        {
+          "at": "09:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": null,
+      "theme": "길찾기·이동",
+      "phrase": "Is it walkable from here?",
+      "pron": "이즈 잇 워커블 프럼 히어",
+      "meaning": "여기서 걸어갈 만한 거리인가요?",
+      "tip": "'walk(걷다) + able(할 수 있는)'이 합쳐진 말로, 지도상 가까워 보일 때 실제로 걸어갈 만한지 물을 때 아주 유용해요. 'Is it far?' 대신 쓰면 훨씬 자연스럽습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, where is Ben Thanh Market? Is it walkable from here?",
+              "ko": "실례합니다, 벤탄시장이 어디인가요? 여기서 걸어갈 만한 거리인가요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, it's about a ten-minute walk straight down this street.",
+              "ko": "네, 이 길로 쭉 직진하시면 걸어서 10분 정도 걸려요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-20-turn-down-ac",
       "date": "2026-12-20",
