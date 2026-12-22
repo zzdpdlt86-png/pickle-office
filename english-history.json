@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 15:02 KST",
+  "updated_at": "2026-12-22 17:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 78,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "15:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "17:02",
+          "round": "2/2 복습"
         }
       ],
+      "review": "12월 22일 (화) 17:02 복습",
       "theme": "계산·쇼핑",
       "phrase": "Keep the change.",
       "pron": "킵 더 체인지",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Oh, thank you so much! Have a great day.",
               "ko": "아, 정말 감사합니다! 좋은 하루 보내세요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "The fare is 18 dollars. Let me get your change.",
+              "ko": "요금은 18달러입니다. 거스름돈 드릴게요."
+            },
+            {
+              "who": "B",
+              "en": "It's okay, keep the change. Thanks!",
+              "ko": "괜찮아요, 잔돈은 가지세요. 감사합니다!"
             }
           ]
         }
