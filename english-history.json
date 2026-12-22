@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 11:02 KST",
+  "updated_at": "2026-12-22 13:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 77,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "11:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "13:02",
+          "round": "2/2 복습"
         }
       ],
+      "review": "12월 22일 (화) 13:02 복습",
       "theme": "교통·이동",
       "phrase": "Is this the right bus?",
       "pron": "이즈 디스 더 라이트 버스",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Yes, get on. It takes about 40 minutes.",
               "ko": "네, 타세요. 40분쯤 걸려요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Sorry, is this the right bus for downtown?",
+              "ko": "죄송한데, 이 버스가 시내 가는 거 맞나요?"
+            },
+            {
+              "who": "B",
+              "en": "No, you need the bus across the street.",
+              "ko": "아니요, 길 건너편 버스를 타셔야 해요."
             }
           ]
         }
