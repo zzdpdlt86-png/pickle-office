@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-22 17:02 KST",
+  "updated_at": "2026-12-22 19:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 78,
+  "count": 79,
   "sentences": [
+    {
+      "id": "2026-12-22-just-looking",
+      "date": "2026-12-22",
+      "dateLabel": "12월 22일 (화)",
+      "slots": [
+        {
+          "at": "19:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "계산·쇼핑",
+      "phrase": "I'm just looking, thanks.",
+      "pron": "아임 저스트 루킹, 땡스",
+      "meaning": "그냥 둘러보는 중이에요, 감사합니다.",
+      "tip": "매장에 들어갔는데 직원이 'Can I help you?'라고 다가올 때 부담 없이 웃으며 쓰기 좋은 한마디예요. 끝에 'thanks'를 붙이면 훨씬 부드럽게 들립니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I help you find anything today?",
+              "ko": "오늘 찾으시는 물건 도와드릴까요?"
+            },
+            {
+              "who": "B",
+              "en": "I'm just looking, thanks.",
+              "ko": "그냥 둘러보는 중이에요, 감사합니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-22-keep-change",
       "date": "2026-12-22",
