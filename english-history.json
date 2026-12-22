@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-22 13:02 KST",
+  "updated_at": "2026-12-22 15:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 77,
+  "count": 78,
   "sentences": [
+    {
+      "id": "2026-12-22-keep-change",
+      "date": "2026-12-22",
+      "dateLabel": "12월 22일 (화)",
+      "slots": [
+        {
+          "at": "15:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "계산·쇼핑",
+      "phrase": "Keep the change.",
+      "pron": "킵 더 체인지",
+      "meaning": "거스름돈은 가지세요. (잔돈은 됐어요.)",
+      "tip": "택시나 식당에서 현금으로 내고 잔돈을 팁처럼 남길 때 쓰는 아주 자연스러운 표현이에요. 'change'가 '변화' 말고 '잔돈, 거스름돈'이라는 뜻으로도 정말 자주 쓰입니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Here's ten dollars. Keep the change.",
+              "ko": "여기 10달러요. 잔돈은 가지세요."
+            },
+            {
+              "who": "B",
+              "en": "Oh, thank you so much! Have a great day.",
+              "ko": "아, 정말 감사합니다! 좋은 하루 보내세요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-22-right-bus",
       "date": "2026-12-22",

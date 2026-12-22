@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 13:02 KST",
+ "updated_at": "2026-12-22 15:02 KST",
  "kb": {
   "total": 243,
   "fcbga": 50,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "13:02",
-   "state": "완료 (2/2 복습)"
+   "at": "15:02",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 243건 · 오늘 주제 후보는 관통홀 양면 비동기 복합 PPR 파형 특허(No.237)와 관통홀 중간 브리징을 확산확률모델로 예측·제어하는 특허(No.238)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "경오일 화요일! 추진력이 쭉 올라오는 날이에요—속도보다 숫자·기준 한 번 더 챙기면 성과가 또렷해집니다",
-  "dog": "Is this the right bus? (2/2 복습)",
+  "dog": "Keep the change. (1/2 신규)",
   "squirrel": "12/21 리포트 완료! 고객 단 22명으로 월 MRR $18,766(이익률 95%)을 내는 'AI 제품화 서비스' Get Funneled와, 비개발자 10년 차 제조·QC 엔지니어의 'ChatGPT+Codex 2계정' 공장 MES 구축, 폰만으로 자재 재단 앱을 내놓은 공방 사장님 사례를 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 12/21 점검 완료! 지식베이스 234건(신규 No.230~234)을 보드에 반영하고, 양면 복합 펄스·고AR PPR(No.230·231)과 TGV-Cu EBSD 미세조직·신뢰성(No.233)을 기술 테마 근거에 연결했어요."
@@ -79,12 +79,12 @@
    "nextTopic": "다음 주제 후보: 관통홀 양면 비동기 PPR의 TPi·TP2 실측 비교, 브리징 형상 예측모델의 실제 예측 정확도와 적용 조건, 단면 전기도금 TGV의 반대면 시드 접속·CMP 부하, 활성 보조층 물질·시드 커버리지, 차폐판 밀봉 구조의 패널 적용, Wire Core 삽입 도체의 접합 신뢰성"
   },
   "dog": {
-   "asOf": "2026-12-22 13:02",
-   "phrase": "Is this the right bus?",
-   "pron": "이즈 디스 더 라이트 버스",
-   "meaning": "이 버스 맞나요?",
-   "round": "2/2 복습",
-   "dialog": "A: Sorry, is this the right bus for downtown? / B: No, you need the bus across the street.",
+   "asOf": "2026-12-22 15:02",
+   "phrase": "Keep the change.",
+   "pron": "킵 더 체인지",
+   "meaning": "거스름돈은 가지세요. (잔돈은 됐어요.)",
+   "round": "1/2 신규",
+   "dialog": "A: Here's ten dollars. Keep the change. / B: Oh, thank you so much! Have a great day.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
