@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 21:02 KST",
+  "updated_at": "2026-12-22 09:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 76,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "21:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "09:02",
+          "round": "2/2 복습"
         }
       ],
+      "review": "12월 22일 (화) 09:02 복습",
       "theme": "숙소·호텔",
       "phrase": "Do you have a hair dryer?",
       "pron": "두 유 해브 어 헤어 드라이어",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Yes, there's one in the bathroom drawer.",
               "ko": "네, 욕실 서랍 안에 하나 있어요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "I can't find it in my room. Do you have a hair dryer?",
+              "ko": "방에서 못 찾겠어요. 헤어드라이어 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, I'll send one up to your room right away.",
+              "ko": "네, 지금 바로 방으로 올려 보내 드릴게요."
             }
           ]
         }
