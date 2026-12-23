@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 08:02 KST",
+ "updated_at": "2026-12-23 09:02 KST",
  "kb": {
   "total": 254,
   "fcbga": 50,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "21:04",
-   "state": "완료 (2/2 복습)"
+   "at": "09:02",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 254건 · 오늘 주제 후보는 글라시온의 구리핀 직접 열합착 TSG(구리 충진 도금을 생략하는 TGV 대체 기술, No.246)와 8인치 b-TGV 4단계 전류 충진 공정 통합(No.247)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "신미일 수요일! 꼼꼼함과 정리력이 살아나는 날이에요—근거와 문서를 차분히 다듬으면 실속이 큽니다",
-  "dog": "I'm just looking, thanks. (2/2 복습)",
+  "dog": "Can I get a late check-out? (1/2 신규)",
   "squirrel": "12/22 리포트 완료! 현업 장애 보고 274회 경험을 90초 보고서 툴로 바꾼 ProdRescue AI(1개월 $8,420 자기보고), 툴을 2개로 압축해 제작 시간을 40h→10h로 줄인 Solopreneur Code, '절감 숫자 대시보드'로 유지율을 끌어올린 Terse 사례를 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 12/22 점검 완료! 지식베이스 243건(신규 No.237~243)을 보드에 반영하고, 양면 비동기 PPR·중간 브리징·단면 바텀업·엣지 차폐(No.237·238·239·241)와 활성 보조층 시드 밀착(No.240)을 기술 테마 근거에 연결했어요."
@@ -82,12 +82,12 @@
    "nextTopic": "다음 주제 후보: 구리핀 삽입·열합착형 TGV의 접합 신뢰성과 대면적 균일도, 블라인드 TGV 4단계 전류 프로파일을 관통 TGV·고AR로 확장한 검증, 유리/Cu 계면 파괴에너지와 RDL·TGV 계면 밀착 비교, PI 버퍼 두께와 Cu 돌출의 실측 대조, TGV 도금 클램프·차폐 구조의 패널 면내 균일도"
   },
   "dog": {
-   "asOf": "2026-12-22 21:04",
-   "phrase": "I'm just looking, thanks.",
-   "pron": "아임 저스트 루킹, 땡스",
-   "meaning": "그냥 둘러보는 중이에요, 감사합니다.",
-   "round": "2/2 복습",
-   "dialog": "A: Let me know if you need any size. / B: Sure, I'm just looking, thanks.",
+   "asOf": "2026-12-23 09:02",
+   "phrase": "Can I get a late check-out?",
+   "pron": "캔 아이 겟 어 레이트 체크아웃?",
+   "meaning": "늦은 체크아웃 가능할까요?",
+   "round": "1/2 신규",
+   "dialog": "A: Can I get a late check-out? / B: Sure, you can check out at 1 PM.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
