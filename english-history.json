@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-23 15:02 KST",
+  "updated_at": "2026-12-23 17:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 81,
+  "count": 82,
   "sentences": [
+    {
+      "id": "2026-12-23-how-to-use",
+      "date": "2026-12-23",
+      "dateLabel": "12월 23일 (수)",
+      "slots": [
+        {
+          "at": "17:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "일상·도움 요청",
+      "phrase": "How do I use this?",
+      "pron": "하우 두 아이 유즈 디스?",
+      "meaning": "이거 어떻게 사용하나요?",
+      "tip": "호텔 객실 금고나 커피머신, 키오스크 앞에서 버튼이 헷갈릴 때 가리키며 바로 물어보기 좋아요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me. How do I use this?",
+              "ko": "실례합니다. 이거 어떻게 사용하나요?"
+            },
+            {
+              "who": "B",
+              "en": "Just press this green button.",
+              "ko": "이 초록색 버튼만 누르시면 됩니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-23-less-sugar",
       "date": "2026-12-23",
