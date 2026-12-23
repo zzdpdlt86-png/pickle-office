@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 17:02 KST",
+  "updated_at": "2026-12-23 19:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 82,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "17:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "19:02",
+          "round": "2/2 복습"
         }
       ],
+      "review": "12월 23일 (수) 19:02 복습",
       "theme": "일상·도움 요청",
       "phrase": "How do I use this?",
       "pron": "하우 두 아이 유즈 디스?",
@@ -31,6 +36,21 @@
               "who": "B",
               "en": "Just press this green button.",
               "ko": "이 초록색 버튼만 누르시면 됩니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Sorry, how do I use this coffee machine?",
+              "ko": "죄송한데, 이 커피머신은 어떻게 사용하나요?"
+            },
+            {
+              "who": "B",
+              "en": "Put a cup here and tap espresso.",
+              "ko": "여기 컵을 놓으시고 에스프레소를 누르세요."
             }
           ]
         }
