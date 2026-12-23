@@ -1,8 +1,46 @@
 {
-  "updated_at": "2026-12-23 11:02 KST",
+  "updated_at": "2026-12-23 13:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 80,
+  "count": 81,
   "sentences": [
+    {
+      "id": "2026-12-23-less-sugar",
+      "date": "2026-12-23",
+      "dateLabel": "12월 23일 (수)",
+      "slots": [
+        {
+          "at": "13:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·카페",
+      "phrase": "Less sugar, please.",
+      "pron": "레스 슈거, 플리즈",
+      "meaning": "덜 달게 해 주세요.",
+      "tip": "카페에서 커피나 주스 주문할 때 딱 한마디로 당도를 줄일 수 있어요. 얼음을 줄이고 싶을 때는 'Less ice, please.'로 바꿔 쓰면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "One iced coffee, please.",
+              "ko": "아이스 커피 한 잔 주세요."
+            },
+            {
+              "who": "B",
+              "en": "Sure. Any special requests?",
+              "ko": "네. 따로 요청하실 거 있나요?"
+            },
+            {
+              "who": "A",
+              "en": "Less sugar, please.",
+              "ko": "덜 달게 해 주세요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-23-late-check-out",
       "date": "2026-12-23",
