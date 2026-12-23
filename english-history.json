@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-22 21:04 KST",
+  "updated_at": "2026-12-23 09:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 79,
+  "count": 80,
   "sentences": [
+    {
+      "id": "2026-12-23-late-check-out",
+      "date": "2026-12-23",
+      "dateLabel": "12월 23일 (수)",
+      "slots": [
+        {
+          "at": "09:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·숙소",
+      "phrase": "Can I get a late check-out?",
+      "pron": "캔 아이 겟 어 레이트 체크아웃?",
+      "meaning": "늦은 체크아웃 가능할까요?",
+      "tip": "비행기 시간이 늦을 때 프런트에 미리 물어보기 딱 좋은 표현이에요. 뒤에 'until 2 PM'처럼 원하는 시간을 붙여도 좋습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I get a late check-out?",
+              "ko": "늦은 체크아웃 가능할까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, you can check out at 1 PM.",
+              "ko": "네, 오후 1시에 체크아웃하셔도 됩니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-22-just-looking",
       "date": "2026-12-22",
