@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 21:06 KST",
+  "updated_at": "2026-12-24 09:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 83,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "21:06",
           "round": "1/2 신규"
+        },
+        {
+          "at": "09:07",
+          "round": "2/2 복습"
         }
       ],
-      "review": null,
+      "review": "12월 24일 (목) 09:07 복습",
       "theme": "호텔·숙소",
       "phrase": "Can I get a new key card?",
       "pron": "캔 아이 겟 어 뉴 키 카드?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Sure. What's your room number?",
               "ko": "네. 객실 번호가 몇 호인가요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "My key card isn't working. Can I get a new key card?",
+              "ko": "제 카드키가 안 돼요. 새 카드키 하나 받을 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course. Let me make a new one for you.",
+              "ko": "물론이죠. 새로 하나 만들어 드릴게요."
             }
           ]
         }
