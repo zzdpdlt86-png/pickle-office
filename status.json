@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 19:07 KST",
+ "updated_at": "2026-12-24 20:07 KST",
  "kb": {
   "total": 262,
   "fcbga": 50,
@@ -36,7 +36,7 @@
   },
   {
    "name": "AI·1인기업",
-   "at": "20:03",
+   "at": "20:07",
    "state": "완료"
   }
  ],
@@ -46,7 +46,7 @@
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "임신일 목요일! 에너지가 또렷하게 살아나는 날—중요한 과제나 마감을 한 가지씩 깔끔하게 매듭짓기 좋아요",
   "dog": "Is there a discount? (1/2 신규)",
-  "squirrel": "12/23 리포트 완료! 1,000+명 CS를 주 3~5h로 돌리는 4원칙+킬 스위치(500k.io), ChatGPT 검색으로 제조사 데모가 잡힌 직장인 병행 공장 ERP(FactoStack), 구형 SW 연동 API 1개로 MRR $25K(Conductor)를 정리했어요.",
+  "squirrel": "12/24 리포트 완료! 제조 엔지니어 4주 병행 창업(E.L.I), 누적 4.3억 찍고 -75% 급락한 AI 공동창업(Heyron, Stripe 검증), 초기 $287·고정비 $87 마이크로 SaaS(ThreadForge)를 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 12/23 점검 완료! 지식베이스 254건(신규 No.244~254)을 보드에 반영하고, 펄스·파형(No.247·251·253·254), 첨가제·배향(No.245·250), 계면 파괴에너지(No.248), Cu 돌출 FEM(No.249)을 4개 기술 테마 근거에 연결했어요."
  },
@@ -94,13 +94,13 @@
    }
   },
   "squirrel": {
-   "asOf": "2026-12-23 20:03",
-   "headline": "1인 CS 4원칙·킬 스위치(500k.io) · ChatGPT 검색 유입 제조 ERP(FactoStack) · 레거시 연동 니치(Conductor)",
-   "summary": "2026년 공개 실사례 3건(창업자 공개 기준)으로, 1인 운영의 안전장치 설계와 제조 B2B 병행 시 유입·고객 확보 현실을 정리했습니다.",
+   "asOf": "2026-12-24 20:07",
+   "headline": "제조 엔지니어 4주 병행 창업(E.L.I) · AI 공동창업 흥망(Heyron) · 초기 $287 SaaS(ThreadForge)",
+   "summary": "2026년 최신 사례 3건으로, 비개발 제조 엔지니어의 현장 문제 제품화와 AI 1인 창업의 진짜 병목(유지율·범위 통제·스펙 문서화)을 해부했습니다.",
    "points": [
-    "1. [1인 CS 운영 4원칙] 500k.io(Maxime Le Morillon): HelpScout+Claude API+Notion+n8n(월 추가 ~$50~65)으로 1,000+명 CS를 주 3~5h로 축소. 단순 FAQ만 자동(33%), 불만·결제·환불은 사람만, Notion 체크박스 '킬 스위치'로 8개월간 3회 즉시 차단.",
-    "2. [본업 병행+AI 검색 유입] FactoStack(Sudharsan): 정규직 병행 6개월 만에 소규모 공장 ERP(월 ₹999~1,999, 인프라 월 $20) 출시. 콜드콜은 무반응이었지만 ChatGPT 검색 자연 유입으로 주 3~4건 데모 예약·1개월 차 유료 2곳 확보.",
-    "3. [레거시 연동 니치] Conductor(Danny Nemer): 거창한 AI 플랫폼 대신 구형 QuickBooks Desktop 연동 API 1개에 집중해 MRR $25K(광고비 0원, GitHub·SEO 유입). 초기 1년 반은 회원가입 페이지 없이 Typeform+수동 온보딩."
+    "1. [제조 엔지니어 병행 4주 창업] E.L.I(Charles Revill, 영국 10년 차 제조 엔지니어): Bolt.new+Supabase+Stripe로 본업을 유지한 채 4주 만에 종이 5S·린 개선 툴 15~16개 디지털화. 점검 중 부족한 자재를 같은 화면에서 공급처 마켓으로 연결. 최대 난제는 계속 기능을 더 넣고 싶은 '범위 통제(scope control)'.",
+    "2. [AI 공동창업 빛과 그림자·Stripe 검증] Heyron(Robbie Houston): 주 20h 직장인이 OpenClaw+Claude Max(월 예산 $400 제한)로 누적 $326,618(약 4.3억) 달성. 그러나 온보딩 미흡(하루 70명 해지)·YC 투자 저가 경쟁(월 $4.76~)으로 4월 정점 $62.9K → 11월 $15.3K(-75%). 시작은 싸지만 유지율·차별화가 본 게임.",
+    "3. [1페이지 스펙·초저비용 SaaS] ThreadForge(자기보고): Reddit에서 결제 의사 7명 확인 후 1페이지 스펙 문서를 Cursor Composer에 고정. Lovable+Supabase+Vercel 조합으로 72h 제작, 초기 비용 $287·월 고정비 $87·90일 MRR $2,400(연간 플랜 62%, 해지율 4.2%)."
    ]
   },
   "cat": {
