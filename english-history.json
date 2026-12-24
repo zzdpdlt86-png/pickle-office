@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-24 17:07 KST",
+  "updated_at": "2026-12-24 19:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 85,
+  "count": 86,
   "sentences": [
+    {
+      "id": "2026-12-24-is-there-discount",
+      "date": "2026-12-24",
+      "dateLabel": "12월 24일 (목)",
+      "slots": [
+        {
+          "at": "19:07",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": null,
+      "theme": "쇼핑·결제",
+      "phrase": "Is there a discount?",
+      "pron": "이즈 데어 어 디스카운트?",
+      "meaning": "할인되나요?",
+      "tip": "기념품 가게나 야시장, 투어 예약할 때 부담 없이 물어볼 수 있는 핵심 한 마디예요. 'for kids'나 'for cash'를 뒤에 붙이면 응용하기도 좋습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "I want to buy two. Is there a discount?",
+              "ko": "두 개 사고 싶은데요. 할인되나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, you get ten percent off for two.",
+              "ko": "네, 두 개 사시면 10% 할인됩니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-phone-charger",
       "date": "2026-12-24",
