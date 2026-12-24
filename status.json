@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 17:07 KST",
+ "updated_at": "2026-12-24 19:07 KST",
  "kb": {
   "total": 262,
   "fcbga": 50,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "17:07",
-   "state": "완료 (2/2 복습)"
+   "at": "19:07",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 262건 · 오늘 주제 후보는 8인치 TGV 전공정 균일도 최적화(보조음극 2 cm·비균일도 65.2→10.8%, No.260)와 테트라졸리움 레벨러의 흡착-충진 volcano 관계(No.259)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "임신일 목요일! 에너지가 또렷하게 살아나는 날—중요한 과제나 마감을 한 가지씩 깔끔하게 매듭짓기 좋아요",
-  "dog": "Do you have a phone charger? (2/2 복습)",
+  "dog": "Is there a discount? (1/2 신규)",
   "squirrel": "12/23 리포트 완료! 1,000+명 CS를 주 3~5h로 돌리는 4원칙+킬 스위치(500k.io), ChatGPT 검색으로 제조사 데모가 잡힌 직장인 병행 공장 ERP(FactoStack), 구형 SW 연동 API 1개로 MRR $25K(Conductor)를 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 12/23 점검 완료! 지식베이스 254건(신규 No.244~254)을 보드에 반영하고, 펄스·파형(No.247·251·253·254), 첨가제·배향(No.245·250), 계면 파괴에너지(No.248), Cu 돌출 FEM(No.249)을 4개 기술 테마 근거에 연결했어요."
@@ -82,12 +82,12 @@
    "nextTopic": "다음 주제 후보: 보조 음극·유동 최적화를 고AR 관통 TGV·패널(510×515 mm)로 확장한 검증, 레벨러 흡착 에너지-충진 성능 volcano 곡선의 자사욕 적용, 유리코어 RDL 다중 비아 레이아웃과 딤플·보이드 정량 상관, 다마신 시드 산화·Q-time이 패키징 RDL 충진에 미치는 영향, 상온 Cu 전기도금의 TSV→TGV 전이 가능성, 대면적 TGV 충진 외주 도금 서비스의 면내 균일도 벤치마크"
   },
   "dog": {
-   "asOf": "2026-12-24 17:07",
-   "phrase": "Do you have a phone charger?",
-   "pron": "두 유 해브 어 폰 차저?",
-   "meaning": "휴대폰 충전기 있나요?",
-   "round": "2/2 복습",
-   "dialog": "A: My phone battery is dying. Do you have a phone charger? / B: Sure, you can use this one here.",
+   "asOf": "2026-12-24 19:07",
+   "phrase": "Is there a discount?",
+   "pron": "이즈 데어 어 디스카운트?",
+   "meaning": "할인되나요?",
+   "round": "1/2 신규",
+   "dialog": "A: I want to buy two. Is there a discount? / B: Yes, you get ten percent off for two.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
