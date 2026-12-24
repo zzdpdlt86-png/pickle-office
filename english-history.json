@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:07 KST",
+  "updated_at": "2026-12-24 21:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 86,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "19:07",
           "round": "1/2 신규"
+        },
+        {
+          "at": "21:07",
+          "round": "2/2 복습"
         }
       ],
-      "review": null,
+      "review": "12월 24일 (목) 21:07 복습",
       "theme": "쇼핑·결제",
       "phrase": "Is there a discount?",
       "pron": "이즈 데어 어 디스카운트?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Yes, you get ten percent off for two.",
               "ko": "네, 두 개 사시면 10% 할인됩니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "If I pay in cash, is there a discount?",
+              "ko": "현금으로 계산하면 할인되나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, I can take five dollars off.",
+              "ko": "네, 5달러 빼 드릴게요."
             }
           ]
         }
