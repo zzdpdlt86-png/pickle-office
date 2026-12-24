@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-24 09:07 KST",
+  "updated_at": "2026-12-24 11:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 83,
+  "count": 84,
   "sentences": [
+    {
+      "id": "2026-12-24-todays-special",
+      "date": "2026-12-24",
+      "dateLabel": "12월 24일 (목)",
+      "slots": [
+        {
+          "at": "11:07",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": null,
+      "theme": "식당·카페",
+      "phrase": "What's today's special?",
+      "pron": "왓츠 투데이즈 스페셜?",
+      "meaning": "오늘의 특선 메뉴는 뭐예요?",
+      "tip": "해외 식당에서 메뉴가 고민될 때 직원의 추천 대신 그날만 파는 메뉴나 인기 특선을 가볍게 물을 때 아주 자연스러운 표현이에요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me. What's today's special?",
+              "ko": "실례합니다. 오늘의 특선 메뉴는 뭐예요?"
+            },
+            {
+              "who": "B",
+              "en": "Today we have grilled seafood with rice.",
+              "ko": "오늘은 해산물 구이와 밥이 나옵니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-23-new-key-card",
       "date": "2026-12-23",
