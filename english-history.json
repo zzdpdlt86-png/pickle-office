@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:07 KST",
+  "updated_at": "2026-12-24 17:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 85,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "15:07",
           "round": "1/2 신규"
+        },
+        {
+          "at": "17:07",
+          "round": "2/2 복습"
         }
       ],
-      "review": null,
+      "review": "12월 24일 (목) 17:07 복습",
       "theme": "호텔·숙소",
       "phrase": "Do you have a phone charger?",
       "pron": "두 유 해브 어 폰 차저?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Yes, what type of cable do you need?",
               "ko": "네, 어떤 타입의 케이블이 필요하세요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "My phone battery is dying. Do you have a phone charger?",
+              "ko": "휴대폰 배터리가 다 됐어요. 휴대폰 충전기 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, you can use this one here.",
+              "ko": "물론이죠, 여기 있는 걸 쓰시면 돼요."
             }
           ]
         }
