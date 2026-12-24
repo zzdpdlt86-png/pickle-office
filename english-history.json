@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-24 13:07 KST",
+  "updated_at": "2026-12-24 15:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 84,
+  "count": 85,
   "sentences": [
+    {
+      "id": "2026-12-24-phone-charger",
+      "date": "2026-12-24",
+      "dateLabel": "12월 24일 (목)",
+      "slots": [
+        {
+          "at": "15:07",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": null,
+      "theme": "호텔·숙소",
+      "phrase": "Do you have a phone charger?",
+      "pron": "두 유 해브 어 폰 차저?",
+      "meaning": "휴대폰 충전기 있나요?",
+      "tip": "여행 중 호텔 프런트나 카페에서 충전기를 빌릴 때 쓰는 가장 간단한 문장입니다. 'a charger'만 말해도 알아듣지만 'phone charger'로 말하면 더 명확해요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me. Do you have a phone charger?",
+              "ko": "실례합니다. 휴대폰 충전기 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, what type of cable do you need?",
+              "ko": "네, 어떤 타입의 케이블이 필요하세요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-todays-special",
       "date": "2026-12-24",
