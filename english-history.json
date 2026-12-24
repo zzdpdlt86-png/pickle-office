@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:07 KST",
+  "updated_at": "2026-12-24 13:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 84,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "11:07",
           "round": "1/2 신규"
+        },
+        {
+          "at": "13:07",
+          "round": "2/2 복습"
         }
       ],
-      "review": null,
+      "review": "12월 24일 (목) 13:07 복습",
       "theme": "식당·카페",
       "phrase": "What's today's special?",
       "pron": "왓츠 투데이즈 스페셜?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Today we have grilled seafood with rice.",
               "ko": "오늘은 해산물 구이와 밥이 나옵니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Everything looks good. What's today's special?",
+              "ko": "다 맛있어 보이네요. 오늘의 특선 메뉴는 뭐예요?"
+            },
+            {
+              "who": "B",
+              "en": "Our chef recommends the spicy noodle soup.",
+              "ko": "저희 셰프님은 매운 국수를 추천합니다."
             }
           ]
         }
