@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-25 11:08 KST",
+  "updated_at": "2026-12-25 13:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 87,
+  "count": 88,
   "sentences": [
+    {
+      "id": "2026-12-25-get-a-blanket",
+      "date": "2026-12-25",
+      "dateLabel": "12월 25일 (금)",
+      "slots": [
+        {
+          "at": "13:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": "",
+      "theme": "기내·호텔",
+      "phrase": "Could I get a blanket?",
+      "pron": "쿠다이 겟 어 블랭킷?",
+      "meaning": "담요 하나 받을 수 있을까요?",
+      "tip": "비행기 안이나 호텔 객실이 서늘할 때 바로 쓰기 좋은 문장입니다. 'blanket' 자리에 'pillow(베개)'나 'adapter(어댑터)'만 바꿔 끼우면 그대로 응용돼요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "It's a bit cold in here. Could I get a blanket?",
+              "ko": "여기 좀 춥네요. 담요 하나 받을 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course, I'll bring one right away.",
+              "ko": "물론이죠, 바로 가져다 드릴게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-25-give-me-a-minute",
       "date": "2026-12-25",
