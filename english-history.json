@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-24 21:07 KST",
+  "updated_at": "2026-12-25 09:09 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 86,
+  "count": 87,
   "sentences": [
+    {
+      "id": "2026-12-25-give-me-a-minute",
+      "date": "2026-12-25",
+      "dateLabel": "12월 25일 (금)",
+      "slots": [
+        {
+          "at": "09:09",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": "",
+      "theme": "일상·대화",
+      "phrase": "Could you give me a minute?",
+      "pron": "쿠쥬 기브 미 어 미닛?",
+      "meaning": "잠시만 기다려 주실 수 있나요?",
+      "tip": "식당에서 메뉴를 아직 고르고 있거나, 결제·체크인 때 서류를 찾는 중일 때 아주 자연스럽게 쓸 수 있는 정중한 한 마디예요. 'Could you'를 '쿠쥬'처럼 부드럽게 이어 말하면 원어민 느낌이 납니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Are you ready to order?",
+              "ko": "주문하시겠어요?"
+            },
+            {
+              "who": "B",
+              "en": "Could you give me a minute?",
+              "ko": "잠시만 기다려 주실 수 있나요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-is-there-discount",
       "date": "2026-12-24",
