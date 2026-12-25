@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:08 KST",
+  "updated_at": "2026-12-25 15:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 88,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "13:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "15:08",
+          "round": "2/2 복습"
         }
       ],
-      "review": "",
+      "review": "12월 25일 (금) 15:08 복습",
       "theme": "기내·호텔",
       "phrase": "Could I get a blanket?",
       "pron": "쿠다이 겟 어 블랭킷?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Of course, I'll bring one right away.",
               "ko": "물론이죠, 바로 가져다 드릴게요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, could I get a blanket for my son?",
+              "ko": "실례지만, 아이 덮을 담요 하나 받을 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure! Here you go.",
+              "ko": "물론이죠! 여기 있습니다."
             }
           ]
         }
