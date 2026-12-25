@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-25 19:08 KST",
+  "updated_at": "2026-12-25 21:09 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 89,
+  "count": 90,
   "sentences": [
+    {
+      "id": "2026-12-25-drop-us-off",
+      "date": "2026-12-25",
+      "dateLabel": "12월 25일 (금)",
+      "slots": [
+        {
+          "at": "21:09",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": "",
+      "theme": "택시·이동",
+      "phrase": "Could you drop us off here?",
+      "pron": "쿠쥬 드랍 어스 오프 히어?",
+      "meaning": "여기서 내려주실 수 있나요?",
+      "tip": "그랩이나 택시 타고 목적지 바로 앞이나 입구에서 내릴 때 쓰기 좋아요. 혼자면 'drop me off', 가족과 함께면 'drop us off'라고 하면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "The hotel entrance is right there. Could you drop us off here?",
+              "ko": "호텔 입구 바로 저기네요. 여기서 내려주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, right here is fine.",
+              "ko": "네, 여기 괜찮습니다."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-25-no-cilantro",
       "date": "2026-12-25",
