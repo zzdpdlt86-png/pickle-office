@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:08 KST",
+  "updated_at": "2026-12-25 19:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 89,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "17:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "19:08",
+          "round": "2/2 복습"
         }
       ],
-      "review": "",
+      "review": "12월 25일 (금) 19:08 복습",
       "theme": "식당·카페",
       "phrase": "No cilantro, please.",
       "pron": "노 실란트로, 플리즈.",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Got it, no cilantro.",
               "ko": "네, 고수 빼 드릴게요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can we get this one without cilantro?",
+              "ko": "이거 하나는 고수 빼고 받을 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, no cilantro on the side.",
+              "ko": "네, 따로 안 넣고 드릴게요."
             }
           ]
         }
