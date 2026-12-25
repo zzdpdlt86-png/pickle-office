@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 09:09 KST",
+  "updated_at": "2026-12-25 11:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 87,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "09:09",
           "round": "1/2 신규"
+        },
+        {
+          "at": "11:08",
+          "round": "2/2 복습"
         }
       ],
-      "review": "",
+      "review": "12월 25일 (금) 11:08 복습",
       "theme": "일상·대화",
       "phrase": "Could you give me a minute?",
       "pron": "쿠쥬 기브 미 어 미닛?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Could you give me a minute?",
               "ko": "잠시만 기다려 주실 수 있나요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I see your passport?",
+              "ko": "여권 좀 볼 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, could you give me a minute?",
+              "ko": "네, 잠시만 기다려 주실 수 있나요?"
             }
           ]
         }
