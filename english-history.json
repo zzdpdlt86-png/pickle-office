@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-25 15:08 KST",
+  "updated_at": "2026-12-25 17:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 88,
+  "count": 89,
   "sentences": [
+    {
+      "id": "2026-12-25-no-cilantro",
+      "date": "2026-12-25",
+      "dateLabel": "12월 25일 (금)",
+      "slots": [
+        {
+          "at": "17:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": "",
+      "theme": "식당·카페",
+      "phrase": "No cilantro, please.",
+      "pron": "노 실란트로, 플리즈.",
+      "meaning": "고수 빼 주세요.",
+      "tip": "베트남 쌀국수나 반미 시킬 때 아이 음식에 고수를 빼고 싶다면 꼭 쓰게 되는 표현이에요. 'coriander(코리앤더)'라고 해도 같은 뜻이에요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "One beef pho, please. No cilantro, please.",
+              "ko": "소고기 쌀국수 하나 주세요. 고수는 빼 주세요."
+            },
+            {
+              "who": "B",
+              "en": "Got it, no cilantro.",
+              "ko": "네, 고수 빼 드릴게요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-25-get-a-blanket",
       "date": "2026-12-25",
