@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 13:08 KST",
+ "updated_at": "2026-12-25 15:08 KST",
  "kb": {
   "total": 269,
   "fcbga": 50,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "13:08",
-   "state": "완료 (1/2 신규)"
+   "at": "15:08",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 269건 · 오늘 주제 후보는 东威科技 VCP·펄스 VCP 1.2420억 위안 수주(No.268)와 광둥성 반도체연구소 패널급 Cu 도금장비 요구 스펙(5 µm Cu 균일도 ≤6%·0.5~10 A/dm², No.269), TGV 드릴링·금속화 리뷰(No.265)",
   "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
   "cat": "계유일 크리스마스! 깔끔하고 단정한 기운이 감도는 날—마음 편히 쉬고 가까운 사람과 따뜻한 시간을 보내기 좋아요",
-  "dog": "Could I get a blanket? (1/2 신규)",
+  "dog": "Could I get a blanket? (2/2 복습)",
   "squirrel": "12/24 리포트 완료! 제조 엔지니어 4주 병행 창업(E.L.I), 누적 4.3억 찍고 -75% 급락한 AI 공동창업(Heyron, Stripe 검증), 초기 $287·고정비 $87 마이크로 SaaS(ThreadForge)를 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 12/24 점검 완료! 지식베이스 262건(신규 No.255~262·No.146 갱신)을 보드에 반영하고, 펄스·균일도(No.256·257·260), 레벨러(No.259), 시드·표면처리(No.258), 상온 도금(No.261)을 4개 기술 테마 근거에 연결했어요."
@@ -81,12 +81,12 @@
    "nextTopic": "다음 주제 후보: 고전류밀도(8~12 A/dm²) 단시간 PCB 도금의 균일도·딥플레이트 정량 비교, 패널급 RDL Cu 도금장비 균일도 ≤6% 스펙과 국산 장비 비교, TSV/TGV 충진 Cu 어닐링 결정립 성장 모델의 TGV 적용, TGV 드릴링 방식별 시드·충진 결함 상관, VCP·펄스 VCP 설비 수요와 고AR PCB 도금 경쟁, CN121802492A 첨가제계의 업계 통상 분류와 실제 성능 검증"
   },
   "dog": {
-   "asOf": "2026-12-25 13:08",
+   "asOf": "2026-12-25 15:08",
    "phrase": "Could I get a blanket?",
    "pron": "쿠다이 겟 어 블랭킷?",
    "meaning": "담요 하나 받을 수 있을까요?",
-   "round": "1/2 신규",
-   "dialog": "A: It's a bit cold in here. Could I get a blanket? / B: Of course, I'll bring one right away.",
+   "round": "2/2 복습",
+   "dialog": "A: Excuse me, could I get a blanket for my son? / B: Sure! Here you go.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
