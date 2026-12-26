@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 21:09 KST",
+  "updated_at": "2026-12-26 09:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 90,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "21:09",
           "round": "1/2 신규"
+        },
+        {
+          "at": "09:02",
+          "round": "2/2 복습"
         }
       ],
-      "review": "",
+      "review": "12월 26일 (토) 09:02 복습 완료",
       "theme": "택시·이동",
       "phrase": "Could you drop us off here?",
       "pron": "쿠쥬 드랍 어스 오프 히어?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Sure, right here is fine.",
               "ko": "네, 여기 괜찮습니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Could you drop us off here near the market gate?",
+              "ko": "시장 입구 근처인 여기서 내려주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course, just a moment.",
+              "ko": "물론이죠, 잠시만요."
             }
           ]
         }
