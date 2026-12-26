@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 11:02 KST",
+  "updated_at": "2026-12-26 13:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 91,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "11:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "13:02",
+          "round": "2/2 복습"
         }
       ],
-      "review": "",
+      "review": "12월 26일 (토) 13:02 복습 완료",
       "theme": "호텔·숙소",
       "phrase": "Is it okay to drink the tap water?",
       "pron": "이즈 잇 오케이 투 드링크 더 탭 워터?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "No, please drink the bottled water in the room.",
               "ko": "아니요, 객실에 있는 생수를 드세요."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Is it okay to drink the tap water here, or should we buy bottled water?",
+              "ko": "여기 수돗물 마셔도 괜찮나요, 아니면 생수를 사야 하나요?"
+            },
+            {
+              "who": "B",
+              "en": "Better to buy bottled water.",
+              "ko": "생수를 사시는 게 좋아요."
             }
           ]
         }
