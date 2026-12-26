@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 15:02 KST",
+  "updated_at": "2026-12-26 17:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 92,
   "sentences": [
@@ -11,9 +11,13 @@
         {
           "at": "15:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "17:02",
+          "round": "2/2 복습"
         }
       ],
-      "review": "",
+      "review": "12월 26일 (토) 17:02 복습 완료",
       "theme": "쇼핑·결제",
       "phrase": "Do you have any smaller bills?",
       "pron": "두 유 해브 애니 스몰러 빌즈?",
@@ -32,6 +36,21 @@
               "who": "B",
               "en": "Let me check. Yes, here you go.",
               "ko": "확인해 볼게요. 네, 여기 있습니다."
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Sorry, do you have any smaller bills for change?",
+              "ko": "죄송한데, 거스름돈으로 줄 작은 지폐 있으신가요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, I can give you smaller ones.",
+              "ko": "네, 작은 걸로 드릴 수 있습니다."
             }
           ]
         }

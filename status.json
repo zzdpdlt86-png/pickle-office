@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 15:02 KST",
+ "updated_at": "2026-12-26 17:02 KST",
  "kb": {
   "total": 276,
   "fcbga": 50,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "15:02",
-   "state": "완료 (1/2 신규)"
+   "at": "17:02",
+   "state": "완료 (2/2 복습)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 276건 · 오늘 주제 후보는 People & Technology 유리기판 전해조 특허(WO2026266175A1, No.272), 전해 Cu 결정립-CMP 제거율·접합 면적률(No.273), TSV 공정·신뢰성 리뷰(No.274), 포스포늄계 레벨러(No.275)",
   "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
   "cat": "갑술일 토요일! 내 페이스가 딱 맞는 날—다음 주 준비는 가볍게, 휴식과 아이디어 정리에 좋아요",
-  "dog": "Do you have any smaller bills? (1/2 신규)",
+  "dog": "Do you have any smaller bills? (2/2 복습)",
   "squirrel": "12/25 리포트 완료! n8n 선검증→Claude Code 앱화로 MRR $11,913(MimikFlow, Stripe 검증), 템플릿 1개로 22곳 월 $17~20K(자기보고), 국내 현업 병행 티켓타코(거래액 2억)를 해부했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 12/25 점검 완료! 지식베이스 269건(신규 No.263~269)을 보드에 반영하고, 펄스·균일도(No.263·265·268·269), 첨가제·분석(No.264·266), 어닐링·신뢰성(No.267)을 3개 기술 테마 근거에 연결했어요."
@@ -80,12 +80,12 @@
    "nextTopic": "다음 주제 후보: 전극 오실레이션·초음파 전해조의 정량 균일도 비교, CMP 조건별 전해 Cu 미세조직-하이브리드 본딩 공정 창, 포스포늄계 레벨러의 고AR TGV 적용, 전해 Cu 입경(2~3 μm)의 마이크로범프 스케일 검증, TSV 리뷰가 제시한 Cu protrusion·EM의 공정 기원"
   },
   "dog": {
-   "asOf": "2026-12-26 15:02",
+   "asOf": "2026-12-26 17:02",
    "phrase": "Do you have any smaller bills?",
    "pron": "두 유 해브 애니 스몰러 빌즈?",
    "meaning": "작은 지폐 있으신가요?",
-   "round": "1/2 신규",
-   "dialog": "A: Do you have any smaller bills? I only have a big note. / B: Let me check. Yes, here you go.",
+   "round": "2/2 복습",
+   "dialog": "A: Sorry, do you have any smaller bills for change? / B: Sure, I can give you smaller ones.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
