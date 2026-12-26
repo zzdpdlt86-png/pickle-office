@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-26 09:02 KST",
+  "updated_at": "2026-12-26 11:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 90,
+  "count": 91,
   "sentences": [
+    {
+      "id": "2026-12-26-tap-water",
+      "date": "2026-12-26",
+      "dateLabel": "12월 26일 (토)",
+      "slots": [
+        {
+          "at": "11:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "review": "",
+      "theme": "호텔·숙소",
+      "phrase": "Is it okay to drink the tap water?",
+      "pron": "이즈 잇 오케이 투 드링크 더 탭 워터?",
+      "meaning": "수돗물 마셔도 괜찮나요?",
+      "tip": "'tap water'가 수돗물이에요. 해외 숙소에서는 마시는 물뿐 아니라 양치할 때 써도 되는지 물어볼 때도 응용할 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, is it okay to drink the tap water?",
+              "ko": "실례지만, 수돗물 마셔도 괜찮나요?"
+            },
+            {
+              "who": "B",
+              "en": "No, please drink the bottled water in the room.",
+              "ko": "아니요, 객실에 있는 생수를 드세요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-25-drop-us-off",
       "date": "2026-12-25",
