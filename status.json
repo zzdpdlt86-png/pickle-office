@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 13:02 KST",
+ "updated_at": "2026-12-26 14:03 KST",
  "kb": {
   "total": 276,
   "fcbga": 50,
@@ -21,7 +21,7 @@
   },
   {
    "name": "채용 동향",
-   "at": "토 14:10",
+   "at": "토 14:03",
    "state": "완료"
   },
   {
@@ -43,7 +43,7 @@
  "quotes": {
   "tiger": "지식베이스 276건 누적 완료 · 신규 5건(No.272~276) — 유리기판 전해조 특허(WO2026266175A1), 전해 Cu 결정립-CMP(MSSP 221:111538), TSV 공정·신뢰성 리뷰(MSSP 221:111581), 포스포늄계 레벨러(JEC 1025:120806), 전해 Cu 입경-SAC305 솔더 신뢰성(MTComm 116900) (TGV 96·FCBGA 50·RDL 22·공통 108)",
   "owl": "지식베이스 276건 · 오늘 주제 후보는 People & Technology 유리기판 전해조 특허(WO2026266175A1, No.272), 전해 Cu 결정립-CMP 제거율·접합 면적률(No.273), TSV 공정·신뢰성 리뷰(No.274), 포스포늄계 레벨러(No.275)",
-  "fox": "12/19 브리핑 완료 · MKS Atotech Korea Lead(수원 10년+)·선전 TGV 전문가·3D Glass Solutions(미국) 신규 & KCC글라스 내일(12/20) 마감!",
+  "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
   "cat": "갑술일 토요일! 내 페이스가 딱 맞는 날—다음 주 준비는 가볍게, 휴식과 아이디어 정리에 좋아요",
   "dog": "Is it okay to drink the tap water? (2/2 복습)",
   "squirrel": "12/25 리포트 완료! n8n 선검증→Claude Code 앱화로 MRR $11,913(MimikFlow, Stripe 검증), 템플릿 1개로 22곳 월 $17~20K(자기보고), 국내 현업 병행 티켓타코(거래액 2억)를 해부했어요.",
@@ -109,14 +109,14 @@
    "tip": "오늘은 '내가 편한 리듬'을 최우선으로 두세요. 따뜻한 커피 한 잔 마시며 여유 있게 보내면 다음 주 컨디션이 확 좋아집니다."
   },
   "fox": {
-   "asOf": "2026-12-19",
-   "headline": "12/19 주간 브리핑 · MKS Atotech Korea Lead(10년+)·선전 TGV·3D Glass Solutions 신규 & KCC글라스 12/20 마감",
-   "summary": "수원 MKS Atotech Korea 10년+ 리드 포지션과 중국 선전·미국 3D Glass Solutions TGV 전해도금 전문가 공고가 새로 떴고, KCC글라스 유리기판 도금(7년+)은 12월 수시채용으로 12/20까지 연장됐습니다.",
+   "asOf": "2026-12-26",
+   "headline": "12/26 주간 브리핑 · LG이노텍 FCBGA 도금·AGC 유리코어·이비덴 신공장·Qnity 대만/미국 신규",
+   "summary": "국내 LG이노텍 구미 FCBGA 도금·생산기술(1/4 마감)과 일본 AGC 유리코어 전해 구리도금·이비덴 신공장 증원, 글로벌 Qnity 대만/미국 공고가 새로 확인됐습니다.",
    "scope": [
-    "MKS Atotech Korea (수원 장안 · 12/17 게시) — Semiconductor Process Engineering Lead (10년+, 영어 필수)",
-    "Glass Substrate 신사업 대기업 (중국 선전 · 12/15 게시) — TGV Cu Plating 전문가 STE/DE (Pulse·Additive)",
-    "3D Glass Solutions (미국 NM · 12/18 게시) — Electroplating Process Engineer TGV (5년+)",
-    "KCC글라스 (용인 기흥 · 12/20 마감 연장) — 반도체 유리기판 도금 공정 개발 (7년+)"
+    "LG이노텍 (경북 구미 · 2027-01-04 마감) — FCBGA 반도체기판 제품개발·생산기술 (3년+, 도금·Python/JMP 우대)",
+    "AGC 주식회사 (일본 가나가와 · 12/25 게시) — 유리코어 기판 전해 구리도금 기술개발 (영어 논문 독해·초보 토론 수준)",
+    "이비덴 Ibiden (일본 기후 오가키 · ~1/18) — 차세대 패키지 기판 도금 기술자 (WEB 면접 가능·신공장 증원)",
+    "Qnity Electronics (대만 5~7년+ / 미국 MA 박사) — Advanced Packaging 전해도금 AE 및 R&D Scientist"
    ]
   },
   "penguin": {
