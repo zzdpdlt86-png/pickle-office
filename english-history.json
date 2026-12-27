@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 09:02 KST",
+  "updated_at": "2026-12-27 11:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 94,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "09:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "11:02",
+          "round": "2/2 복습"
         }
       ],
+      "review": "2/2 복습 완료 — 호텔·식당·택시에서 예상 못 한 비용이 걱정될 때 'Is there an extra charge for ~?'만 기억해 두세요.",
       "theme": "호텔·결제",
       "phrase": "Is there an extra charge?",
       "pron": "이즈 데어 언 엑스트라 차지?",
@@ -36,6 +41,26 @@
               "who": "A",
               "en": "Is there an extra charge?",
               "ko": "추가 요금이 있나요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Could we add an extra bed?",
+              "ko": "엑스트라 베드 하나 추가할 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, it's $30 per night.",
+              "ko": "네, 1박에 30달러입니다."
+            },
+            {
+              "who": "A",
+              "en": "Is there an extra charge for breakfast too?",
+              "ko": "조식에도 추가 요금이 있나요?"
             }
           ]
         }
