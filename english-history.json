@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 13:02 KST",
+  "updated_at": "2026-12-27 15:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 95,
   "sentences": [
@@ -11,8 +11,13 @@
         {
           "at": "13:02",
           "round": "1/2 신규"
+        },
+        {
+          "at": "15:02",
+          "round": "2/2 복습"
         }
       ],
+      "review": "2/2 복습 완료 — 호치민처럼 더운 곳에서 카페·식당 들어갈 때 'seats inside'만 입에 익혀 두면 에어컨 자리 찾기가 훨씬 편해요.",
       "theme": "식당·카페",
       "phrase": "Do you have any seats inside?",
       "pron": "두 유 해브 애니 시츠 인사이드?",
@@ -36,6 +41,21 @@
               "who": "A",
               "en": "Do you have any seats inside?",
               "ko": "안에 자리 있을까요?"
+            }
+          ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "It's really hot today. Do you have any seats inside?",
+              "ko": "오늘 정말 덥네요. 안에 자리 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, right this way. It's nice and cool.",
+              "ko": "네, 이쪽으로 오세요. 시원합니다."
             }
           ]
         }
