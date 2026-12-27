@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-27 19:02 KST",
+  "updated_at": "2026-12-27 21:03 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 96,
+  "count": 97,
   "sentences": [
+    {
+      "id": "2026-12-27-safe-for-kids",
+      "date": "2026-12-27",
+      "dateLabel": "12월 27일 (일)",
+      "slots": [
+        {
+          "at": "21:03",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "가족·여행",
+      "phrase": "Is this safe for kids?",
+      "pron": "이즈 디스 세이프 포 키즈?",
+      "meaning": "아이한테 괜찮을까요? (안전한가요?)",
+      "tip": "식당에서 음식에 향신료·땅콩 등이 들었는지 묻거나, 수영장·체험 활동이 초등학생에게 맞는지 확인할 때 그대로 쓰기 좋아요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Is this safe for kids? He's eleven.",
+              "ko": "이거 아이한테 괜찮을까요? 열한 살이에요."
+            },
+            {
+              "who": "B",
+              "en": "Yes, totally! It's mild and not spicy at all.",
+              "ko": "네, 물론이죠! 순하고 전혀 안 매워요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-27-clean-room",
       "date": "2026-12-27",
