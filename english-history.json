@@ -1,8 +1,46 @@
 {
-  "updated_at": "2026-12-27 15:02 KST",
+  "updated_at": "2026-12-27 17:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 95,
+  "count": 96,
   "sentences": [
+    {
+      "id": "2026-12-27-clean-room",
+      "date": "2026-12-27",
+      "dateLabel": "12월 27일 (일)",
+      "slots": [
+        {
+          "at": "17:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·숙소",
+      "phrase": "Could you clean our room?",
+      "pron": "쿠쥬 클린 아워 룸?",
+      "meaning": "방 좀 치워 주실 수 있나요?",
+      "tip": "호텔에서 외출하기 전에 프런트나 하우스키핑에 'Could you clean our room (now / around 2)?'처럼 시간만 덧붙여 말하면 깔끔해요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Good morning! Could you clean our room?",
+              "ko": "좋은 아침이에요! 방 좀 치워 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, what time would you like?",
+              "ko": "네, 몇 시에 해 드릴까요?"
+            },
+            {
+              "who": "A",
+              "en": "Around noon, please.",
+              "ko": "정오쯤 부탁드려요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-27-seats-inside",
       "date": "2026-12-27",
