@@ -1,8 +1,46 @@
 {
-  "updated_at": "2026-12-27 11:02 KST",
+  "updated_at": "2026-12-27 13:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 94,
+  "count": 95,
   "sentences": [
+    {
+      "id": "2026-12-27-seats-inside",
+      "date": "2026-12-27",
+      "dateLabel": "12월 27일 (일)",
+      "slots": [
+        {
+          "at": "13:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·카페",
+      "phrase": "Do you have any seats inside?",
+      "pron": "두 유 해브 애니 시츠 인사이드?",
+      "meaning": "안에 자리 있을까요?",
+      "tip": "더운 날 야외 좌석으로 안내받았을 때 'Do you have any seats inside (with AC)?'처럼 바로 바꿔 말하면 에어컨 있는 실내 자리로 안내받기 좋아요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Hi, a table for three, please.",
+              "ko": "안녕하세요, 세 명 자리 부탁드려요."
+            },
+            {
+              "who": "B",
+              "en": "Sure, follow me outside.",
+              "ko": "네, 야외 자리로 안내해 드릴게요."
+            },
+            {
+              "who": "A",
+              "en": "Do you have any seats inside?",
+              "ko": "안에 자리 있을까요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-27-extra-charge",
       "date": "2026-12-27",
