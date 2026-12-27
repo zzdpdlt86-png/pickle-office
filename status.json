@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-27 21:03 KST",
+ "updated_at": "2026-12-28 00:39 KST",
  "kb": {
-  "total": 282,
-  "fcbga": 50,
+  "total": 289,
+  "fcbga": 51,
   "tgv": 97,
   "rdl": 24,
-  "common": 111,
-  "latest": "No.279 산성 OER용 MnO₂–IrO₂/Ti@Pt 불용성 양극(Cu 포일·블라인드비아 충전, ChemSusChem e71335) · No.280 인텔 TGV 내벽 조도 평탄화 특허(US 12,841,855 B2) · No.281 인텔 SAP Cu 질화 표면처리 특허(US 12,842,378 B2) · No.282 HEDP 무시안 알칼리 Cu 전착 억제막(Theor. Found. Chem. Eng. 60(4):56)"
+  "common": 117,
+  "latest": "No.285 RuCl₃ 무기 가속제로 (111) 조대립 Cu 전해도금(Surf. Interfaces 111727) · No.286 전착 Cu Cu–Cu direct·Cu–Sn TLP 접합 리뷰(MSSP 221:111578) · No.287 ZACROS 3D KMC 전착 시뮬레이션(Electrochim. Acta 150697) · No.288 TSV-Cu 결정립계 유형 나노압입·CPFE(MSSP 218:111324) · No.289 Elephantech DeepVia 잉크젯 Cu 시드·Series F 111억 엔"
  },
  "routines": [
   {
@@ -41,8 +41,8 @@
   }
  ],
  "quotes": {
-  "tiger": "지식베이스 282건 누적 완료 · 신규 4건(No.279~282) — 산성 OER용 MnO₂–IrO₂/Ti@Pt 불용성 양극(Cu 포일 전착 >5% 전력 절감·블라인드비아 충전), 인텔 TGV 내벽 조도 평탄화 특허(US 12,841,855 B2), 인텔 SAP Cu 질화 표면처리(US 12,842,378 B2), HEDP 무시안 알칼리 Cu 전착 억제막 (TGV 97·FCBGA 50·RDL 24·공통 111)",
-  "owl": "지식베이스 282건 · 오늘 주제 후보는 산성 OER 양극(MnO₂–IrO₂/Ti@Pt, No.279), TGV 내벽 조도 평탄화(US 12,841,855 B2, No.280), SAP Cu 질화 표면처리(US 12,842,378 B2, No.281), HEDP 무시안 알칼리 Cu 전착 억제(No.282)",
+  "tiger": "지식베이스 289건 누적 완료 · 신규 5건(No.285~289) — RuCl₃ 무기 가속제로 (111) 조대립 Cu 전해도금, 전착 Cu 접합 리뷰(Cu–Cu·Cu–Sn TLP), ZACROS 3D KMC 전착 시뮬레이션, TSV-Cu 고각결정립계 취약성, Elephantech DeepVia 잉크젯 Cu 시드 (TGV 97·FCBGA 51·RDL 24·공통 117)",
+  "owl": "지식베이스 289건 · 오늘 주제 후보는 RuCl₃ 무기 가속제 (111) 조대립 Cu(No.285), 전착 Cu 접합 리뷰(No.286), ZACROS 3D KMC 전착 시뮬레이션(No.287), TSV-Cu 결정립계 유형(No.288), Elephantech DeepVia 잉크젯 Cu 시드(No.289)",
   "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
   "cat": "을해일(乙亥日) · 바쁘던 머리를 식히고 우선순위를 차분히 추리기 좋은 일요일",
   "dog": "Is this safe for kids? (1/2 신규)",
@@ -52,32 +52,32 @@
  },
  "details": {
   "tiger": {
-   "asOf": "2026-12-27 00:35",
-   "headline": "지식베이스 282건 · Mn-IrO₂/Ti@Pt 산성 OER 양극, 인텔 TGV 내벽 평탄화 특허, SAP Cu 질화 표면처리 특허, HEDP 무시안 Cu 전착 억제막",
+   "asOf": "2026-12-28 00:39",
+   "headline": "지식베이스 289건 · RuCl₃ 무기 가속제 (111) 조대립 Cu, 전착 Cu 접합 리뷰, 3D KMC 전착 시뮬레이션, TSV-Cu 결정립계 취약성, Elephantech DeepVia 시드",
    "recent": [
-    "No.276 공통기술 — Materials Today Communications 116900(온라인 2026-12-16, OA): 전해 Cu 전류밀도(0.5/0.75/1 ASD)로 입경 제어 → 1 ASD(2~3 μm)에서 SAC305 솔더 접합 신뢰성 최적(150 °C·1000 h Kirkendall 보이드 억제, 고속 전단·IMC 최소)",
-    "No.277 공통기술 — Langmuir 2025, 41(49):33157-33167(DOI 10.1021/acs.langmuir.5c03727): 4 A/dm²·30 °C CuSO₄/H₂SO₄/Cl⁻ + PEG 8000·SPS에 CTAB 최대 10 mg/L 보조억제제 — 10 μm 전해 Cu 박막 인장강도 711 MPa·연신율 7.32%, 9 mg/L에서 결정립 17.8% 감소",
-    "No.278 RDL — Proc. SPIE 13983, 139833F(2026-04-09, EMD Electronics): PLP(510×515~600×600 mm) RDL Cu 전기도금용 PFAS-free·PEB-less i-line CAR AZ FZero TC1106 — 600 mm 패널 균일도 <3~5% 목표, 산성 Cu 도금욕 내화학성·Cu/Ti 밀착, PCD 72 h·PED 24 h CD 안정",
-    "No.279 공통기술 — ChemSusChem 19(24):e71335(온라인 2026-12-23): MnO₂–IrO₂/Ti@Pt 산성 OER 양극 — 전착 Pt 중간층·Mn 도핑 IrO₂, 10 mA cm⁻² 183 mV·Tafel 57.4 mV dec⁻¹, 200 mA cm⁻² 1,000 h·2 A cm⁻² 가속 5,280 h, Cu 포일 전착 >5% 에너지 절감·블라인드 비아/TH Cu 충전",
-    "No.280 TGV — US 12,841,855 B2(인텔, 등록 2026-12-22, 출원 2022-12-01): TGV 내벽 조도 400~800 nm → HSQ 평탄화층(≥600 °C 어닐/CO₂ 레이저)·Ti/Cu 시드·Cu 충전으로 보이드 억제(청구항 17, 전해도금 조건은 별도 명시 없음)",
-    "No.281 RDL — US 12,842,378 B2(인텔, 등록 2026-12-22, 출원 2022-07-01): SAP Cu 배선 NH₃ 플라스마 질화(Cu₃N <100 nm, N ≥1×10²¹ atoms/cm³, 50~300 °C·10~60 s)로 Ra<50 nm·유기 절연층 밀착 — 28 GHz 스킨 깊이 약 400 nm, ≥250 trace/mm",
-    "No.282 공통기술 — Theor. Found. Chem. Eng. 60(4):56(Crossref 2026-12-25): HEDP 무시안 알칼리 Cu 전해액 흡착막(철·Cu 화합물 + 유기인 리간드)이 침지 Cu 석출 억제·전착 안정화 — EIS·엘립소메트리로 pH·온도·Cu²⁺ 의존 두께 확인(강 기판)"
+    "No.283 공통기술 — US6572753B2(ECI Technology, 2003-06-03)·Metrohm CVS 실무 노트: 산성 황산구리 욕 3성분 유기 첨가제(억제제·촉진제·레벨러) CVS/CPVS 분리 정량 원천 특허 — DT(희석 적정)·MLAT·RC, Fe 함유 시 CPVS",
+    "No.284 FCBGA — RSC Advances 2022, 12(25):16153-16164: 소분자 레벨러 HPTT(1-(4-hydroxyphenyl)-2H-tetrazole-5-thione) — VMS+PEP/SPS·2.0 A/dm²·150×75 μm(AR 0.5) 블라인드 마이크로비아 60분 95.6% 충진",
+    "No.285 공통기술 — Surfaces and Interfaces 111727(online 2026-12-24): RuCl₃ 무기 가속제 — 전하이동저항 5.69→0.42 Ω, 환원 활성화에너지 41.5→15.5 kJ/mol, 결정립 1.00→2.92 μm, (111) texture coefficient 1.57→3.99",
+    "No.286 공통기술 — Materials Science in Semiconductor Processing 221:111578(online 2026-12-27): 전착 Cu의 Cu–Cu direct bonding·Cu–Sn TLP bonding 리뷰 — (111) 집합조직·결정립계 이동도·불순물 편석, 완전 Cu₃Sn 전환 Cu/Sn 두께비 1.315",
+    "No.287 공통기술 — Electrochimica Acta 150697(online 2026-12-25, OA): ZACROS 2D KMC를 3D 전착 시뮬레이션으로 확장(차원 증강) — Cu-on-Cu 전착 시범 사례",
+    "No.288 공통기술 — MSSP 218:111324(Crossref 2026-10-21): TSV-Cu 결정립계 유형 — 나노압입+CPFE, θ=45° 고각결정립계에서 기계적 성질 17.4% 저하·G_ba 최대, θ=45°±3.45° 취약 영역, 쌍정경계 강화",
+    "No.289 공통기술 — Elephantech(2026-12-24): Series F 111억 엔 마감, DeepVia™ HDI(잉크젯 Cu 나노잉크 NCT-05 시드 + 전해 Cu 도금) AR 3~4·75→150 μm 절연에서 28→56 GHz, DK100 양산 출하"
    ],
-   "note": "12/27 자정 업데이트로 신규 4건(No.279~282)을 더해 282건이 됐어요(TGV 97·FCBGA 50·RDL 24·공통 111). 시트 실측은 278건(12-26 2차 실행의 No.277~278 포함)에서 시작했습니다. 브라우저로 ChatGPT·Gemini 접속을 시도했으나 이 세션 네트워크 터널이 전 사이트에서 ERR_TUNNEL_CONNECTION_FAILED(구글도 동일)라 응답 0건 — 웹 검색·Crossref·OpenAlex·Justia/USPTO PDF 대조로 대체했습니다: No.279 ChemSusChem 19(24):e71335 MnO₂–IrO₂/Ti@Pt 산성 OER 양극(Cu 포일 전착 >5% 에너지 절감·블라인드 비아/TH 충전), No.280 US 12,841,855 B2 인텔 TGV 내벽 조도 평탄화(HSQ·Ti/Cu 시드·Cu 충전), No.281 US 12,842,378 B2 인텔 SAP Cu NH₃ 플라스마 질화(Cu₃N, Ra<50 nm·ABF 밀착), No.282 Theor. Found. Chem. Eng. 60(4):56 HEDP 무시안 알칼리 Cu 전착 억제막. 기존 행 2건 갱신(No.50·No.227 — 한국R&D신문 2026-12-26 기획: NIST 정전위 TGV 구멍별 편차, 하이쎄미코·프라운호퍼 IPA 검증법 제안). 보류 4건(초록 미확보 3·프리프린트 1), 중복 제거 0건(No.18↔No.214 미변경 유지)."
+   "note": "12/28 자정 업데이트로 신규 5건(No.285~289)을 더해 289건이 됐어요(TGV 97·FCBGA 51·RDL 24·공통 117). 시트 실측은 284건(12-27 2차 실행의 No.283~284 포함)에서 시작했습니다. 브라우저 세션이 정상 동작해 ChatGPT·Gemini에 최신 공개 자료를 조회 — ChatGPT 신규 0건(기간 외 후보는 모두 기등재: No.122·No.50·No.177), Gemini 신규 0건(Elephantech=신규 채택, MDPI SPS/MPS–Cl=No.86 기등재). 12-27 보류 4건 중 초록이 확보된 3건(RuCl₃·KMC·TSV-Cu 결정립계)을 등재하고, Crossref ISSN 스윕에서 신규 1건(MSSP 221:111578)을 찾아냈으며 Elephantech 업계동향을 더했습니다: No.285 RuCl₃ 무기 가속제 (111) 조대립 Cu, No.286 전착 Cu 접합 리뷰, No.287 ZACROS 3D KMC 전착 시뮬레이션, No.288 TSV-Cu 결정립계 유형, No.289 Elephantech DeepVia 잉크젯 Cu 시드. 내용갱신 0·중복 0(No.18↔No.214 미변경 유지). 보류 1건(Research Square 프리프린트)."
   },
   "owl": {
-   "asOf": "2026-12-27 00:35",
-   "headline": "지식베이스 282건 — Mn-IrO₂/Ti@Pt 산성 OER 양극, 인텔 TGV 내벽 평탄화 특허, SAP Cu 질화 표면처리 특허, HEDP 무시안 알칼리 Cu 전착 억제막",
+   "asOf": "2026-12-28 00:39",
+   "headline": "지식베이스 289건 — RuCl₃ 무기 가속제 (111) 조대립 Cu, 전착 Cu 접합 리뷰, 3D KMC 전착 시뮬레이션, TSV-Cu 결정립계 취약성, Elephantech DeepVia 시드",
    "link": {
     "label": "📚 지식베이스 전체 보기",
     "url": "./kb.html"
    },
    "blogs": [
-    "No.279 양극을 바꿨더니 전력이 5% 줄었다 — Mn·Pt로 Ti 부동태화를 막은 IrO₂/Ti 양극이 구리 포일과 블라인드 비아를 채운다(ChemSusChem 19:e71335)",
-    "No.280 레이저로 뚫은 TGV 내벽이 400~800 nm 거칠다 — HSQ 평탄화층으로 시드 커버리지를 살려 보이드를 막는 인텔 특허(US 12,841,855 B2)",
-    "No.281 구리를 NH₃ 플라스마로 질화했더니 Ra 50 nm에서 ABF가 붙는다 — 28 GHz 스킨 깊이 400 nm 시대의 SAP Cu 표면처리(US 12,842,378 B2)"
+    "SPS를 빼고 RuCl₃를 넣었더니 결정립이 1.0에서 2.9 μm로 커졌다 — (111) 조대립 Cu를 만드는 무기 가속제(Surf. Interfaces 111727)",
+    "전착 구리는 접합에서 무엇을 해야 하나 — Cu–Cu direct bonding과 Cu–Sn TLP bonding을 가르는 결정립·집합조직·불순물 기준(MSSP 221:111578)",
+    "TSV 구리에서 균열이 시작되는 곳은 θ≈45° 고각결정립계다 — 나노압입·결정소성 유한요소가 짚은 한계 방위차(MSSP 218:111324)"
    ],
-   "nextTopic": "다음 주제 후보: 불용성 양극 소재·부동태화와 Cu 도금 전력·불순물의 관계, TGV 내벽 조도(레이저 식각 조건)–시드 커버리지–보이드 정량, SAP Cu 질화층의 접속 저항·삽입손실 실측, HEDP계 무시안 알칼리 Cu 욕의 패키징 적용 가능성, 반도체 패키징용 무시안·저온 구리 전해액"
+   "nextTopic": "다음 주제 후보: 무기 가속제·불순물 없는 Cu 도금막 설계, (111) 배향·결정립 제어와 접합·전기이동 신뢰성, TSV/TGV-Cu 고각결정립계와 어닐링 조건, 전착 KMC/DFT 시뮬레이션의 첨가제·충진 확장, 잉크젯 나노 Cu 시드 대체기술과 고AR 비아 금속화"
   },
   "dog": {
    "asOf": "2026-12-27 21:03",
