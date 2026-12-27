@@ -1,8 +1,46 @@
 {
-  "updated_at": "2026-12-26 21:02 KST",
+  "updated_at": "2026-12-27 09:02 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 93,
+  "count": 94,
   "sentences": [
+    {
+      "id": "2026-12-27-extra-charge",
+      "date": "2026-12-27",
+      "dateLabel": "12월 27일 (일)",
+      "slots": [
+        {
+          "at": "09:02",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·결제",
+      "phrase": "Is there an extra charge?",
+      "pron": "이즈 데어 언 엑스트라 차지?",
+      "meaning": "추가 요금이 있나요?",
+      "tip": "'Is there an extra charge (for ~)?'로 호텔 시설 이용·레이트 체크아웃·식당 추가 요청 등에 별도 비용이 붙는지 가볍게 물어볼 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can we use the pool after check-out?",
+              "ko": "체크아웃 후에도 수영장을 쓸 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, feel free to stay until 3 PM.",
+              "ko": "네, 오후 3시까지 편하게 이용하세요."
+            },
+            {
+              "who": "A",
+              "en": "Is there an extra charge?",
+              "ko": "추가 요금이 있나요?"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-26-pool-open",
       "date": "2026-12-26",
