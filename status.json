@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "19:02",
-   "state": "완료 (2/2 복습)"
+   "at": "21:03",
+   "state": "완료 (1/2 신규)"
   },
   {
    "name": "커리어 갭 보드",
@@ -45,7 +45,7 @@
   "owl": "지식베이스 282건 · 오늘 주제 후보는 산성 OER 양극(MnO₂–IrO₂/Ti@Pt, No.279), TGV 내벽 조도 평탄화(US 12,841,855 B2, No.280), SAP Cu 질화 표면처리(US 12,842,378 B2, No.281), HEDP 무시안 알칼리 Cu 전착 억제(No.282)",
   "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
   "cat": "을해일(乙亥日) · 바쁘던 머리를 식히고 우선순위를 차분히 추리기 좋은 일요일",
-  "dog": "Could you clean our room? (2/2 복습)",
+  "dog": "Is this safe for kids? (1/2 신규)",
   "squirrel": "12/27 리포트 완료! API 원가 $0 온디바이스 Yaps(MRR $3,014·Stripe 검증), 월 수십만 원으로 10개 앱 출시한 국내 아이모랩, 내부 툴→유료화한 AI Directories(월 $10K+ 자기보고)를 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "🐰 12/27 점검 완료! 지식베이스 282건(신규 No.277~282)을 TGV·첨가제·표면처리 3개 기술 테마에 반영했어요."
@@ -80,12 +80,12 @@
    "nextTopic": "다음 주제 후보: 불용성 양극 소재·부동태화와 Cu 도금 전력·불순물의 관계, TGV 내벽 조도(레이저 식각 조건)–시드 커버리지–보이드 정량, SAP Cu 질화층의 접속 저항·삽입손실 실측, HEDP계 무시안 알칼리 Cu 욕의 패키징 적용 가능성, 반도체 패키징용 무시안·저온 구리 전해액"
   },
   "dog": {
-   "asOf": "2026-12-27 19:02",
-   "phrase": "Could you clean our room?",
-   "pron": "쿠쥬 클린 아워 룸?",
-   "meaning": "방 좀 치워 주실 수 있나요?",
-   "round": "2/2 복습",
-   "dialog": "A: We're heading out now. Could you clean our room? / B: Of course! I'll send housekeeping right up.",
+   "asOf": "2026-12-27 21:03",
+   "phrase": "Is this safe for kids?",
+   "pron": "이즈 디스 세이프 포 키즈?",
+   "meaning": "아이한테 괜찮을까요? (안전한가요?)",
+   "round": "1/2 신규",
+   "dialog": "A: Is this safe for kids? He's eleven. / B: Yes, totally! It's mild and not spicy at all.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
