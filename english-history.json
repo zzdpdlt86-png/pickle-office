@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:10 KST",
+  "updated_at": "2026-12-28 13:11 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 98,
   "sentences": [
@@ -11,6 +11,11 @@
         {
           "at": "11:10",
           "round": "1/2 신규"
+        },
+        {
+          "at": "13:11",
+          "round": "2/2 복습",
+          "date": "2026-12-28"
         }
       ],
       "theme": "식당·결제",
@@ -33,8 +38,24 @@
               "ko": "네, 봉사료 5%가 이미 포함되어 있어요."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Is service included on this bill?",
+              "ko": "이 계산서에 봉사료가 포함되어 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "No, service is not included.",
+              "ko": "아니요, 봉사료는 포함되어 있지 않아요."
+            }
+          ]
         }
-      ]
+      ],
+      "review": true
     },
     {
       "id": "2026-12-27-safe-for-kids",
