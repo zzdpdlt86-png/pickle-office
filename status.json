@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 19:11 KST",
+  "updated_at": "2026-12-28 20:11 KST",
   "kb": {
     "total": 289,
     "fcbga": 51,
@@ -39,7 +39,9 @@
     {
       "name": "AI·1인기업",
       "at": "20:03",
-      "state": "완료"
+      "state": "완료",
+      "status": "20:11 완료",
+      "done": true
     }
   ],
   "quotes": {
@@ -48,7 +50,7 @@
     "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
     "cat": "병자일(丙子日) · 머리는 차갑게, 실행은 또렷하게 잡히는 연말 월요일",
     "dog": "We had a great time! (1/2 신규 · 100번째!)",
-    "squirrel": "12/27 리포트 완료! API 원가 $0 온디바이스 Yaps(MRR $3,014·Stripe 검증), 월 수십만 원으로 10개 앱 출시한 국내 아이모랩, 내부 툴→유료화한 AI Directories(월 $10K+ 자기보고)를 정리했어요.",
+    "squirrel": "MCP 서버 하나로 매출 10배 뛴 1인기업 & \"대표가 병목\"인 AI 직원 19명 회사!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "🐰 12/27 점검 완료! 지식베이스 282건(신규 No.277~282)을 TGV·첨가제·표면처리 3개 기술 테마에 반영했어요."
   },
@@ -95,13 +97,13 @@
       "summary": "We had a great time! — 정말 즐거운 시간이었어요!\n\nA: Thank you so much. We had a great time!\nB: I'm so glad to hear that. Have a safe trip!"
     },
     "squirrel": {
-      "asOf": "2026-12-27 20:03",
-      "headline": "온디바이스 AI(Yaps) · 국내 1인 다타석 출시(아이모랩) · 내부 툴 유료화(AI Directories)",
-      "summary": "AI API 원가를 $0으로 묶은 온디바이스 앱(Yaps), 월 수십만 원으로 평균 2주씩 10개 앱을 던진 국내 1인 법인(아이모랩), 본인이 쓰던 내부 자동화 툴을 외부에 판 사례(AI Directories)입니다.",
+      "asOf": "2026-12-28 20:11 KST",
+      "headline": "본인 업무 툴 $37K MRR · MCP 피벗 10배 점프 · AI 직원 19명의 현실 병목",
+      "summary": "광고비 없이 입소문으로 큰 SoundBoost.ai(Stripe 검증 MRR $37.1K), MCP 서버 기능 1개로 월 $230→$2,200→$3,400으로 뛴 OpenTweet, 월 200만 원 미만으로 AI 직원 19명을 굴리지만 \"대표가 병목\"이라 밝힌 국내 인터뷰를 정리했어요.",
       "points": [
-        "1. [API 원가 $0·Stripe 검증] Yaps(Rich): 음성 받아쓰기·TTS·자막·메모를 사용자 기기에서만 실행해 외부 유출 차단+추론 비용 $0 구조. TrustMRR 기준 MRR $3,014·226구독·누적 $17,525(11/19 동기화, 월 $15/연 $144).",
-        "2. [국내 1인·다타석 전략] 아이모랩(한승희 대표, 11/24 헤럴드경제): 17년 게임업계 경력 후 독립, Lovable+Supabase+GitHub+Google Workspace+ChatGPT로 월 수십만 원에 평균 2주씩 10개 앱 출시해 반응 검증(매출 미공개).",
-        "3. [내부 툴→유료화·자기보고] AI Directories(Sergiu Chiriac): 앱 출시 때마다 수십 곳 등록하던 수작업을 툴로 만든 뒤 창업자 900+명 대상 유료화($49 등록 등). 포트폴리오 월 $10K+(최고 $15.7K) 자기보고·단건 위주 변동."
+        "SoundBoost.ai(Stripe/RevenueCat 검증): 자기 곡 마스터링 툴 → 무광고·입소문으로 MRR $37,100(구독 ~3,100건, 누적 $421,000, 순이익 미공개)",
+        "OpenTweet(자기보고): X 스케줄러에 AI 에이전트용 MCP 서버 1개 붙인 달에 MRR $230→$2,200(약 10배), 안정기 $3,400·251구독",
+        "문화일보 국내 1인기업(인터뷰): Claude 지시→ChatGPT 작업→Gemini 검토(하네스)로 AI 직원 19명 운영, 단 \"AI가 아니라 대표가 병목\""
       ]
     },
     "cat": {
