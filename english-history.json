@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-28 13:11 KST",
+  "updated_at": "2026-12-28 15:11 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 98,
+  "count": 99,
   "sentences": [
+    {
+      "date": "2026-12-28",
+      "phrase": "Is there an ATM nearby?",
+      "meaning": "근처에 ATM(현금인출기)이 있나요?",
+      "pron": "이즈 데어 언 에이티엠 니어바이?",
+      "tip": "an ATM은 자연스럽게 \"언 에이티엠\"으로 이어서 말해요. 급하게 현금이 필요할 때 호텔·식당·상점에서 바로 쓰기 좋아요.",
+      "theme": "환전·결제",
+      "review": false,
+      "slots": [
+        {
+          "at": "15:11",
+          "round": "1/2 신규"
+        }
+      ],
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, is there an ATM nearby?",
+              "ko": "저기요, 근처에 ATM 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, there is one next to the bank.",
+              "ko": "네, 은행 옆에 하나 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-28-service-included",
       "date": "2026-12-28",
