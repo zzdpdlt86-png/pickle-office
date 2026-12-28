@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 19:11 KST",
+  "updated_at": "2026-12-28 21:11 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 100,
   "sentences": [
@@ -11,6 +11,11 @@
         {
           "at": "19:11",
           "round": "1/2 신규"
+        },
+        {
+          "at": "21:11",
+          "round": "2/2 복습",
+          "date": "2026-12-28"
         }
       ],
       "theme": "여행·인사",
@@ -33,9 +38,24 @@
               "ko": "그 말씀 들으니 기쁘네요. 안전하게 여행하세요!"
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "How was the tour today?",
+              "ko": "오늘 투어는 어땠나요?"
+            },
+            {
+              "who": "B",
+              "en": "We had a great time! Our kid loved it.",
+              "ko": "정말 즐거운 시간이었어요! 아이가 아주 좋아했어요."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "date": "2026-12-28",
