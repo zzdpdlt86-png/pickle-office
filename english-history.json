@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-28 17:11 KST",
+  "updated_at": "2026-12-28 19:11 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 99,
+  "count": 100,
   "sentences": [
+    {
+      "id": "2026-12-28-great-time",
+      "date": "2026-12-28",
+      "dateLabel": "12월 28일 (월)",
+      "slots": [
+        {
+          "at": "19:11",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "여행·인사",
+      "phrase": "We had a great time!",
+      "pron": "위 해드 어 그레이트 타임!",
+      "meaning": "정말 즐거운 시간이었어요!",
+      "tip": "가족 여행에서 호텔 체크아웃할 때나 투어·식사를 마치고 나올 때 웃으면서 건네기 좋은 기분 좋은 한 마디예요. had a는 \"해드 어\"를 이어서 \"해러\"처럼 가볍게 발음해도 자연스러워요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Thank you so much. We had a great time!",
+              "ko": "정말 감사합니다. 덕분에 즐거운 시간이었어요!"
+            },
+            {
+              "who": "B",
+              "en": "I'm so glad to hear that. Have a safe trip!",
+              "ko": "그 말씀 들으니 기쁘네요. 안전하게 여행하세요!"
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "date": "2026-12-28",
       "phrase": "Is there an ATM nearby?",
