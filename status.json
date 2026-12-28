@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:10 KST",
+  "updated_at": "2026-12-28 13:11 KST",
   "kb": {
     "total": 289,
     "fcbga": 51,
@@ -27,7 +27,9 @@
     {
       "name": "초급 영어",
       "at": "11:10",
-      "state": "완료 (1/2 신규)"
+      "state": "완료 (1/2 신규)",
+      "status": "13:11 완료 (2/2 복습)",
+      "done": true
     },
     {
       "name": "커리어 갭 보드",
@@ -45,7 +47,7 @@
     "owl": "지식베이스 289건 · 오늘 주제 후보는 RuCl₃ 무기 가속제 (111) 조대립 Cu(No.285), 전착 Cu 접합 리뷰(No.286), ZACROS 3D KMC 전착 시뮬레이션(No.287), TSV-Cu 결정립계 유형(No.288), Elephantech DeepVia 잉크젯 Cu 시드(No.289)",
     "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
     "cat": "병자일(丙子日) · 머리는 차갑게, 실행은 또렷하게 잡히는 연말 월요일",
-    "dog": "Is service included? (봉사료가 포함되어 있나요?)",
+    "dog": "Is service included? (2/2 복습)",
     "squirrel": "12/27 리포트 완료! API 원가 $0 온디바이스 Yaps(MRR $3,014·Stripe 검증), 월 수십만 원으로 10개 앱 출시한 국내 아이모랩, 내부 툴→유료화한 AI Directories(월 $10K+ 자기보고)를 정리했어요.",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "🐰 12/27 점검 완료! 지식베이스 282건(신규 No.277~282)을 TGV·첨가제·표면처리 3개 기술 테마에 반영했어요."
@@ -88,7 +90,9 @@
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
-      }
+      },
+      "title": "🇺🇸 초급 영어 (2/2 복습)",
+      "summary": "Is service included? — 봉사료가 포함되어 있나요?\n\nA: Is service included on this bill?\nB: No, service is not included."
     },
     "squirrel": {
       "asOf": "2026-12-27 20:03",
