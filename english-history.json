@@ -1,8 +1,41 @@
 {
-  "updated_at": "2026-12-28 09:11 KST",
+  "updated_at": "2026-12-28 11:10 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 97,
+  "count": 98,
   "sentences": [
+    {
+      "id": "2026-12-28-service-included",
+      "date": "2026-12-28",
+      "dateLabel": "12월 28일 (월)",
+      "slots": [
+        {
+          "at": "11:10",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·결제",
+      "phrase": "Is service included?",
+      "pron": "이즈 서비스 인클루디드?",
+      "meaning": "봉사료가 포함되어 있나요?",
+      "tip": "해외 식당에서 계산서를 받았을 때 팁을 따로 줘야 하는지 헷갈릴 때 이 한마디면 바로 확인돼요. (Is tax included?로 바꾸면 세금 포함 여부예요.)",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, is service included?",
+              "ko": "저기요, 봉사료가 포함되어 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, a 5% service charge is already included.",
+              "ko": "네, 봉사료 5%가 이미 포함되어 있어요."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-27-safe-for-kids",
       "date": "2026-12-27",
