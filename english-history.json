@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:08 KST",
+  "updated_at": "2026-12-29 19:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 103,
   "sentences": [
@@ -11,6 +11,11 @@
         {
           "at": "17:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "19:08",
+          "round": "2/2 복습",
+          "date": "2026-12-29"
         }
       ],
       "theme": "식당·주문",
@@ -33,9 +38,24 @@
               "ko": "네, 바로 가져다 드릴게요."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I get a spoon and a fork, please?",
+              "ko": "숟가락이랑 포크 하나씩 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, of course. Here you go.",
+              "ko": "네, 물론이죠. 여기 있습니다."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-29-borrow-umbrella",
