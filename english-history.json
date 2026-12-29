@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29 19:08 KST",
+  "updated_at": "2026-12-29 21:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 103,
+  "count": 104,
   "sentences": [
+    {
+      "id": "2026-12-29-walking-distance",
+      "date": "2026-12-29",
+      "dateLabel": "12월 29일 (화)",
+      "slots": [
+        {
+          "at": "21:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "길찾기·이동",
+      "phrase": "Is it within walking distance?",
+      "pron": "이즈 잇 위딘 워킹 디스턴스?",
+      "meaning": "걸어서 갈 수 있는 거리인가요?",
+      "tip": "호텔 프런트나 현지인에게 택시(그랩)를 탈지 걸어갈지 물을 때 딱 좋은 표현이에요. within은 \"~ 이내에\"라는 뜻입니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Is Ben Thanh Market within walking distance?",
+              "ko": "벤탄시장까지 걸어서 갈 수 있는 거리인가요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, it's about a ten-minute walk.",
+              "ko": "네, 걸어서 10분 정도예요."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-29-get-a-spoon",
       "date": "2026-12-29",
