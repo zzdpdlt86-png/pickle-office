@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-28 21:11 KST",
+  "updated_at": "2026-12-29 09:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 100,
+  "count": 101,
   "sentences": [
+    {
+      "id": "2026-12-29-pickup-point",
+      "date": "2026-12-29",
+      "dateLabel": "12월 29일 (화)",
+      "slots": [
+        {
+          "at": "09:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "공항·이동",
+      "phrase": "Where is the pickup point?",
+      "pron": "웨어 이즈 더 픽업 포인트?",
+      "meaning": "타는 곳(픽업 장소)이 어디예요?",
+      "tip": "호치민 공항이나 쇼핑몰에서 그랩(Grab)을 부르거나 픽업 기사를 찾을 때 바로 쓰기 좋은 문장이에요. pickup point는 \"픽업 장소\"라는 뜻으로, 뒤에 for Grab을 붙이면 더 정확해요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, where is the pickup point for Grab?",
+              "ko": "실례지만, 그랩 타는 곳이 어디예요?"
+            },
+            {
+              "who": "B",
+              "en": "Go straight out door B and turn left.",
+              "ko": "B번 문으로 쭉 나가서 왼쪽으로 도세요."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-28-great-time",
       "date": "2026-12-28",
