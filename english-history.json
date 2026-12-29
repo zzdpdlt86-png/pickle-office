@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:08 KST",
+  "updated_at": "2026-12-29 15:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 102,
   "sentences": [
@@ -11,6 +11,11 @@
         {
           "at": "13:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "15:08",
+          "round": "2/2 복습",
+          "date": "2026-12-29"
         }
       ],
       "theme": "호텔·날씨",
@@ -33,9 +38,24 @@
               "ko": "물론이죠! 여기 있습니다."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I borrow an umbrella for tonight?",
+              "ko": "오늘 밤까지 우산 하나 빌릴 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, please bring it back to the front desk.",
+              "ko": "네, 프런트로 다시 돌려주시면 됩니다."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-29-pickup-point",
