@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 09:08 KST",
+  "updated_at": "2026-12-29 11:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 101,
   "sentences": [
@@ -11,6 +11,11 @@
         {
           "at": "09:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "11:08",
+          "round": "2/2 복습",
+          "date": "2026-12-29"
         }
       ],
       "theme": "공항·이동",
@@ -33,9 +38,24 @@
               "ko": "B번 문으로 쭉 나가서 왼쪽으로 도세요."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Where is the pickup point for the airport?",
+              "ko": "공항 가는 차 타는 곳이 어디예요?"
+            },
+            {
+              "who": "B",
+              "en": "Right in front of the hotel lobby.",
+              "ko": "호텔 로비 바로 앞이에요."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-28-great-time",
