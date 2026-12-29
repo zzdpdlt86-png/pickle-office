@@ -26,9 +26,9 @@
     },
     {
       "name": "초급 영어",
-      "at": "19:08",
-      "state": "완료 (2/2 복습)",
-      "status": "19:08 완료 (2/2 복습)",
+      "at": "21:08",
+      "state": "완료 (1/2 신규)",
+      "status": "21:08 완료 (1/2 신규)",
       "done": true
     },
     {
@@ -49,7 +49,7 @@
     "owl": "지식베이스 298건 · 오늘 주제 후보는 비아코어 직접도금 유리기판(No.292), EIS 전해 Cu 결정립 조대화(No.293), 유리 위 Ti/Cu 필 강도·자가어닐링(No.294), 유리기판 브로드컴 초기 신뢰성 평가 보도(No.295), 天承科技 慧科高新 인수(No.296), TBA 전해동박(No.297), 초박형 전해동박 어닐링(No.298)",
     "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
     "cat": "정축일(丁丑日) · 묵은 일을 정리하고 마무리에 힘이 실리는 화요일",
-    "dog": "Can I get a spoon, please? (숟가락 하나 주실 수 있나요?)",
+    "dog": "Is it within walking distance? (걸어서 갈 수 있는 거리인가요?)",
     "squirrel": "1인 AI 툴의 차별점은 챗봇이 아니라 '맥락 고정 + 근거 없을 때 빈칸' 설계입니다.",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "지식베이스 298건 반영 완료! 첨가제·계면·신뢰성 근거가 8건 더 두터워졌어요."
@@ -84,11 +84,11 @@
       "nextTopic": "다음 주제 후보: TGV 무전해 시드+전해 Cu 일관 습식 라인의 커버리지·밀착 데이터, EIS 기반 욕액 열화 모니터링의 현장 적용, 유리 위 전해 Cu 자가어닐링·어닐링 조건과 필 강도 해석, 충진·펄스 도금 첨가제 업계 통합(天承科技·慧科高新), 초박형 전해동박 강도-연성-이방성 설계"
     },
     "dog": {
-      "asOf": "2026-12-29 19:08",
-      "round": "2/2 복습",
-      "phrase": "Can I get a spoon, please?",
-      "meaning": "숟가락 하나 주실 수 있나요?",
-      "example": "A: Can I get a spoon and a fork, please? / B: Yes, of course. Here you go.",
+      "asOf": "2026-12-29 21:08",
+      "round": "1/2 신규",
+      "phrase": "Is it within walking distance?",
+      "meaning": "걸어서 갈 수 있는 거리인가요?",
+      "example": "A: Is Ben Thanh Market within walking distance? / B: Yes, it's about a ten-minute walk.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
