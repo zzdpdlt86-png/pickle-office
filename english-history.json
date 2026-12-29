@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29 15:08 KST",
+  "updated_at": "2026-12-29 17:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 102,
+  "count": 103,
   "sentences": [
+    {
+      "id": "2026-12-29-get-a-spoon",
+      "date": "2026-12-29",
+      "dateLabel": "12월 29일 (화)",
+      "slots": [
+        {
+          "at": "17:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·주문",
+      "phrase": "Can I get a spoon, please?",
+      "pron": "캔 아이 겟 어 스푼, 플리즈?",
+      "meaning": "숟가락 하나 주실 수 있나요?",
+      "tip": "포크는 fork, 젓가락은 chopsticks로 바꾸면 식당에서 바로 통합니다. 쌀국수나 볶음밥 먹을 때 아이 것 챙길 때도 유용해요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can I get a spoon, please?",
+              "ko": "실례합니다, 숟가락 하나 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, I'll bring one right over.",
+              "ko": "네, 바로 가져다 드릴게요."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-29-borrow-umbrella",
       "date": "2026-12-29",
