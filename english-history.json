@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29 11:08 KST",
+  "updated_at": "2026-12-29 13:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 101,
+  "count": 102,
   "sentences": [
+    {
+      "id": "2026-12-29-borrow-umbrella",
+      "date": "2026-12-29",
+      "dateLabel": "12월 29일 (화)",
+      "slots": [
+        {
+          "at": "13:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·날씨",
+      "phrase": "Can I borrow an umbrella?",
+      "pron": "캔 아이 바로우 언 엄브렐라?",
+      "meaning": "우산 하나 빌릴 수 있을까요?",
+      "tip": "갑자기 이슬비가 내릴 때 호텔 프런트에서 바로 쓰기 좋은 표현이에요. borrow는 \"빌리다\"라는 뜻으로, 뒤에 for a bit(잠시)을 붙이면 더 자연스러워요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "It's starting to drizzle. Can I borrow an umbrella?",
+              "ko": "이슬비가 내리기 시작하네요. 우산 하나 빌릴 수 있을까요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course! Here you go.",
+              "ko": "물론이죠! 여기 있습니다."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-29-pickup-point",
       "date": "2026-12-29",
