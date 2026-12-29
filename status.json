@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 08:08 KST",
+  "updated_at": "2026-12-29 09:08 KST",
   "kb": {
     "total": 298,
     "fcbga": 51,
@@ -26,9 +26,9 @@
     },
     {
       "name": "초급 영어",
-      "at": "21:11",
-      "state": "완료 (2/2 복습)",
-      "status": "21:11 완료 (2/2 복습)",
+      "at": "09:08",
+      "state": "완료 (1/2 신규)",
+      "status": "09:08 완료 (1/2 신규)",
       "done": true
     },
     {
@@ -49,7 +49,7 @@
     "owl": "지식베이스 298건 · 오늘 주제 후보는 비아코어 직접도금 유리기판(No.292), EIS 전해 Cu 결정립 조대화(No.293), 유리 위 Ti/Cu 필 강도·자가어닐링(No.294), 유리기판 브로드컴 초기 신뢰성 평가 보도(No.295), 天承科技 慧科高新 인수(No.296), TBA 전해동박(No.297), 초박형 전해동박 어닐링(No.298)",
     "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
     "cat": "정축일(丁丑日) · 묵은 일을 정리하고 마무리에 힘이 실리는 화요일",
-    "dog": "We had a great time! (2/2 복습 · 100번째!)",
+    "dog": "Where is the pickup point? (타는 곳(픽업 장소)이 어디예요?)",
     "squirrel": "MCP 서버 하나로 매출 10배 뛴 1인기업 & \"대표가 병목\"인 AI 직원 19명 회사!",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "🐰 12/28 점검 완료! 지식베이스 289건(신규 No.283~289)을 TGV·첨가제·시드·신뢰성 4개 기술 테마에 반영했어요."
@@ -84,17 +84,15 @@
       "nextTopic": "다음 주제 후보: TGV 무전해 시드+전해 Cu 일관 습식 라인의 커버리지·밀착 데이터, EIS 기반 욕액 열화 모니터링의 현장 적용, 유리 위 전해 Cu 자가어닐링·어닐링 조건과 필 강도 해석, 충진·펄스 도금 첨가제 업계 통합(天承科技·慧科高新), 초박형 전해동박 강도-연성-이방성 설계"
     },
     "dog": {
-      "asOf": "2026-12-28 21:11",
-      "round": "2/2 복습",
-      "phrase": "We had a great time!",
-      "meaning": "정말 즐거운 시간이었어요!",
-      "example": "A: How was the tour today? / B: We had a great time! Our kid loved it.",
+      "asOf": "2026-12-29 09:08",
+      "round": "1/2 신규",
+      "phrase": "Where is the pickup point?",
+      "meaning": "타는 곳(픽업 장소)이 어디예요?",
+      "example": "A: Excuse me, where is the pickup point for Grab? / B: Go straight out door B and turn left.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
-      },
-      "title": "🇺🇸 초급 영어 (2/2 복습 · 100번째)",
-      "summary": "We had a great time! — 정말 즐거운 시간이었어요!\n\nA: How was the tour today?\nB: We had a great time! Our kid loved it."
+      }
     },
     "squirrel": {
       "asOf": "2026-12-28 20:11 KST",
