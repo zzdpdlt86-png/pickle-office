@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30 09:08 KST",
+  "updated_at": "2026-12-30 11:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 104,
+  "count": 105,
   "sentences": [
+    {
+      "id": "2026-12-30-has-peanuts",
+      "date": "2026-12-30",
+      "dateLabel": "12월 30일 (수)",
+      "slots": [
+        {
+          "at": "11:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·알레르기",
+      "phrase": "Does this have peanuts?",
+      "pron": "더즈 디스 해브 피넛츠?",
+      "meaning": "여기에 땅콩이 들어가나요?",
+      "tip": "베트남 음식은 땅콩이 고명으로 많이 올라가니 메뉴를 가리키며 바로 확인하기 좋아요. peanuts 자리에 shrimp(새우)·milk(우유)처럼 다른 재료를 넣어 응용할 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, does this have peanuts?",
+              "ko": "실례지만, 여기에 땅콩이 들어가나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, a little on top. I can leave it out.",
+              "ko": "네, 위에 조금 올라가요. 빼 드릴 수 있어요."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-29-walking-distance",
       "date": "2026-12-29",
