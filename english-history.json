@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30 17:08 KST",
+  "updated_at": "2026-12-30 19:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 106,
+  "count": 107,
   "sentences": [
+    {
+      "id": "2026-12-30-get-straw",
+      "date": "2026-12-30",
+      "dateLabel": "12월 30일 (수)",
+      "slots": [
+        {
+          "at": "19:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "카페·음료",
+      "phrase": "Can I get a straw, please?",
+      "pron": "캔 아이 겟 어 스트로, 플리즈?",
+      "meaning": "빨대 하나 주실 수 있나요?",
+      "tip": "카페에서 주스·아이스커피를 마실 때 자주 쓰는 표현이에요. 두 개 필요하면 \"two straws\"처럼 복수형으로 말하면 돼요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can I get a straw, please?",
+              "ko": "실례지만, 빨대 하나 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, here you go.",
+              "ko": "네, 여기 있습니다."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-30-room-floor",
       "date": "2026-12-30",
