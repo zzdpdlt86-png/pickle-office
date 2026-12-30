@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 19:08 KST",
+  "updated_at": "2026-12-30 21:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 107,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "19:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "21:08",
+          "round": "2/2 복습"
         }
       ],
       "theme": "카페·음료",
@@ -33,9 +37,24 @@
               "ko": "네, 여기 있습니다."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can I get a straw for this coconut, please?",
+              "ko": "이 코코넛에 꽂을 빨대 하나 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course, here are two.",
+              "ko": "네, 물론이죠. 두 개 드릴게요."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-30-room-floor",
