@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30 13:08 KST",
+  "updated_at": "2026-12-30 15:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 105,
+  "count": 106,
   "sentences": [
+    {
+      "id": "2026-12-30-room-floor",
+      "date": "2026-12-30",
+      "dateLabel": "12월 30일 (수)",
+      "slots": [
+        {
+          "at": "15:08",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "호텔·체크인",
+      "phrase": "What floor is our room on?",
+      "pron": "왓 플로어 이즈 아워 룸 온?",
+      "meaning": "우리 방은 몇 층이에요?",
+      "tip": "체크인하고 카드키를 받을 때 층을 놓쳤다면 편하게 물어보세요. \"What floor is the pool on?\"처럼 장소만 바꾸면 어디든 쓸 수 있어요.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "What floor is our room on?",
+              "ko": "우리 방은 몇 층이에요?"
+            },
+            {
+              "who": "B",
+              "en": "You're on the tenth floor, room 1004.",
+              "ko": "10층, 1004호입니다."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-30-has-peanuts",
       "date": "2026-12-30",
