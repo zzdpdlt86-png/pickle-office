@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 19:08 KST",
+  "updated_at": "2026-12-30 20:09 KST",
   "kb": {
     "total": 306,
     "fcbga": 54,
@@ -50,7 +50,7 @@
     "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
     "cat": "머리가 맑고 추진력이 좋은 날이에요. 큰 그림보다 한 가지 마무리에 집중해 보세요.",
     "dog": "Can I get a straw, please? (빨대 하나 주실 수 있나요?)",
-    "squirrel": "1인 AI 툴의 차별점은 챗봇이 아니라 '맥락 고정 + 근거 없을 때 빈칸' 설계입니다.",
+    "squirrel": "노드 편집기 버리고 단순 채팅으로 월 $150→$9K! 오늘 3건 정리했어요.",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "지식베이스 298건 반영 완료! 첨가제·계면·신뢰성 근거가 8건 더 두터워졌어요."
   },
@@ -94,13 +94,13 @@
       }
     },
     "squirrel": {
-      "asOf": "2026-12-29 20:09",
-      "headline": "맥락 고정형 AI 툴($12K/월) · WhatsApp 비서(Stripe 검증) · 국내 1인 빌더 'taste'",
-      "summary": "The Marketing Vault(월 $12K 자기보고), notis.ai(누적 $248K·MRR $12.6K Stripe 검증), ABLD 이정민 대표(초기 세팅·평가 기준) 사례 정리.",
+      "asOf": "2026-12-30 20:09",
+      "headline": "단순 채팅 UI 피벗 · 자동 모델 라우팅 · 수요 선검증+유통 구조",
+      "summary": "본업 병행 1인 개발자 Visualizee.ai($150→$8.7~9.9K), 멀티 모델 자동 라우팅 Mono(MRR $10,815 검증), 메타 광고 선검증 StoryShort(MRR $21K+ 검증) 3건을 정리했습니다.",
       "points": [
-        "The Marketing Vault: 저장된 맥락 + 근거 없으면 빈칸 표시, 제작 $750·AppSumo 유료 검증 후 월 매출 약 $12,000(자기보고)",
-        "notis.ai: WhatsApp 음성→태스크 비서, TrustMRR 검증 누적 $248,656·MRR $12,600·400구독(3월 피크 $39.4K 대비 변동)",
-        "ABLD(국내): AI 실행 시대의 핵심은 반복업무 초기 세팅과 완성도 평가 기준(taste), 무수입 구간 리스크 유의"
+        "Visualizee.ai(자기보고): 노드 편집기 대신 단순 채팅(Vizzy)으로 교체해 월 $8.7~9.9K",
+        "Mono(Stripe 검증): 프롬프트 유형별 AI 모델 자동 라우팅, MRR $10,815·393구독(최근 30일 -30.1%)",
+        "StoryShort(Stripe 검증): 메타 광고 선검증+Claude Code 90%+무료 SEO 50개, 누적 $560K+(이탈률 고민)"
       ]
     },
     "cat": {
