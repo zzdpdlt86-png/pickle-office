@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:08 KST",
+  "updated_at": "2026-12-30 13:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 105,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "11:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "13:08",
+          "round": "2/2 복습"
         }
       ],
       "theme": "식당·알레르기",
@@ -33,9 +37,24 @@
               "ko": "네, 위에 조금 올라가요. 빼 드릴 수 있어요."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Does this sauce have peanuts?",
+              "ko": "이 소스에 땅콩이 들어가나요?"
+            },
+            {
+              "who": "B",
+              "en": "No, it's just fish sauce and lime.",
+              "ko": "아니요, 피시소스랑 라임만 들어가요."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-29-walking-distance",

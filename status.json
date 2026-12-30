@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:08 KST",
+  "updated_at": "2026-12-30 13:08 KST",
   "kb": {
     "total": 306,
     "fcbga": 54,
@@ -26,9 +26,9 @@
     },
     {
       "name": "초급 영어",
-      "at": "11:08",
-      "state": "완료 (1/2 신규)",
-      "status": "11:08 완료 (1/2 신규)",
+      "at": "13:08",
+      "state": "완료 (2/2 복습)",
+      "status": "13:08 완료 (2/2 복습)",
       "done": true
     },
     {
@@ -49,7 +49,7 @@
     "owl": "지식베이스 306건 · 오늘 주제 후보는 Ebara 범프 높이 균일화 역전류 펄스 정렬(No.301), ACM 패들 메인/서브 주기 구동(No.302), 苏州钧华 TGV 독립 양극 도금장치(No.303), 구리도금액 금속 불순물 전위 선택 제거(No.304), Applied Materials 관통비아 단면 충진(No.305), USI 선성형 Cu 기둥 TGV(No.306)",
     "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
     "cat": "머리가 맑고 추진력이 좋은 날이에요. 큰 그림보다 한 가지 마무리에 집중해 보세요.",
-    "dog": "Does this have peanuts? (여기에 땅콩이 들어가나요?)",
+    "dog": "Does this have peanuts? (여기에 땅콩이 들어가나요? · 복습)",
     "squirrel": "1인 AI 툴의 차별점은 챗봇이 아니라 '맥락 고정 + 근거 없을 때 빈칸' 설계입니다.",
     "penguin": "해외여행 갈 때 언제든 불러주세요!",
     "rabbit": "지식베이스 298건 반영 완료! 첨가제·계면·신뢰성 근거가 8건 더 두터워졌어요."
@@ -83,11 +83,11 @@
       "nextTopic": "다음 주제 후보: 범프·패턴 개구밀도와 유동 방향 상대각이 도금 높이 균일도에 미치는 영향, 교반(패들) 운동 프로파일과 고AR 홀 침투, TGV 양극·음극액 분리 순환 설비의 첨가제 열화 억제, 구리도금액 금속 불순물 선택 제거의 현장 적용, 캐리어 시드 단면 관통비아 충진의 보이드·CMP 데이터, 선성형 Cu 기둥 TGV의 도금 공법 대비 경제성"
     },
     "dog": {
-      "asOf": "2026-12-30 11:08",
-      "round": "1/2 신규",
+      "asOf": "2026-12-30 13:08",
+      "round": "2/2 복습",
       "phrase": "Does this have peanuts?",
       "meaning": "여기에 땅콩이 들어가나요?",
-      "example": "A: Excuse me, does this have peanuts? / B: Yes, a little on top. I can leave it out.",
+      "example": "A: Does this sauce have peanuts? / B: No, it's just fish sauce and lime.",
       "link": {
         "label": "📚 누적 영어 문장 보기",
         "url": "./english.html"
