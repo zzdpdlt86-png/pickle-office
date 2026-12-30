@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 15:08 KST",
+  "updated_at": "2026-12-30 17:08 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 106,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "15:08",
           "round": "1/2 신규"
+        },
+        {
+          "at": "17:08",
+          "round": "2/2 복습"
         }
       ],
       "theme": "호텔·체크인",
@@ -33,9 +37,24 @@
               "ko": "10층, 1004호입니다."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, what floor is the pool on?",
+              "ko": "실례지만, 수영장은 몇 층이에요?"
+            },
+            {
+              "who": "B",
+              "en": "It's on the fifth floor.",
+              "ko": "5층에 있습니다."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-30-has-peanuts",
