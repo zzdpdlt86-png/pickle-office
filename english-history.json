@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:07 KST",
+  "updated_at": "2026-12-31 19:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 110,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "17:07",
           "round": "1/2 신규"
+        },
+        {
+          "at": "19:07",
+          "round": "2/2 복습"
         }
       ],
       "theme": "식당·카페",
@@ -33,9 +37,24 @@
               "ko": "네, 저기 창가 자리로 옮기셔도 됩니다."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "It is a bit chilly here. Can we move to another table?",
+              "ko": "여기가 좀 쌀쌀하네요. 다른 자리로 옮겨도 될까요?"
+            },
+            {
+              "who": "B",
+              "en": "No problem, right this way please.",
+              "ko": "물론이죠, 이쪽으로 오세요."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-31-extra-plate",
