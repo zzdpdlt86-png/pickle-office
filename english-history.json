@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 13:07 KST",
+  "updated_at": "2026-12-31 15:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 109,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "13:07",
           "round": "1/2 신규"
+        },
+        {
+          "at": "15:07",
+          "round": "2/2 복습"
         }
       ],
       "theme": "식당·주문",
@@ -33,9 +37,24 @@
               "ko": "물론이죠, 바로 가져다드릴게요."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Can we get an extra plate and two small bowls?",
+              "ko": "앞접시 하나랑 작은 그릇 두 개 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, coming right up!",
+              "ko": "네, 바로 가져다드릴게요!"
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-31-wet-wipes",
