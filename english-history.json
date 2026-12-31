@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:07 KST",
+  "updated_at": "2026-12-31 11:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 108,
   "sentences": [
@@ -11,6 +11,10 @@
         {
           "at": "09:07",
           "round": "1/2 신규"
+        },
+        {
+          "at": "11:07",
+          "round": "2/2 복습"
         }
       ],
       "theme": "식당·여행",
@@ -33,9 +37,24 @@
               "ko": "네, 여기 카운터 위에 있어요."
             }
           ]
+        },
+        {
+          "label": "복습 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Do you have wet wipes? My kid spilled some juice.",
+              "ko": "물티슈 있나요? 아이가 주스를 좀 흘렸어요."
+            },
+            {
+              "who": "B",
+              "en": "Sure, let me bring you a pack.",
+              "ko": "네, 한 팩 가져다드릴게요."
+            }
+          ]
         }
       ],
-      "review": false
+      "review": true
     },
     {
       "id": "2026-12-30-get-straw",
