@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31 15:07 KST",
+  "updated_at": "2026-12-31 17:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 109,
+  "count": 110,
   "sentences": [
+    {
+      "id": "2026-12-31-move-table",
+      "date": "2026-12-31",
+      "dateLabel": "12월 31일 (목)",
+      "slots": [
+        {
+          "at": "17:07",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·카페",
+      "phrase": "Can we move to another table?",
+      "pron": "캔 위 무브 투 어나더 테이블?",
+      "meaning": "다른 자리로 옮겨도 될까요?",
+      "tip": "에어컨 바람이 너무 세거나 햇빛이 따가울 때, 또는 좀 더 조용한 자리로 가고 싶을 때 바로 쓸 수 있어요. \"over there\"(저기)로 바꿔 써도 자연스럽습니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can we move to another table?",
+              "ko": "실례지만, 다른 자리로 옮겨도 될까요?"
+            },
+            {
+              "who": "B",
+              "en": "Sure, you can take the one by the window.",
+              "ko": "네, 저기 창가 자리로 옮기셔도 됩니다."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-31-extra-plate",
       "date": "2026-12-31",
