@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 20:08 KST",
+ "updated_at": "2026-12-31 21:07 KST",
  "kb": {
   "total": 317,
   "fcbga": 55,
@@ -26,9 +26,9 @@
   },
   {
    "name": "초급 영어",
-   "at": "19:07",
+   "at": "21:07",
    "state": "완료",
-   "status": "19:07 완료 (2/2 복습)",
+   "status": "21:07 완료 (1/2 신규)",
    "done": true
   },
   {
@@ -49,7 +49,7 @@
   "owl": "지식베이스 317건 · 오늘 주제 후보는 安捷利美维 TGV 잉크젯 Cu잉크 시드+뒤집어 하부 봉합 bottom-up 충진(No.309), 苏科斯 대형 초박 TGV 주변 도금설비(No.310), 东威科技 행거별 독립 정류 음극 제어(No.311), 다기능 첨가제 DC 대립자 Cu(No.312), 주파수-듀티 연동 펄스 도금액(No.313), 양쪽성 키토산 첨가제(No.314), Cl⁻ 120 mg/L·1.6 A/dm² 역펄스 TGV 브리징(No.315), 吉姆西 TSV 수평전기도금(No.316), 聚砺 TGV Cu 페이스트 세공(No.317)",
   "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
   "cat": "연말 마무리와 정리에 딱 맞는 날이에요. 말은 한 템포 부드럽게, 할 일은 깔끔하게 닫아 보세요.",
-  "dog": "Can we move to another table? (2/2 복습)",
+  "dog": "Can we get a quiet room? (조용한 방으로 주실 수 있나요?)",
   "squirrel": "2026년 검증 1인 AI 결산! 크레딧형 CreativeClaw($934K) vs 꾸준한 초니치 Stencil AI($582K) 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "지식베이스 306건 반영 완료! 신규 8건(No.299~306)을 3개 테마에 연결했어요."
@@ -88,11 +88,15 @@
    "nextTopic": "다음 주제 후보: 잉크젯 Cu 시드의 비아 내벽 커버리지·계면 접착, 초박 대형 유리 클램프 급전 설계와 두께 편차, 행거별 독립 정류의 VCP 양산 데이터, 다기능 첨가제의 결정립 제어와 불순물 포함, 펄스 주파수-듀티 연동 레시피의 충진 적용, Cl⁻ 농도×역펄스 파형 상호작용의 고AR(10:1↑) 확장, 天承科技·慧科高新 인수 후 첨가제 라인 통합과 고객 인증"
   },
   "dog": {
-   "asOf": "2026-12-31 19:07",
-   "sentence": "Can we move to another table?",
-   "meaning": "다른 자리로 옮겨도 될까요?",
-   "round": "2/2 복습",
-   "example": "A: It is a bit chilly here. Can we move to another table? / B: No problem, right this way please.",
+   "asOf": "2026-12-31 21:07",
+   "headline": "오늘의 초급 영어 #111 (1/2 신규)",
+   "summary": "Can we get a quiet room? — 조용한 방으로 주실 수 있나요?",
+   "points": [
+    "테마: 호텔·체크인 (호치민 출발 D-2!)",
+    "발음 팁: quiet → 콰이엇 (짧고 부드럽게)",
+    "예문 A: Do you have a preference for your room?",
+    "예문 B: Can we get a quiet room, please? We are traveling with our child."
+   ],
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"

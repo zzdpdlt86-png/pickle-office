@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-31 19:07 KST",
+  "updated_at": "2026-12-31 21:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 110,
+  "count": 111,
   "sentences": [
+    {
+      "date": "2026-12-31",
+      "slots": [
+        "21:07"
+      ],
+      "phrase": "Can we get a quiet room?",
+      "meaning": "조용한 방으로 주실 수 있나요?",
+      "theme": "호텔·체크인",
+      "tip": "quiet는 \"콰이엇\"처럼 짧고 부드럽게. 체크인할 때 엘리베이터나 도로에서 먼 조용한 방을 부탁할 때 딱 좋아요.",
+      "dialogs": [
+        {
+          "label": "1/2 신규",
+          "a": "Do you have a preference for your room?",
+          "b": "Can we get a quiet room, please? We are traveling with our child."
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-31-move-table",
       "date": "2026-12-31",
