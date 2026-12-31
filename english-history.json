@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31 11:07 KST",
+  "updated_at": "2026-12-31 13:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 108,
+  "count": 109,
   "sentences": [
+    {
+      "id": "2026-12-31-extra-plate",
+      "date": "2026-12-31",
+      "dateLabel": "12월 31일 (목)",
+      "slots": [
+        {
+          "at": "13:07",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·주문",
+      "phrase": "Can we get an extra plate?",
+      "pron": "캔 위 겟 언 엑스트라 플레이트?",
+      "meaning": "앞접시 하나 더 주실 수 있나요?",
+      "tip": "가족끼리 메뉴를 나눠 먹을 때 정말 자주 쓰이는 표현이에요. 그릇(국그릇)이면 plate 대신 bowl로만 바꾸면 됩니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, can we get an extra plate?",
+              "ko": "실례지만, 앞접시 하나 더 주실 수 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Of course, I will bring one right away.",
+              "ko": "물론이죠, 바로 가져다드릴게요."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-31-wet-wipes",
       "date": "2026-12-31",
