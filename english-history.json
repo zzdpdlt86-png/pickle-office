@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30 21:08 KST",
+  "updated_at": "2026-12-31 09:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 107,
+  "count": 108,
   "sentences": [
+    {
+      "id": "2026-12-31-wet-wipes",
+      "date": "2026-12-31",
+      "dateLabel": "12월 31일 (목)",
+      "slots": [
+        {
+          "at": "09:07",
+          "round": "1/2 신규"
+        }
+      ],
+      "theme": "식당·여행",
+      "phrase": "Do you have wet wipes?",
+      "pron": "두 유 해브 웻 와입스?",
+      "meaning": "물티슈 있나요?",
+      "tip": "해외 식당이나 편의점에서 \"wet tissue\"보다 \"wet wipes\"가 훨씬 자연스럽게 통해요. 여러 장이라 보통 복수형(-s)으로 씁니다.",
+      "dialogs": [
+        {
+          "label": "짧은 대화",
+          "lines": [
+            {
+              "who": "A",
+              "en": "Excuse me, do you have wet wipes?",
+              "ko": "실례지만, 물티슈 있나요?"
+            },
+            {
+              "who": "B",
+              "en": "Yes, right here on the counter.",
+              "ko": "네, 여기 카운터 위에 있어요."
+            }
+          ]
+        }
+      ],
+      "review": false
+    },
     {
       "id": "2026-12-30-get-straw",
       "date": "2026-12-30",
