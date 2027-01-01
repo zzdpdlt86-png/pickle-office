@@ -1,8 +1,27 @@
 {
- "updated_at": "2027-01-01 13:01 KST",
+ "updated_at": "2027-01-01 15:01 KST",
  "source": "🇺🇸 매일 초급 영어 한 문장",
- "count": 112,
+ "count": 113,
  "sentences": [
+  {
+   "no": 113,
+   "date": "2027-01-01",
+   "phrase": "Is this flight on time?",
+   "meaning": "이 비행기 제시간에 출발하나요?",
+   "theme": "공항·비행기",
+   "pronunciation": "이즈 디스 플라이트 온 타임?",
+   "tip": "공항 안내 데스크나 탑승구에서 지연 여부를 확인할 때 `on time`(정시)만 기억하시면 돼요.",
+   "slots": [
+    "2027-01-01 15:01"
+   ],
+   "review": false,
+   "dialogs": [
+    [
+     "A: Excuse me, is this flight on time?",
+     "B: Yes, boarding starts at 8:30."
+    ]
+   ]
+  },
   {
    "no": 112,
    "date": "2027-01-01",
