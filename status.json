@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 08:02 KST",
+ "updated_at": "2027-01-01 09:01 KST",
  "kb": {
   "total": 321,
   "fcbga": 55,
@@ -26,9 +26,9 @@
   },
   {
    "name": "초급 영어",
-   "at": "21:07",
+   "at": "09:01",
    "state": "완료",
-   "status": "21:07 완료 (1/2 신규)",
+   "status": "09:01 완료 (2/2 복습)",
    "done": true
   },
   {
@@ -83,14 +83,12 @@
    "nextTopic": "다음 주제 후보: direct-on-glass RDL의 glass–Cu 밀착력·시드층(무전해·PVD·레이저 전처리)과 도금 응력, polymer build-up의 경화 수축·흡습·마이크로비아 정합, 유리코어 RDL에서 도금 Cu 두께 균일도와 크랙 억제, 艾森股份 TGV 첨가제 검증 결과·고객 인증과 대마센 Cu/Co 첨가제 양산 확대, CNIPA 1-1 공개분 확인"
   },
   "dog": {
-   "asOf": "2026-12-31 21:07",
-   "headline": "오늘의 초급 영어 #111 (1/2 신규)",
-   "summary": "Can we get a quiet room? — 조용한 방으로 주실 수 있나요?",
-   "points": [
-    "테마: 호텔·체크인 (호치민 출발 D-2!)",
-    "발음 팁: quiet → 콰이엇 (짧고 부드럽게)",
-    "예문 A: Do you have a preference for your room?",
-    "예문 B: Can we get a quiet room, please? We are traveling with our child."
+   "summary": "2/2 복습 · Can we get a quiet room? (조용한 방으로 주실 수 있나요?)",
+   "items": [
+    "뜻: 조용한 방으로 주실 수 있나요?",
+    "어감: 체크인할 때 엘리베이터·도로에서 떨어진 방을 부드럽게 부탁할 때 좋아요.",
+    "복습 대화 A: Could we move to a higher floor?",
+    "복습 대화 B: Sure, and I can get you a quiet room away from the elevator."
    ],
    "link": {
     "label": "📚 누적 영어 문장 보기",
