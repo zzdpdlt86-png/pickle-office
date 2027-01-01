@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 11:01 KST",
+ "updated_at": "2027-01-01 13:01 KST",
  "source": "🇺🇸 매일 초급 영어 한 문장",
  "count": 112,
  "sentences": [
@@ -12,13 +12,18 @@
    "pronunciation": "캔 위 싯 투게더?",
    "tip": "공항 체크인 카운터나 탑승구에서 아이·가족과 옆자리를 요청할 때 바로 쓸 수 있는 가장 짧은 표현이에요.",
    "slots": [
-    "2027-01-01 11:01"
+    "2027-01-01 11:01",
+    "2027-01-01 13:01"
    ],
-   "review": false,
+   "review": true,
    "dialogs": [
     [
      "A: Excuse me, can we sit together?",
      "B: Sure, let me check. Yes, I moved you to seats 14A and 14B."
+    ],
+    [
+     "A: We have three people. Can we sit together?",
+     "B: Give me five minutes and I will set up a table for you."
     ]
    ]
   },

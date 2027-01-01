@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 11:01 KST",
+ "updated_at": "2027-01-01 13:01 KST",
  "kb": {
   "total": 321,
   "fcbga": 55,
@@ -26,9 +26,9 @@
   },
   {
    "name": "초급 영어",
-   "at": "11:01",
+   "at": "13:01",
    "state": "완료",
-   "status": "11:01 완료 (1/2 신규)",
+   "status": "13:01 완료 (2/2 복습)",
    "done": true
   },
   {
@@ -83,12 +83,12 @@
    "nextTopic": "다음 주제 후보: direct-on-glass RDL의 glass–Cu 밀착력·시드층(무전해·PVD·레이저 전처리)과 도금 응력, polymer build-up의 경화 수축·흡습·마이크로비아 정합, 유리코어 RDL에서 도금 Cu 두께 균일도와 크랙 억제, 艾森股份 TGV 첨가제 검증 결과·고객 인증과 대마센 Cu/Co 첨가제 양산 확대, CNIPA 1-1 공개분 확인"
   },
   "dog": {
-   "summary": "1/2 신규 · Can we sit together? (저희 같이 앉을 수 있을까요?)",
+   "summary": "2/2 복습 · Can we sit together? (저희 같이 앉을 수 있을까요?)",
    "items": [
     "뜻: 저희 같이 앉을 수 있을까요?",
-    "어감: 공항 체크인 카운터나 탑승구에서 가족과 옆자리를 부탁할 때 쓰기 좋아요.",
-    "예문 A: Excuse me, can we sit together?",
-    "예문 B: Sure, let me check. Yes, I moved you to seats 14A and 14B."
+    "어감: 공항·비행기뿐 아니라 식당·카페에서도 가족과 같이 앉고 싶을 때 그대로 써요.",
+    "복습 대화 A: We have three people. Can we sit together?",
+    "복습 대화 B: Give me five minutes and I will set up a table for you."
    ],
    "link": {
     "label": "📚 누적 영어 문장 보기",
