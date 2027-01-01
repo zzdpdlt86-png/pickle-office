@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 15:01 KST",
+ "updated_at": "2027-01-01 17:01 KST",
  "source": "🇺🇸 매일 초급 영어 한 문장",
  "count": 113,
  "sentences": [
@@ -12,13 +12,18 @@
    "pronunciation": "이즈 디스 플라이트 온 타임?",
    "tip": "공항 안내 데스크나 탑승구에서 지연 여부를 확인할 때 `on time`(정시)만 기억하시면 돼요.",
    "slots": [
-    "2027-01-01 15:01"
+    "2027-01-01 15:01",
+    "2027-01-01 17:01"
    ],
-   "review": false,
+   "review": true,
    "dialogs": [
     [
      "A: Excuse me, is this flight on time?",
      "B: Yes, boarding starts at 8:30."
+    ],
+    [
+     "A: Is this flight to Ho Chi Minh City on time?",
+     "B: It is delayed by twenty minutes. Please check gate 12."
     ]
    ]
   },
