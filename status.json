@@ -26,9 +26,9 @@
   },
   {
    "name": "초급 영어",
-   "at": "19:01",
+   "at": "21:02",
    "state": "완료",
-   "status": "19:01 완료 (1/2 신규)",
+   "status": "21:02 완료 (2/2 복습)",
    "done": true
   },
   {
@@ -83,12 +83,12 @@
    "nextTopic": "다음 주제 후보: direct-on-glass RDL의 glass–Cu 밀착력·시드층(무전해·PVD·레이저 전처리)과 도금 응력, polymer build-up의 경화 수축·흡습·마이크로비아 정합, 유리코어 RDL에서 도금 Cu 두께 균일도와 크랙 억제, 艾森股份 TGV 첨가제 검증 결과·고객 인증과 대마센 Cu/Co 첨가제 양산 확대, CNIPA 1-1 공개분 확인"
   },
   "dog": {
-   "summary": "1/2 신규 · Can we keep our bags here? (여기 짐 좀 맡길 수 있을까요?)",
+   "summary": "2/2 복습 · Can we keep our bags here? (여기 짐 좀 맡길 수 있을까요?)",
    "items": [
     "뜻: 여기 짐 좀 맡길 수 있을까요?",
-    "어감: 체크인 전·체크아웃 후 호텔 프런트에 캐리어를 맡길 때 아주 유용해요.",
-    "예문 A: We checked out early. Can we keep our bags here?",
-    "예문 B: Of course! Here is your luggage tag."
+    "어감: 체크인 전 방 준비가 안 됐을 때나 체크아웃 후 호텔 프런트에 캐리어를 맡길 때 바로 쓸 수 있어요.",
+    "예문 A: Our room isn't ready yet. Can we keep our bags here?",
+    "예문 B: Sure, just leave them by the front desk."
    ],
    "link": {
     "label": "📚 누적 영어 문장 보기",
