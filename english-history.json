@@ -1,8 +1,27 @@
 {
- "updated_at": "2027-01-01 17:01 KST",
+ "updated_at": "2027-01-01 19:01 KST",
  "source": "🇺🇸 매일 초급 영어 한 문장",
- "count": 113,
+ "count": 114,
  "sentences": [
+  {
+   "no": 114,
+   "date": "2027-01-01",
+   "phrase": "Can we keep our bags here?",
+   "meaning": "여기 짐 좀 맡길 수 있을까요?",
+   "theme": "호텔·체크인",
+   "pronunciation": "캔 위 킵 아워 백스 히어?",
+   "tip": "체크인 전이나 체크아웃 후 호텔 프런트에 캐리어를 맡길 때 바로 쓰는 짧은 표현이에요.",
+   "slots": [
+    "2027-01-01 19:01"
+   ],
+   "review": false,
+   "dialogs": [
+    [
+     "A: We checked out early. Can we keep our bags here?",
+     "B: Of course! Here is your luggage tag."
+    ]
+   ]
+  },
   {
    "no": 113,
    "date": "2027-01-01",
