@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 09:01 KST",
+ "updated_at": "2027-01-01 11:01 KST",
  "kb": {
   "total": 321,
   "fcbga": 55,
@@ -26,9 +26,9 @@
   },
   {
    "name": "초급 영어",
-   "at": "09:01",
+   "at": "11:01",
    "state": "완료",
-   "status": "09:01 완료 (2/2 복습)",
+   "status": "11:01 완료 (1/2 신규)",
    "done": true
   },
   {
@@ -51,7 +51,7 @@
   "owl": "지식베이스 321건 · 오늘 주제 후보는 유리코어 Cu RDL direct-on-glass vs polymer build-up 리뷰(No.320), 艾森股份 TGV 도금 첨가제 고객 검증·대마센 Cu/Co 첨가제 양산(No.321). 연말·신정으로 신규 논문·특허 0건",
   "fox": "12/26 브리핑 완료 · LG이노텍 FCBGA 도금(구미·1/4 마감)·AGC 유리코어 도금·이비덴 신공장 증원·Qnity 대만 신규 & MKS/앱솔릭스/3D Glass 유효!",
   "cat": "새해 첫날, 움직일수록 기운이 트이는 날이에요. 짐과 마음은 가볍게, 계획은 현실적으로 정리해 보세요.",
-  "dog": "Can we get a quiet room? (조용한 방으로 주실 수 있나요?)",
+  "dog": "Can we sit together? (저희 같이 앉을 수 있을까요?)",
   "squirrel": "2026년 검증 1인 AI 결산! 크레딧형 CreativeClaw($934K) vs 꾸준한 초니치 Stencil AI($582K) 정리했어요.",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "지식베이스 306→317건 반영! 파형·설비(5건)·첨가제(4건)·대체공정(2건) 연결했어요."
@@ -83,12 +83,12 @@
    "nextTopic": "다음 주제 후보: direct-on-glass RDL의 glass–Cu 밀착력·시드층(무전해·PVD·레이저 전처리)과 도금 응력, polymer build-up의 경화 수축·흡습·마이크로비아 정합, 유리코어 RDL에서 도금 Cu 두께 균일도와 크랙 억제, 艾森股份 TGV 첨가제 검증 결과·고객 인증과 대마센 Cu/Co 첨가제 양산 확대, CNIPA 1-1 공개분 확인"
   },
   "dog": {
-   "summary": "2/2 복습 · Can we get a quiet room? (조용한 방으로 주실 수 있나요?)",
+   "summary": "1/2 신규 · Can we sit together? (저희 같이 앉을 수 있을까요?)",
    "items": [
-    "뜻: 조용한 방으로 주실 수 있나요?",
-    "어감: 체크인할 때 엘리베이터·도로에서 떨어진 방을 부드럽게 부탁할 때 좋아요.",
-    "복습 대화 A: Could we move to a higher floor?",
-    "복습 대화 B: Sure, and I can get you a quiet room away from the elevator."
+    "뜻: 저희 같이 앉을 수 있을까요?",
+    "어감: 공항 체크인 카운터나 탑승구에서 가족과 옆자리를 부탁할 때 쓰기 좋아요.",
+    "예문 A: Excuse me, can we sit together?",
+    "예문 B: Sure, let me check. Yes, I moved you to seats 14A and 14B."
    ],
    "link": {
     "label": "📚 누적 영어 문장 보기",
