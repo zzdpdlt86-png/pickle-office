@@ -1,8 +1,27 @@
 {
- "updated_at": "2027-01-02 19:07 KST",
+ "updated_at": "2027-01-02 21:07 KST",
  "source": "🇺🇸 매일 초급 영어 한 문장",
- "count": 117,
+ "count": 118,
  "sentences": [
+  {
+   "no": 118,
+   "date": "2027-01-02",
+   "phrase": "Can we sit inside?",
+   "meaning": "안쪽에 앉아도 될까요?",
+   "theme": "식당·카페",
+   "pronunciation": "캔 위 싯 인사이드?",
+   "tip": "호치민처럼 덥거나 갑자기 이슬비가 내릴 때 에어컨 있는 실내 좌석을 요청할 때 가장 짧고 자연스러운 표현이에요. 반대로 야외를 원하면 `outside`로만 바꾸면 됩니다.",
+   "slots": [
+    "2027-01-02 21:07"
+   ],
+   "review": false,
+   "dialogs": [
+    [
+     "A: It's a bit hot out here. Can we sit inside?",
+     "B: Of course! Follow me to the air-conditioned area."
+    ]
+   ]
+  },
   {
    "no": 117,
    "date": "2027-01-02",
