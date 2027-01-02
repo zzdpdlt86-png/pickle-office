@@ -1,8 +1,27 @@
 {
-  "updated_at": "2027-01-02 11:07 KST",
+  "updated_at": "2027-01-02 13:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
-  "count": 115,
+  "count": 116,
   "sentences": [
+    {
+      "no": 116,
+      "date": "2027-01-02",
+      "phrase": "I'm here for vacation.",
+      "meaning": "휴가(여행)로 왔어요.",
+      "theme": "공항·입국",
+      "pronunciation": "아임 히어 포 버케이션.",
+      "tip": "공항 입국 심사에서 방문 목적을 물었을 때 가장 간단하고 자연스럽게 답할 수 있는 한 마디예요. 가족 여행이면 끝에 `with my family`만 붙여도 좋습니다.",
+      "slots": [
+        "2027-01-02 13:07"
+      ],
+      "review": false,
+      "dialogs": [
+        [
+          "A: What is the purpose of your visit?",
+          "B: I'm here for vacation with my family."
+        ]
+      ]
+    },
     {
       "no": 115,
       "date": "2027-01-02",
