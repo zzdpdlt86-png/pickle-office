@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 09:07 KST",
+  "updated_at": "2027-01-02 11:07 KST",
   "source": "🇺🇸 매일 초급 영어 한 문장",
   "count": 115,
   "sentences": [
@@ -12,13 +12,18 @@
       "pronunciation": "웨어 이즈 더 체크인 카운터?",
       "tip": "공항에 도착해서 항공사 카운터를 찾을 때 바로 써먹을 수 있어요. `check-in counter` 자리에 `boarding gate`(탑승구)나 `restroom`(화장실)만 바꿔 넣어도 됩니다.",
       "slots": [
-        "2027-01-02 09:07"
+        "2027-01-02 09:07",
+        "2027-01-02 11:07"
       ],
-      "review": false,
+      "review": true,
       "dialogs": [
         [
           "A: Excuse me, where is the check-in counter?",
           "B: Go straight and turn left at row G."
+        ],
+        [
+          "A: We are flying to Ho Chi Minh City. Where is the check-in counter?",
+          "B: Counter D, right behind the information desk."
         ]
       ]
     },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 09:07 KST",
+ "updated_at": "2027-01-02 11:07 KST",
  "kb": {
   "total": 328,
   "fcbga": 55,
@@ -26,9 +26,9 @@
   },
   {
    "name": "초급 영어",
-   "at": "09:07",
+   "at": "11:07",
    "state": "완료",
-   "status": "09:07 완료 (1/2 신규)",
+   "status": "11:07 완료 (2/2 복습)",
    "done": true
   },
   {
@@ -85,12 +85,12 @@
    "nextTopic": "다음 주제 후보: 웨이퍼 노치·비도금 영역 주변 도금 높이 편차의 정량 데이터(전류밀도·유속·회전수와의 관계), 상향 유동 전해조에서 전극 경사·분할 전극 전류 배분의 실측 두께 편차, 페이스다운 도금장비 차단막(이온교환막) 재질·오염 관리와 양극실 조건, MacDermid 복합역펄스파형 US 청구항의 WO 대비 범위 변화, 深南电路 입찰 결과(2027-01-21 개찰)와 낙찰 장비사, CNIPA 1월 첫 공개분(12-26~1-2 미색인분) 확인"
   },
   "dog": {
-   "summary": "1/2 신규 · Where is the check-in counter? (체크인 카운터가 어디예요?)",
+   "summary": "2/2 복습 · Where is the check-in counter? (체크인 카운터가 어디예요?)",
    "items": [
     "뜻: 체크인 카운터가 어디예요?",
     "어감: 공항에 도착해서 항공사 카운터를 찾을 때 바로 써먹을 수 있어요. `check-in counter` 자리에 `boarding gate`(탑승구)나 `restroom`(화장실)만 바꿔 넣어도 됩니다.",
-    "예문 A: Excuse me, where is the check-in counter?",
-    "예문 B: Go straight and turn left at row G."
+    "예문 A: We are flying to Ho Chi Minh City. Where is the check-in counter?",
+    "예문 B: Counter D, right behind the information desk."
    ],
    "link": {
     "label": "📚 누적 영어 문장 보기",
