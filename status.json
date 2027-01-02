@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 21:08 KST",
+ "updated_at": "2027-01-02 23:07 KST",
  "kb": {
   "total": 328,
   "fcbga": 55,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "21:07",
-   "state": "완료 (1/2 신규)",
+   "at": "23:07",
+   "state": "완료 (2/2 복습)",
    "status": "13:07 완료 (1/2 신규)",
    "done": true
   },
@@ -51,7 +51,7 @@
   "owl": "지식베이스 328건 · 오늘 주제 후보는 웨이퍼 노치 주변 과성장을 교반 차폐로 막는 ACM 특허(No.325), 피엔티 상향 유동 전해조의 전극 경사·분할 전극 개별 전류(No.326·327), 페이스다운 도금조 양극실·음극실 분리 구조(No.324), 深南电路 비아필링 설비 입찰(No.328). 신정 연휴로 새 논문 0건, 미국·한국 특허에서 5건",
   "fox": "1/2 브리핑 완료 · 아토텍 수원·AMAT·국내 TGV 신규 & LG이노텍 구미(1/4 마감 D-2)·Corning 재게시 유효!",
   "cat": "움직일수록 힘이 붙는 날이에요! 서두르지만 않으면 이동도 일정도 딱딱 맞아떨어집니다.",
-  "dog": "Can we sit inside? (1/2 신규)",
+  "dog": "Can we sit inside? (2/2 복습)",
   "squirrel": "결과물 자체가 홍보가 되는 X봇(TranslateMom)과 AI 커넥터 디렉터리 유입!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "지식베이스 328건(No.322~328)과 주간 채용 동향을 보드에 반영했어요!"
@@ -85,10 +85,14 @@
    "nextTopic": "다음 주제 후보: 웨이퍼 노치·비도금 영역 주변 도금 높이 편차의 정량 데이터(전류밀도·유속·회전수와의 관계), 상향 유동 전해조에서 전극 경사·분할 전극 전류 배분의 실측 두께 편차, 페이스다운 도금장비 차단막(이온교환막) 재질·오염 관리와 양극실 조건, MacDermid 복합역펄스파형 US 청구항의 WO 대비 범위 변화, 深南电路 입찰 결과(2027-01-21 개찰)와 낙찰 장비사, CNIPA 1월 첫 공개분(12-26~1-2 미색인분) 확인"
   },
   "dog": {
-   "sentence": "Can we sit inside?",
-   "meaning": "안쪽에 앉아도 될까요?",
-   "round": "1/2 신규",
-   "dialog": "A: It's a bit hot out here. Can we sit inside? / B: Of course! Follow me to the air-conditioned area.",
+   "role": "초급 영어 한 문장",
+   "asOf": "2027-01-02 23:07 KST",
+   "headline": "Can we sit inside?",
+   "summary": "안쪽에 앉아도 될까요? (식당·카페 · 2/2 복습)",
+   "points": [
+    "A: It's starting to drizzle. Can we sit inside?",
+    "B: Sure! We have a table open near the window."
+   ],
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
