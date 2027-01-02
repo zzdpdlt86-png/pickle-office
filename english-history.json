@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 17:07 KST",
+ "updated_at": "2027-01-02 19:07 KST",
  "source": "🇺🇸 매일 초급 영어 한 문장",
  "count": 117,
  "sentences": [
@@ -12,13 +12,18 @@
    "pronunciation": "쿠쥬 턴 온 더 미터?",
    "tip": "베트남에서 일반 택시를 탈 때 출발 직전 가볍게 물어보면 바가지 걱정을 크게 줄일 수 있어요. `meter`만 또렷하게 말해도 바로 알아듣습니다.",
    "slots": [
-    "2027-01-02 17:07"
+    "2027-01-02 17:07",
+    "2027-01-02 19:07"
    ],
-   "review": false,
+   "review": true,
    "dialogs": [
     [
      "A: Excuse me, could you turn on the meter?",
      "B: Oh, yes. No problem."
+    ],
+    [
+     "A: We are going to Ben Thanh Market. Could you turn on the meter?",
+     "B: Sure, I just started it."
     ]
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 17:07 KST",
+ "updated_at": "2027-01-02 19:07 KST",
  "kb": {
   "total": 328,
   "fcbga": 55,
@@ -26,8 +26,8 @@
   },
   {
    "name": "초급 영어",
-   "at": "17:07",
-   "state": "완료 (1/2 신규)",
+   "at": "19:07",
+   "state": "완료 (2/2 복습)",
    "status": "13:07 완료 (1/2 신규)",
    "done": true
   },
@@ -51,7 +51,7 @@
   "owl": "지식베이스 328건 · 오늘 주제 후보는 웨이퍼 노치 주변 과성장을 교반 차폐로 막는 ACM 특허(No.325), 피엔티 상향 유동 전해조의 전극 경사·분할 전극 개별 전류(No.326·327), 페이스다운 도금조 양극실·음극실 분리 구조(No.324), 深南电路 비아필링 설비 입찰(No.328). 신정 연휴로 새 논문 0건, 미국·한국 특허에서 5건",
   "fox": "1/2 브리핑 완료 · 아토텍 수원·AMAT·국내 TGV 신규 & LG이노텍 구미(1/4 마감 D-2)·Corning 재게시 유효!",
   "cat": "움직일수록 힘이 붙는 날이에요! 서두르지만 않으면 이동도 일정도 딱딱 맞아떨어집니다.",
-  "dog": "Could you turn on the meter? (1/2 신규)",
+  "dog": "Could you turn on the meter? (2/2 복습)",
   "squirrel": "오픈소스+BYO 모델 과금과 국내 직장인의 \"실수 로그\" 에이전트 운영법을 정리했어요!",
   "penguin": "해외여행 갈 때 언제든 불러주세요!",
   "rabbit": "지식베이스 317→321건 반영! 파형·설비(2건)·첨가제(1건)·유리계면 RDL(1건) 연결했어요."
@@ -87,8 +87,8 @@
   "dog": {
    "sentence": "Could you turn on the meter?",
    "meaning": "미터기 켜 주실 수 있나요?",
-   "round": "1/2 신규",
-   "dialog": "A: Excuse me, could you turn on the meter? / B: Oh, yes. No problem.",
+   "round": "2/2 복습",
+   "dialog": "A: We are going to Ben Thanh Market. Could you turn on the meter? / B: Sure, I just started it.",
    "link": {
     "label": "📚 누적 영어 문장 보기",
     "url": "./english.html"
